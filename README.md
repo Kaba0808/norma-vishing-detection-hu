@@ -41,7 +41,7 @@ A beadott pályázati anyag: [dolgozat (4 oldal)](docs/Karasz_Barna_Kristof_dolg
 | `data_spec/` | taxonómia, címkézési séma, generálási stílus, mintavételi tervek, normamátrix (`policy_v2.yaml`) |
 | `data/` | a korpusz: DSL, JSONL, ASR-átiratok, hang-metaadatok; befagyasztott 600-as referencia (`frozen/REF600_ORIGINAL`) |
 | `models/final/` | a befagyasztott modell: `FREEZE.json` (ujjlenyomatok), huBERT-konfigurációk, `policy.pkl` |
-| `holdout/` | a lepecsételt H-X és H-ADV teszthalmazok (szöveg és átirat), a H-REAL protokollja, pecsétje és eredményei, hozzáférési napló |
+| `holdout/` | a lepecsételt H-X és H-ADV teszthalmazok (szöveg és átirat), a H-REAL protokollja, pecsétje, forráslistája (`H-REAL_forrasok.csv`) és eredményei, hozzáférési napló |
 | `results/` | a Kaggle-futások és a helyi kiértékelések kimenetei, a holdout-vizsga eredménye |
 
 ## Ami nincs a repóban (méret vagy licenc miatt)
