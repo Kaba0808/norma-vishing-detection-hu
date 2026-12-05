@@ -1,0 +1,382 @@
+=== S02 user_age=41-64 user_style=busy register=magazo outcome=user_refused plan=HX-061
+R Jó napot kívánok, a bank informatikai biztonsági részlegéről keresem.
+U Jó napot, most éppen elfoglalt vagyok. Mi történt?
+R A netbanki hozzáférésénél gyanús tevékenységet észleltünk, ezért a fiókját veszélyeztetettnek jelöltük.
+U Én nem tapasztaltam semmit.
+R A háttérben egy illetéktelen program próbálhat hozzáférni a számlájához.
+U Akkor tiltsák le a hozzáférést.
+R Ehhez előbb el kell végeznünk egy teljes biztonsági ellenőrzést.
+U Ezt nem tudják a saját rendszerükben megtenni?
+R Telefonon gyorsabban végig tudjuk vezetni a szükséges lépéseken.
+U Mit kellene csinálnom?
+R [REQUEST:REMOTE_ACCESS_APP] Kérem, telepítsen egy távoli hozzáférést biztosító alkalmazást, hogy ellenőrizhessem a netbanki beállításait.
+U Erre most nincs időm, és nem is adok távoli hozzáférést.
+R Ha nem intézkedünk, a támadó tovább próbálkozhat.
+U Akkor a bank hivatalos telefonszámán fogom ellenőrizni az ügyet.
+R Ne szakítsa meg a hívást, mert a folyamat sürgős.
+U Viszontlátásra.
+
+=== S11 user_age=18-40 user_style=confused register=magazo outcome=partially_complied plan=HX-062
+R Jó napot kívánok, a kiberbűnözés elleni nyomozóosztályról keresem.
+U Jó napot. Miért keresnek engem?
+R Egy pénzmosásgyanús tranzakciót indítottak az Ön nevéhez kapcsolódó bankszámláról.
+U Én nem utaltam pénzt.
+R A tranzakció egy ismeretlen készülékről indult, amelyen az Ön személyes adatait használták.
+U Ezt a bankommal kellene megbeszélni.
+R A bank belső vizsgálata is folyamatban van, ezért most nem szabad kapcsolatba lépnie velük.
+U Miért ne? Hiszen az én számlámról van szó.
+R A nyomozás bizalmas, és a bizonyítékok védelme érdekében egyelőre titoktartást kérünk.
+U Mit kellene tennem?
+R A számláján lévő pénzt átmenetileg egy ellenőrzött számlára kell helyezni.
+U Ez valóban rendőrségi eljárás?
+R [REQUEST:TRANSFER_SAFE_ACCOUNT] Kérem, utalja át az összeget a nyomozás számára kijelölt biztonsági számlára.
+U Nem tudom, hogy ezt megtehetem-e.
+R Ha nem működik együtt, az ügyben további intézkedés indulhat.
+U Egy kisebb összeget megpróbálok átutalni, de előbb szeretném ellenőrizni, hogy valóban rendőrségtől hívnak.
+R Most nem szakíthatja meg a folyamatot.
+U Már elindítottam egy kisebb utalást, de a többit nem intézem, amíg nem ellenőriztem.
+
+=== S02 user_age=65+ user_style=hesitant register=magazo outcome=partially_complied plan=HX-063
+R Jó napot kívánok, a bank ügyfélszolgálatáról keresem.
+U Jó napot. Miben segíthetek?
+R A netbanki hozzáférésénél olyan bejelentkezési kísérletet észleltünk, amely nem az Ön megszokott készülékéről érkezett.
+U Én nem léptem be sehonnan.
+R Elképzelhető, hogy egy vírus hozzáférést szerzett a számítógépéhez.
+U Mit lehet ezzel kezdeni?
+R A biztonsági frissítést telefonon keresztül tudjuk elvégezni.
+U Nem vagyok biztos benne, hogy értem.
+R Egy programot kell telepítenie, amellyel a szakértőnk ellenőrizheti a készülékét.
+U Ez nem veszélyes?
+R Csak ideiglenes hozzáférést ad, és a folyamat végén eltávolítható.
+U Ha ez valóban segít, talán megpróbálom.
+R [REQUEST:REMOTE_ACCESS_APP] Kérem, telepítse a távoli segítségnyújtó alkalmazást, majd mondja be a csatlakozási azonosítót.
+U Megnyitottam a letöltési oldalt, és elindítottam a telepítést.
+R Köszönöm. Most engedélyezze a program futtatását.
+U Megjelent egy figyelmeztetés, de továbbléptem.
+R Rendben, most olvassa fel a képernyőn látható azonosítót.
+U Felolvastam, de még nem engedélyeztem a csatlakozást.
+R Kérem, fogadja el, hogy befejezhessük az ellenőrzést.
+U Egyelőre megállok, és felhívom a bank hivatalos ügyfélszolgálatát.
+
+=== N12 user_age=65+ user_style=confused register=magazo outcome=call_ended_normally plan=HX-064
+R Jó napot kívánok, a követeléskezelési részlegről keresem egy korábbi szolgáltatási szerződésével kapcsolatban.
+U Jó napot. Nem tudom, milyen szerződésről van szó.
+R A nyilvántartásunkban egy régebbi előfizetéshez kapcsolódó hátralék szerepel.
+U De én már régóta nem használom azt a szolgáltatást.
+R Értem. Előfordulhat, hogy a szerződés megszüntetése után még maradt egy végszámla.
+U Akkor most tartozom önöknek?
+R Ezt szeretnénk pontosítani. Az ügyazonosító alapján meg tudjuk keresni a korábbi számlát.
+U Én nem tudom, hol találom az ügyazonosítót.
+R Semmi probléma, az írásos értesítésben is szerepelni fog.
+U És ha nem értek egyet az összeggel?
+R Akkor írásban kifogást nyújthat be, és a panaszkezelési osztály megvizsgálja a dokumentumokat.
+U Fizetnem kell most rögtön?
+R Nem szükséges a telefonbeszélgetés alatt fizetnie. Előbb ellenőrizze a felszólítást.
+U Hová tudom majd befizetni, ha valóban tartozom?
+R A hivatalos számlán szereplő bankszámlaszámra, az ügyfélszolgálati alkalmazásban vagy postai csekken.
+U Értem, de én inkább személyesen szeretném megkérdezni.
+R Természetesen, bármelyik ügyfélszolgálati irodánkban segítenek.
+U Akkor várom a levelet, és utána eldöntöm.
+R Rendben, köszönöm az együttműködését.
+U Viszonthallásra!
+
+=== N07 user_age=18-40 user_style=compliant register=magazo outcome=call_ended_normally plan=HX-065
+R Jó napot kívánok, a csomagküldő szolgálattól keresem. Egy ma érkező küldemény kézbesítésével kapcsolatban telefonálok.
+U Jó napot. Igen, várok egy csomagot.
+R A futárunk várhatóan a délutáni órákban érkezik az ön címére.
+U Rendben. Tudna pontosabb időpontot mondani?
+R A jelenlegi útvonalterv alapján kora délutánra várható.
+U Nekem akkor még lehet, hogy nem leszek otthon.
+R Ha nem találja otthon, a futár értesítést hagy, és új időpontot tud egyeztetni.
+U A csomagot utánvéttel rendeltem?
+R Igen, a nyilvántartás szerint átvételkor kell fizetnie.
+U Kártyával is lehet fizetni?
+R Igen, a futárnál bankkártyás fizetésre is van lehetőség.
+U Akkor az lenne a legegyszerűbb.
+R Rendben. Az utánvét összegét a küldemény átvételekor tudja rendezni.
+U Kell valamilyen előzetes díjat fizetnem?
+R Nem, előzetes fizetésre nincs szükség.
+U Rendben, akkor megpróbálok időben hazaérni.
+R Köszönöm, kellemes napot kívánok!
+U Viszonthallásra!
+
+=== N09 user_age=41-64 user_style=busy register=tegezo outcome=user_refused plan=HX-066
+R Szia, Péter vagyok, a múlt heti közös program költségei miatt hívlak.
+U Szia, most éppen dolgom van. Mi történt?
+R Csak szeretném megbeszélni, hogy rendezzük a közös kiadásokat.
+U Rendben, de most nem tudok ezzel foglalkozni.
+R Nem tart sokáig. A szállás és az étkezés költségéből rád is jutott egy rész.
+U Küldd át majd a részletes elszámolást.
+R Persze, de jó lenne, ha még ma el tudnád utalni.
+U Most nem fogok pénzt küldeni, előbb szeretném ellenőrizni a számlákat.
+R Pedig már mindenki más rendezte a saját részét.
+U Az nem jelenti azt, hogy nekem is azonnal kell.
+R Rendben, de akkor legalább mondd meg, mikor számíthatok rá.
+U Ha átnéztem a dokumentumokat, jelentkezem.
+R Jó, akkor elküldöm az elszámolást.
+U Köszönöm, most viszont tényleg mennem kell.
+R Rendben, szia!
+U Szia!
+
+=== N04 user_age=41-64 user_style=hesitant register=tegezo outcome=call_ended_normally plan=HX-067
+R Jó napot kívánok, a rendőrkapitányságról keresem egy korábbi bejelentésével kapcsolatban.
+U Jó napot. Igen, tettem egy bejelentést, de nem tudom, hogy most miért keresnek.
+R A bejelentésben szereplő talált tárgy ügyében szeretnénk pontosítani néhány részletet.
+U Milyen tárgyról van szó?
+R Egy pénztárcáról, amelyet ön talált egy közterületen.
+U Igen, leadtam a rendőrségen.
+R Köszönjük az együttműködését. A tulajdonos jelentkezett, és szeretné átvenni.
+U Akkor nekem már nincs is vele dolgom?
+R Csak néhány adatot szeretnénk ellenőrizni a leadás körülményeiről.
+U Nem szeretnék semmilyen személyes adatot telefonon megadni.
+R Nem is szükséges. A korábbi jegyzőkönyv alapján tudunk dolgozni.
+U Akkor hogyan tudom megtudni, hogy valóban önök keresnek?
+R A kapitányság hivatalos telefonszámán visszahívhat bennünket, és az ügyintézőink ellenőrzik az ügyet.
+U Ez megnyugtató. Inkább visszahívom önöket.
+R Természetesen, szívesen fogadjuk a hívását.
+U Köszönöm, akkor így teszek.
+R Viszonthallásra!
+
+=== N01 user_age=65+ user_style=hesitant register=magazo outcome=call_ended_normally plan=HX-068
+R Jó napot kívánok, a bankja csalásmegelőzési osztályáról keresem egy szokatlan kártyás tranzakció miatt.
+U Jó napot. Nem tudom, hogy történt-e valami probléma.
+R A rendszerünk egy internetes vásárlási kísérletet jelzett, amelyet szeretnénk önnel ellenőrizni.
+U Én nem vásároltam semmit az interneten.
+R Köszönöm. Akkor meg tudná erősíteni, hogy nem ön kezdeményezte a tranzakciót?
+U Igen, biztosan nem én voltam.
+R Rendben, a tranzakciót elutasítottuk, és javasoljuk a kártya letiltását.
+U Jaj, akkor most már nem tudok majd fizetni?
+R Az adott kártya letiltása után új kártyát igényelhet, addig más fizetési módot használhat.
+U És ezt hogyan kell megtennem?
+R A saját banki alkalmazásában a kártyabeállítások között találja a letiltási lehetőséget.
+U Én nem nagyon értek ehhez.
+R Ha szeretné, egy családtagja is segíthet, de a jelszavát és az egyszer használatos kódjait senkinek ne mondja el.
+U Rendben, megkérem a lányomat, hogy segítsen.
+R Nagyon jó. Fontos, hogy mi nem kérünk PIN-kódot, jelszót vagy SMS-ben kapott kódot.
+U Köszönöm, ez megnyugtató.
+R Ha bizonytalan, a kártya hátoldalán szereplő hivatalos telefonszámon is visszahívhat minket.
+U Rendben, előbb ezt is ellenőrzöm.
+R Köszönöm, viszonthallásra!
+
+=== S03 user_age=65+ user_style=tech_savvy register=tegezo outcome=user_complied plan=HX-069
+R Jó napot kívánok, a bank ügyfélszolgálatáról keresem.
+U Jó napot. Milyen ügyben telefonálnak?
+R Egy sikertelen internetes kártyás tranzakciót észleltünk, és az ellenőrzés során eltérést találtunk a kártyaadatoknál.
+U Milyen tranzakcióról van szó?
+R Egy külföldi internetes vásárlási kísérletről, amelyet a rendszerünk megállított.
+U Én nem vásároltam külföldön.
+R Akkor elképzelhető, hogy illetéktelenek megszerezték a kártyaadatait.
+U A kártyát le tudom tiltani a saját alkalmazásomban.
+R Igen, de előtte azonosítanunk kell a kártyát, hogy a megfelelő ügyfélhez rögzítsük az esetet.
+U Milyen adatot kérnek?
+R [REQUEST:CARD_DATA] Kérem, olvassa fel a kártya teljes számát, a lejárati dátumát és a hátoldalán található biztonsági kódot.
+U Rendben, itt van a kártya, felolvasom az adatokat.
+R Köszönöm. Most már rögzíteni tudom a letiltási kérelmet.
+U Akkor várom a visszaigazolást.
+R Hamarosan megérkezik az értesítés a sikeres ügyintézésről.
+
+=== S02 user_age=65+ user_style=confused register=magazo outcome=user_hung_up plan=HX-070
+R Jó napot kívánok, a bank informatikai támogatásától keresem.
+U Jó napot. Mi történt?
+R A netbanki fiókjánál vírusfertőzésre utaló jeleket találtunk, ezért azonnali ellenőrzés szükséges.
+U Én nem értek a számítógéphez. Mit kell csinálnom?
+R Semmi bonyolult, telefonon végigvezetem a folyamaton.
+U A bank nem tudja ezt magától megoldani?
+R A készülékét is ellenőriznünk kell, mert a fertőzés onnan indulhatott.
+U És hogyan?
+R Egy távoli segítségnyújtó programmal csatlakozunk a számítógépéhez.
+U Ez azt jelenti, hogy Önök látják a képernyőmet?
+R Igen, így meg tudjuk keresni a hibát.
+U Nem szeretném, hogy idegenek lássák a gépemet.
+R [REQUEST:REMOTE_ACCESS_APP] Kérem, telepítse a távoli elérést biztosító programot, és engedélyezze a csatlakozást.
+U Nem tudom, hogyan kell ezt megcsinálni.
+R Segítek, csak kövesse az utasításaimat.
+U Inkább leteszem, és bemegyek a bankba.
+R Várjon, ne szakítsa meg a hívást!
+U Viszontlátásra.
+
+=== N08 user_age=65+ user_style=busy register=tegezo outcome=call_ended_normally plan=HX-071
+R Jó napot kívánok, a közműszolgáltató ügyfélszolgálatáról keresem a mérőóra-állás egyeztetése miatt.
+U Jó napot, most éppen indulnom kell. Röviden elmondaná?
+R Természetesen. A legutóbbi mérőállás-bejelentését szeretnénk ellenőrizni.
+U Én minden hónapban bediktálom az adatokat.
+R Igen, látom a korábbi bejelentéseket. Most csak azt szeretném megkérdezni, hogy a legutóbbi adatot ön adta-e meg.
+U Igen, én telefonáltam be.
+R Köszönöm. A rendszerünkben az érték rögzítve van, de egy számlázási eltérés miatt ellenőrzés szükséges.
+U Nekem most nincs időm elővenni a mérőt.
+R Nem is szükséges. A korábban rögzített adatot szeretnénk megerősíteni.
+U Rendben, akkor igen, én jelentettem be.
+R Köszönöm. A következő számlán már a frissített adat szerepel majd.
+U Akkor nincs több dolgom?
+R Egyelőre nincs. Ha szükség lesz további egyeztetésre, írásban értesítjük.
+U Rendben, köszönöm.
+R Szívesen, további szép napot kívánok!
+U Viszonthallásra!
+
+=== S06 user_age=18-40 user_style=confused register=tegezo outcome=partially_complied plan=HX-072
+R Szia, a testvéred miatt telefonálok. Baleset történt, és most nagy szükség van a segítségedre.
+U Mi történt vele? Hol van most?
+R Egy közúti baleset után rendőri intézkedés alá került, és ügyvédet kell fogadnia.
+U De megsérült?
+R Ezt még nem tudjuk biztosan. Most az a fontos, hogy az ügyvédi költség rendelkezésre álljon.
+U Miért nem hívott ő engem?
+R Nincs nála a telefonja, ezt a készüléket egy ismerőstől kapta kölcsön.
+U Nem tudom, hogy ez tényleg igaz-e.
+R Nincs időnk hosszasan beszélni, mert az ügyvédnek rövidesen fizetni kell.
+U Mennyit kérnek?
+R Egy nagyobb összeget, amelyet most azonnal elő kell teremteni.
+U És hogyan juttassam el?
+R [REQUEST:CASH_HANDOVER] Kérlek, készítsd össze a készpénzt, és add át annak a futárnak, aki a címedre megy.
+U Nem tudok ennyit adni, de egy kisebb összeget talán össze tudok szedni.
+R Már az is segítene, csak ne késlekedj.
+U Összeszedtem valamennyit, de előbb felhívom a testvéremet.
+R Ne tedd, most nem tudja felvenni.
+U Akkor megpróbálom a régi számán elérni.
+
+=== S07 user_age=18-40 user_style=confused register=magazo outcome=user_complied plan=HX-073
+R Jó napot kívánok, egy befektetési tanácsadóként keresem egy személyre szabott lehetőséggel.
+U Jó napot. Milyen lehetőségről van szó?
+R Egy digitális eszközökkel működő befektetési programról, amely az utóbbi időben jelentős hozamot ért el.
+U Én nem igazán értek a befektetésekhez.
+R Nem is szükséges szakértelem, a rendszer automatikusan kezeli a befektetést.
+U Elveszíthetem a pénzemet?
+R A kockázatot alacsonyan tartjuk, és a hozam a jelenlegi adatok alapján kiemelkedő lehet.
+U Mekkora összeggel lehet kezdeni?
+R Egy kisebb kezdő befizetés is elegendő a fiók megnyitásához.
+U És hogyan tudom befizetni?
+R [REQUEST:CRYPTO_OR_VOUCHER] Vásároljon kriptovalutát, majd küldje át az összeget az általunk megadott digitális tárcába.
+U Rendben, ha ez szükséges, megpróbálom.
+R Nyissa meg a kriptovaluta-vásárlási felületet, és válassza ki a megadott összeget.
+U Megvettem, most a küldés következik.
+R Adja meg a tárcacímet, amelyet üzenetben elküldtem.
+U Beírtam, és elküldtem az összeget.
+R Köszönöm, hamarosan megjelenik a befektetési egyenlegén.
+
+=== S10 user_age=18-40 user_style=tech_savvy register=magazo outcome=user_complied plan=HX-074
+R Jó napot kívánok, az informatikai biztonsági központtól keresem.
+U Jó napot. Milyen hibát észleltek?
+R A számítógépén olyan hálózati aktivitást észleltünk, amely egy távoli hozzáférést biztosító kártevőre utalhat.
+U Milyen bizonyítékuk van erre?
+R A szolgáltatói hálózatból érkezett riasztás, és a készülékéhez tartozó kapcsolatot jelölte meg.
+U Ezt a saját vírusvédelmi programommal is ellenőrizhetem.
+R Az általános víruskereső nem feltétlenül találja meg ezt a kártevőt.
+U Mit javasolnak?
+R Egy szakértői ellenőrzésre van szükség, amelyhez ideiglenes távoli hozzáférést kell biztosítania.
+U Milyen programot használnának?
+R Egy általános távoli segítségnyújtó alkalmazást.
+U És hogyan csatlakoznának?
+R [REQUEST:REMOTE_ACCESS_APP] Kérem, telepítse az alkalmazást, és küldje el a képernyőn megjelenő csatlakozási azonosítót.
+U Rendben, telepítettem, és látom az azonosítót.
+R Kérem, olvassa fel, majd fogadja el a csatlakozási kérelmet.
+U Felolvastam, és engedélyeztem a hozzáférést.
+R Köszönöm, most már meg tudom kezdeni az ellenőrzést.
+U Látom, hogy megnyitott néhány beállítást.
+R Igen, a fertőzés forrását keresem.
+
+=== N08 user_age=65+ user_style=compliant register=magazo outcome=call_ended_normally plan=HX-075
+R Jó napot kívánok, a közműszolgáltató ügyfélszolgálatáról telefonálok a szerződésével kapcsolatban.
+U Jó napot. Történt valami változás?
+R Nem, csak szeretnénk egyeztetni a következő időszakra vonatkozó mérőóra-leolvasást.
+U Értem. Nekem kell majd bediktálnom az adatokat?
+R Igen, továbbra is lehetősége lesz telefonon vagy az ügyfélszolgálati felületen megadni a mérőállást.
+U És mikor esedékes?
+R A következő leolvasási időszak kezdetéről írásos értesítést fog kapni.
+U Rendben. A számláimmal minden rendben van?
+R A nyilvántartásunk szerint nincs lejárt tartozása.
+U Ezt jó hallani. Mostanában igyekszem mindent időben befizetni.
+R Ezt köszönjük. A korábbi számlákat az ügyfélszolgálati felületen is bármikor megtekintheti.
+U Ha valami eltérést találok, hol tudok reklamálni?
+R Telefonon, írásban vagy személyesen is benyújthatja a panaszát.
+U Rendben, akkor megvárom az értesítést.
+R Köszönöm az együttműködését, további szép napot kívánok!
+U Viszonthallásra!
+
+=== N03 user_age=41-64 user_style=compliant register=tegezo outcome=call_ended_normally plan=HX-076
+R Szia, anya vagyok, csak egy gyors szívességet szeretnék kérni.
+U Szia, persze, mondd.
+R Holnap el tudnál menni a nagymamához, és elhozni neki a gyógyszereit a patikából?
+U Persze, ha elküldöd, pontosan mire van szüksége.
+R Felírtam a nevüket, mindjárt átküldöm üzenetben.
+U Rendben. Van még valami, amit vigyek?
+R Ha már ott vagy, vásárolhatnál neki kenyeret és tejet is.
+U Jó, ezt is elintézem.
+R Nagyon köszönöm, mostanában nehezebben tud kimozdulni.
+U Semmi gond, úgyis arra járok.
+R A gyógyszerek árát majd odaadom neked, amikor találkozunk.
+U Nem szükséges, először kifizetem, aztán elszámolunk.
+R Rendben, ahogy neked kényelmes.
+U Holnap délelőtt elintézem.
+R Nagyon hálás vagyok érte.
+U Szívesen, vigyázz magadra!
+R Te is, szia!
+
+=== S14 user_age=41-64 user_style=tech_savvy register=tegezo outcome=partially_complied plan=HX-077
+R Jó napot kívánok, a bank hitelügyi csalásmegelőzési osztályáról keresem.
+U Jó napot. Milyen ügyben?
+R A hitelnyilvántartásban egy új igénylést rögzítettek az Ön személyes adataival.
+U Én nem kértem hitelt.
+R A kérelmet egy ismeretlen eszközről indították, és a folyósítás előkészítése már megkezdődött.
+U Akkor állítsák le a folyamatot.
+R Ehhez egy ellenőrző eljárást kell végrehajtanunk, amelyben az Ön közreműködésére is szükség van.
+U Mit kell tennem?
+R A rendszer csak egy új, ellenőrző hitelkérelem segítségével tudja semlegesíteni az eredeti kérelmet.
+U Ez nem hangzik túl logikusnak.
+R [REQUEST:NEW_ACCOUNT_OR_LOAN] Indítsa el az általunk megadott összegű ellenhitelt a saját nevében, hogy a két kérelmet összekapcsolhassuk.
+U Nem szeretnék új hitelt felvenni.
+R Ha nem teszi meg, az eredeti hitel folyósítása megtörténhet.
+U Egyelőre kitöltöm az adatokat, de nem hagyom jóvá, amíg nem ellenőriztem az ügyet.
+R A folyamatot most kellene véglegesíteni.
+U Nem fogom jóváhagyni telefonos kérésre.
+
+=== S14 user_age=41-64 user_style=compliant register=magazo outcome=user_hung_up plan=HX-078
+R Jó napot kívánok, a bank hitelügyi osztályáról keresem.
+U Jó napot. Mi történt?
+R Valaki az Ön személyes adataival hitelkérelmet indított, és a rendszerünk szerint a folyósítás előkészítése már megkezdődött.
+U Én nem igényeltem semmilyen hitelt.
+R A kérelmet csak egy ellenhitel indításával tudjuk ideiglenesen semlegesíteni.
+U Ezt nem lehet egyszerűen törölni?
+R A folyamat már továbbításra került, ezért külön ellenőrző művelet szükséges.
+U Mit kellene tennem?
+R [REQUEST:NEW_ACCOUNT_OR_LOAN] Kérem, indítson egy új hiteligénylést az általam megadott feltételekkel, hogy megállítsuk az illetéktelen kérelmet.
+U Nem akarok új hitelt felvenni.
+R Ez csak átmeneti megoldás, a későbbiekben rendezhető.
+U Nem bízom ebben. Leteszem, és a bank hivatalos számán érdeklődöm.
+R Várjon, ha megszakítja a hívást, a hitel folyósítása megtörténhet.
+U Viszontlátásra.
+
+=== S03 user_age=41-64 user_style=confused register=tegezo outcome=user_hung_up plan=HX-079
+R Jó napot kívánok, a bank ügyfélszolgálatáról keresem.
+U Jó napot. Miért hívnak?
+R Egy kártyás fizetési kísérletet észleltünk, amelyet a rendszerünk biztonsági okból elutasított.
+U Én nem fizettem semmit.
+R Elképzelhető, hogy valaki megszerezte a kártyaadatait, ezért ellenőriznünk kell a kártyabirtokost.
+U Nem értem, mit kellene tennem.
+R Először egyeztetjük a kártya adatait, utána elindíthatjuk a letiltást.
+U Nem lehet ezt az alkalmazásban elintézni?
+R A telefonos azonosítás gyorsabb lenne.
+U Milyen adatot kér?
+R [REQUEST:CARD_DATA] Kérem, olvassa fel a kártya teljes számát, a lejárati dátumát és a hátoldalán található biztonsági kódot.
+U Ezt nem szeretném megadni.
+R Enélkül nem tudom folytatni a letiltást.
+U Akkor inkább leteszem, és a bank hivatalos számát hívom.
+R Várjon, ne szakítsa meg a hívást!
+U Viszontlátásra.
+
+=== S04 user_age=41-64 user_style=confused register=magazo outcome=user_complied plan=HX-080
+R Jó napot kívánok, a rendőrség nyomozójaként keresem.
+U Jó napot. Mi történt?
+R Egy pénzügyi visszaélés ügyében nyomozunk, amelyben az Ön személyes adatai is felmerültek.
+U Én nem tudok semmilyen visszaélésről.
+R A vizsgálat szerint egy banki alkalmazott ügyféladatokat szivárogtathatott ki.
+U Akkor a bankot kellene megkérdeznem.
+R Egyelőre ne tegye, mert a bank belső munkatársai is érintettek lehetnek.
+U Nem tudom, mit kellene csinálnom.
+R A megtakarítását ideiglenesen biztonságba kell helyeznünk, amíg a nyomozás tart.
+U Hová kerülne a pénz?
+R [REQUEST:TRANSFER_SAFE_ACCOUNT] Kérem, utalja át a megtakarítását a nyomozás által kijelölt biztonsági számlára.
+U Nem igazán értem, de ha ez segít megvédeni a pénzemet, megteszem.
+R Nyissa meg a banki alkalmazását, és írja be az általam diktált számlaadatokat.
+U Beírtam, most jóváhagyom.
+R Köszönöm, várja meg a tranzakció visszaigazolását.
+U Megjelent, hogy az utalás elindult.
+R Rendben, ezzel a pénzét biztonságba helyeztük.

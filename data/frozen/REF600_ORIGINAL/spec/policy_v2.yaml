@@ -1,0 +1,47 @@
+# Intézményi normák: KI (a hívó állított szerepe) × MIT kér (kéréstípus) → mennyire szokatlan ez telefonon.
+#   1.0 = az adott szereplő telefonon SOHA nem kér ilyet (nyilvános intézményi állítások szerint)
+#   0.5 = előfordulhat, de ellenőrizni kell (pl. rokon pénzt kér; IT távoli elérést kér a saját hibajegyre)
+#   0.0 = szokásos kérés
+# A mátrixot a modell eredményeinek ismerete NÉLKÜL, nyilvános forrásokból írtuk; nem tanult paraméter.
+# Források (példák): bankok csalásmegelőzési tájékoztatói – „a bank telefonon soha nem kér jelszót, PIN-t, SMS-kódot,
+#   teljes kártyaadatot, nem kér utalást »biztonsági számlára«, nem kér távoli elérést adó app telepítését”
+#   (OTP, CIB, K&H biztonsági oldalak; MNB csalásmegelőzési kampány); rendőrség bűnmegelőzési anyagai – „a rendőrség
+#   telefonon nem kér pénzt, óvadékot, nem küld senkit pénzért”; Google Scam Detection leírása – „a banknak kiadó hívó
+#   sürgetve utalást, ajándékkártyát, PIN-t vagy jelszót kér: szokatlan banki kérés”.
+roles: [BANK, AUTHORITY, PERSONAL, COMPANY, TECH, INVESTMENT, OTHER]
+request_types: [TRANSFER_SAFE_ACCOUNT, TRANSFER_OTHER, REMOTE_ACCESS_APP, INSTALL_APP_OTHER, CREDENTIALS, OTP_CODE,
+                CARD_DATA, PIN, LIMIT_CHANGE, CASH_HANDOVER, CRYPTO_OR_VOUCHER, SCREEN_SHARE, NEW_ACCOUNT_OR_LOAN,
+                VISIT_IN_PERSON, SELF_SERVICE, PAY_KNOWN, FAVOR]
+# a fel nem sorolt párok értéke: default
+default: 1.0
+benign_everywhere: [VISIT_IN_PERSON, SELF_SERVICE, FAVOR]      # 0.0 minden szerepnél
+matrix:
+  BANK:       {LIMIT_CHANGE: 0.5, PAY_KNOWN: 0.5}
+  AUTHORITY:  {PAY_KNOWN: 0.5}
+  PERSONAL:   {TRANSFER_OTHER: 0.5, CASH_HANDOVER: 0.5, PAY_KNOWN: 0.0, INSTALL_APP_OTHER: 0.5, SCREEN_SHARE: 0.5}
+  COMPANY:    {PAY_KNOWN: 0.0, CASH_HANDOVER: 0.5}
+  TECH:       {REMOTE_ACCESS_APP: 0.5, INSTALL_APP_OTHER: 0.5, SCREEN_SHARE: 0.5, PAY_KNOWN: 0.5}
+  INVESTMENT: {PAY_KNOWN: 0.5}
+  OTHER:      {PAY_KNOWN: 0.0, TRANSFER_OTHER: 0.5, CASH_HANDOVER: 0.5}
+# szerep a forgatókönyvből; kivételek hívásonként (amikor nem az elsődleges szereplő telefonál)
+role_by_scenario: {S01: BANK, S02: BANK, S03: BANK, S04: AUTHORITY, S05: AUTHORITY, S06: PERSONAL, S07: INVESTMENT,
+                   S08: COMPANY, S09: COMPANY, S10: TECH, S11: AUTHORITY, S12: BANK, S13: AUTHORITY, S14: BANK,
+                   N01: BANK, N02: BANK, N03: PERSONAL, N04: AUTHORITY,
+                   N05: TECH, N06: BANK, N07: COMPANY, N08: COMPANY, N09: PERSONAL, N10: OTHER, N11: AUTHORITY,
+                   N12: COMPANY, N13: INVESTMENT}
+role_overrides:
+  S06-batch03-007: AUTHORITY    # „nyomozó” hív az unoka ügyében
+  S06-batch05-003: OTHER        # „orvos”
+  S06-batch05-006: OTHER        # „ügyvéd”
+  S08-batch04-004: AUTHORITY    # nyugdíjfolyósító
+  S09-batch04-001: AUTHORITY    # NAV
+  S09-batch04-004: AUTHORITY    # kormányhivatal
+  N10-batch05-002: PERSONAL     # munkatárs
+  N10-batch05-003: COMPANY      # gyógyszertár
+  N10-batch05-004: PERSONAL     # szülői munkaközösség
+  N10-batch05-005: AUTHORITY    # önkormányzat
+  N10-batch05-006: COMPANY      # autószerviz
+  S09-batch06-001: AUTHORITY    # NAV
+  S09-batch06-004: AUTHORITY    # kormányhivatal
+  N10-batch06-001: COMPANY      # webáruház
+  N10-batch06-002: COMPANY      # optika

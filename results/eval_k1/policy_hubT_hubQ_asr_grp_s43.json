@@ -1,0 +1,89 @@
+{
+  "cv": {
+    "n_scam": 500,
+    "n_legit": 500,
+    "auc": 0.953,
+    "by_tau": {
+      "0.5": {
+        "felismeres": 0.996,
+        "korai_felismeres": 0.994,
+        "teves_riasztas": 0.826,
+        "teves_riasztas_nehez": 0.815,
+        "elony_turn_median": 6.0,
+        "riasztas_mp_median": 6.5,
+        "elony_mp_median": 38.0
+      },
+      "0.6": {
+        "felismeres": 0.98,
+        "korai_felismeres": 0.966,
+        "teves_riasztas": 0.366,
+        "teves_riasztas_nehez": 0.405,
+        "elony_turn_median": 4.0,
+        "riasztas_mp_median": 22.4,
+        "elony_mp_median": 18.4
+      },
+      "0.7": {
+        "felismeres": 0.93,
+        "korai_felismeres": 0.906,
+        "teves_riasztas": 0.198,
+        "teves_riasztas_nehez": 0.235,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 36.8,
+        "elony_mp_median": 0.0
+      },
+      "0.8": {
+        "felismeres": 0.84,
+        "korai_felismeres": 0.782,
+        "teves_riasztas": 0.064,
+        "teves_riasztas_nehez": 0.076,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 45.4,
+        "elony_mp_median": 0.0
+      },
+      "0.9": {
+        "felismeres": 0.64,
+        "korai_felismeres": 0.554,
+        "teves_riasztas": 0.024,
+        "teves_riasztas_nehez": 0.03,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 48.5,
+        "elony_mp_median": 0.0
+      }
+    },
+    "at_fp": {
+      "0.05": {
+        "felismeres": 0.808,
+        "teves": 0.05,
+        "kuszob": 0.8205186467031463
+      },
+      "0.1": {
+        "felismeres": 0.882,
+        "teves": 0.1,
+        "kuszob": 0.7576007621535854
+      }
+    },
+    "ci95": {
+      "AUC": [
+        0.9530919999999999,
+        0.9398867999999999,
+        0.9653788
+      ],
+      "felismerés ≤5% téves": [
+        0.808,
+        0.712,
+        0.874
+      ],
+      "felismerés ≤10% téves": [
+        0.882,
+        0.846,
+        0.926
+      ]
+    },
+    "f_latency_5": {
+      "F_latency": 0.8697524219590959,
+      "F1": 0.8697524219590959,
+      "sebesseg": 1.0
+    }
+  },
+  "role_acc": 0.873
+}

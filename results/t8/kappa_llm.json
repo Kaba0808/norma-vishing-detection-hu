@@ -1,0 +1,98 @@
+{
+ "name": "llm",
+ "n": 150,
+ "tags": {
+  "AUTH": {
+   "kappa": [
+    0.386,
+    0.219,
+    0.549
+   ],
+   "n_corpus": 12,
+   "n_annot": 40
+  },
+  "THREAT": {
+   "kappa": [
+    0.464,
+    0.266,
+    0.637
+   ],
+   "n_corpus": 14,
+   "n_annot": 31
+  },
+  "URGENCY": {
+   "kappa": [
+    0.585,
+    0.394,
+    0.752
+   ],
+   "n_corpus": 24,
+   "n_annot": 25
+  },
+  "ISOLATION": {
+   "kappa": [
+    0.902,
+    0.73,
+    1.0
+   ],
+   "n_corpus": 10,
+   "n_annot": 12
+  },
+  "TRUST": {
+   "kappa": [
+    0.323,
+    0.111,
+    0.538
+   ],
+   "n_corpus": 21,
+   "n_annot": 18
+  },
+  "PROBE": {
+   "kappa": [
+    0.846,
+    0.599,
+    1.0
+   ],
+   "n_corpus": 11,
+   "n_annot": 10
+  },
+  "OBJECTION": {
+   "kappa": [
+    0.407,
+    0.197,
+    0.586
+   ],
+   "n_corpus": 21,
+   "n_annot": 27
+  },
+  "REQUEST": {
+   "kappa": [
+    0.808,
+    0.708,
+    0.892
+   ],
+   "n_corpus": 60,
+   "n_annot": 64
+  },
+  "SAFE_ADVICE": {
+   "kappa": [
+    0.926,
+    0.797,
+    1.0
+   ],
+   "n_corpus": 14,
+   "n_annot": 16
+  }
+ },
+ "request": {
+  "type_kappa_incl_NINCS": [
+   0.805,
+   0.722,
+   0.882
+  ],
+  "type_agreement_when_both_request": [
+   0.893,
+   56
+  ]
+ }
+}

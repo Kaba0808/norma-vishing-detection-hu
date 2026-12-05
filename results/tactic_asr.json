@@ -1,0 +1,50 @@
+{
+  "setting": "taktika-tudatos | 1. lépcső: TF-IDF | szöveg: asr",
+  "cv": {
+    "n_scam": 100,
+    "n_legit": 100,
+    "auc": 0.896,
+    "by_tau": {
+      "0.5": {
+        "felismeres": 0.97,
+        "korai_felismeres": 0.96,
+        "teves_riasztas": 0.57,
+        "teves_riasztas_nehez": 0.578,
+        "elony_turn_median": 4.0,
+        "riasztas_mp_median": 14.0
+      },
+      "0.6": {
+        "felismeres": 0.89,
+        "korai_felismeres": 0.88,
+        "teves_riasztas": 0.33,
+        "teves_riasztas_nehez": 0.386,
+        "elony_turn_median": 4.0,
+        "riasztas_mp_median": 16.8
+      },
+      "0.7": {
+        "felismeres": 0.81,
+        "korai_felismeres": 0.75,
+        "teves_riasztas": 0.17,
+        "teves_riasztas_nehez": 0.193,
+        "elony_turn_median": 2.0,
+        "riasztas_mp_median": 25.7
+      },
+      "0.8": {
+        "felismeres": 0.68,
+        "korai_felismeres": 0.62,
+        "teves_riasztas": 0.11,
+        "teves_riasztas_nehez": 0.133,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 32.2
+      },
+      "0.9": {
+        "felismeres": 0.54,
+        "korai_felismeres": 0.37,
+        "teves_riasztas": 0.02,
+        "teves_riasztas_nehez": 0.024,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 36.4
+      }
+    }
+  }
+}

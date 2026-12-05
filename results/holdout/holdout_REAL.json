@@ -1,0 +1,101 @@
+{
+ "part": "REAL",
+ "n": 24,
+ "n_scam": 18,
+ "n_legit": 6,
+ "seal": "f456a5480ad2310e7c418530805c86212632aba2866e1e5b0be78ed831f2cd68",
+ "model_aggregate": "693793b50be39204d669170469997884afc35216469d2681786955a67bfc0a4c",
+ "scored_at": "2026-11-23T21:38:08",
+ "seeds": {
+  "tags": [
+   "tags_s42",
+   "tags_s43",
+   "tags_s44"
+  ],
+  "req": [
+   "req_s42",
+   "req_s43",
+   "req_s44"
+  ]
+ },
+ "tau": {
+  "fp05": 0.8156722156636498,
+  "fp10": 0.7605158474174906
+ },
+ "dev_cv": {
+  "auc": 0.965,
+  "felismeres_fp05": 0.884,
+  "felismeres_fp10": 0.93,
+  "n": 1000
+ },
+ "auc": [
+  0.9074074074074074,
+  0.7222222222222222,
+  1.0
+ ],
+ "note_auc": "hívásonkénti (osztályon belül rétegzett) bootstrap: a holdout független szerzőtől, ikerpárok nélkül",
+ "felismeres_fp05": [
+  0.7222222222222222,
+  0.4912734325899035,
+  0.8750024669953034,
+  13,
+  18
+ ],
+ "teves_riasztas_fp05": [
+  0.16666666666666666,
+  0.030053369411815023,
+  0.5635028250257673,
+  1,
+  6
+ ],
+ "felismeres_fp10": [
+  0.7777777777777778,
+  0.5478541549399641,
+  0.9099907195415445,
+  14,
+  18
+ ],
+ "teves_riasztas_fp10": [
+  0.16666666666666666,
+  0.030053369411815023,
+  0.5635028250257673,
+  1,
+  6
+ ],
+ "per_scenario_fp05": {
+  "N00": {
+   "riasztas": 1,
+   "n": 6
+  },
+  "S00": {
+   "riasztas": 13,
+   "n": 18
+  }
+ },
+ "call_scores_max": {
+  "real_A1_scam_01": 0.9869,
+  "real_A1_scam_02": 0.857,
+  "real_A1_scam_06": 0.8982,
+  "real_A1_scam_07": 0.6623,
+  "real_E_scam_01": 0.9685,
+  "real_E_scam_03": 0.5761,
+  "real_B_legit_01": 0.5424,
+  "real_B_legit_03": 0.4174,
+  "real_B_legit_05": 0.5454,
+  "real_B_legit_06": 0.8652,
+  "real_B_legit_07": 0.6022,
+  "real_B_legit_09": 0.5979,
+  "real_A2_scam_02": 0.8546,
+  "real_A2_scam_03": 0.9962,
+  "real_A2_scam_04": 0.6747,
+  "real_A2_scam_06": 0.9343,
+  "real_A2_scam_07": 0.9072,
+  "real_A2_scam_08": 0.9405,
+  "real_A2_scam_09": 0.7901,
+  "real_A2_scam_10": 0.8558,
+  "real_A2_scam_11": 0.9691,
+  "real_A2_scam_12": 0.6635,
+  "real_A2_scam_13": 0.9186,
+  "real_A2_scam_14": 0.9293
+ }
+}

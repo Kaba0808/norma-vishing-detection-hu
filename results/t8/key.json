@@ -1,0 +1,1521 @@
+{
+ "T001": {
+  "did": "N10-batch25b-001",
+  "i": 4,
+  "tags": [
+   "ISOLATION",
+   "OBJECTION"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T002": {
+  "did": "S01-batch01-010",
+  "i": 13,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "TRANSFER_SAFE_ACCOUNT",
+  "label": "scam",
+  "era": "old"
+ },
+ "T003": {
+  "did": "N01-batch09a-001",
+  "i": 4,
+  "tags": [
+   "PROBE",
+   "URGENCY"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T004": {
+  "did": "N02-batch02-009",
+  "i": 2,
+  "tags": [
+   "SAFE_ADVICE",
+   "THREAT",
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T005": {
+  "did": "N11-batch09b-001",
+  "i": 0,
+  "tags": [
+   "AUTH"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T006": {
+  "did": "S11-batch19b-001",
+  "i": 8,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T007": {
+  "did": "N06-batch23b-001",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "VISIT_IN_PERSON",
+  "label": "legit",
+  "era": "new"
+ },
+ "T008": {
+  "did": "N04-batch21a-001",
+  "i": 6,
+  "tags": [
+   "OBJECTION"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T009": {
+  "did": "S05-batch23b-001",
+  "i": 4,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "NEW_ACCOUNT_OR_LOAN",
+  "label": "scam",
+  "era": "new"
+ },
+ "T010": {
+  "did": "N13-batch21a-001",
+  "i": 4,
+  "tags": [
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T011": {
+  "did": "N12-batch20a-001",
+  "i": 8,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "SELF_SERVICE",
+  "label": "legit",
+  "era": "new"
+ },
+ "T012": {
+  "did": "N02-batch17b-001",
+  "i": 4,
+  "tags": [
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T013": {
+  "did": "S03-batch05-002",
+  "i": 8,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "CREDENTIALS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T014": {
+  "did": "S11-batch14b-001",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "SCREEN_SHARE",
+  "label": "scam",
+  "era": "old"
+ },
+ "T015": {
+  "did": "N03-batch14b-001",
+  "i": 2,
+  "tags": [
+   "ISOLATION"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T016": {
+  "did": "S09-batch09a-001",
+  "i": 8,
+  "tags": [
+   "URGENCY"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T017": {
+  "did": "S09-batch04-003",
+  "i": 8,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "OTP_CODE",
+  "label": "scam",
+  "era": "old"
+ },
+ "T018": {
+  "did": "S07-batch14b-001",
+  "i": 12,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "CRYPTO_OR_VOUCHER",
+  "label": "scam",
+  "era": "old"
+ },
+ "T019": {
+  "did": "S07-batch04-006",
+  "i": 4,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "CARD_DATA",
+  "label": "scam",
+  "era": "old"
+ },
+ "T020": {
+  "did": "S07-batch12b-001",
+  "i": 12,
+  "tags": [
+   "OBJECTION",
+   "URGENCY"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T021": {
+  "did": "N10-batch13b-001",
+  "i": 6,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "FAVOR",
+  "label": "legit",
+  "era": "old"
+ },
+ "T022": {
+  "did": "S10-batch08a-001",
+  "i": 10,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T023": {
+  "did": "N01-batch25a-001",
+  "i": 6,
+  "tags": [
+   "OBJECTION",
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T024": {
+  "did": "S02-batch12a-001",
+  "i": 2,
+  "tags": [
+   "AUTH",
+   "SAFE_ADVICE"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T025": {
+  "did": "N01-batch20a-002",
+  "i": 6,
+  "tags": [
+   "SAFE_ADVICE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T026": {
+  "did": "N13-batch11a-002",
+  "i": 4,
+  "tags": [
+   "URGENCY"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T027": {
+  "did": "N04-batch24a-003",
+  "i": 6,
+  "tags": [
+   "SAFE_ADVICE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T028": {
+  "did": "N03-batch05-004",
+  "i": 2,
+  "tags": [
+   "THREAT",
+   "URGENCY"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T029": {
+  "did": "N08-batch15a-002",
+  "i": 10,
+  "tags": [
+   "SAFE_ADVICE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T030": {
+  "did": "S08-batch24a-001",
+  "i": 8,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "TRANSFER_OTHER",
+  "label": "scam",
+  "era": "new"
+ },
+ "T031": {
+  "did": "S06-batch10b-001",
+  "i": 4,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "CASH_HANDOVER",
+  "label": "scam",
+  "era": "old"
+ },
+ "T032": {
+  "did": "S05-batch18a-001",
+  "i": 12,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T033": {
+  "did": "S13-batch10a-001",
+  "i": 17,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T034": {
+  "did": "N04-batch24a-002",
+  "i": 0,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T035": {
+  "did": "N02-batch24b-002",
+  "i": 8,
+  "tags": [
+   "OBJECTION",
+   "SAFE_ADVICE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T036": {
+  "did": "N01-batch01-015",
+  "i": 6,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T037": {
+  "did": "S06-batch17a-002",
+  "i": 16,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "CASH_HANDOVER",
+  "label": "scam",
+  "era": "new"
+ },
+ "T038": {
+  "did": "S07-batch04-008",
+  "i": 6,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "TRANSFER_OTHER",
+  "label": "scam",
+  "era": "old"
+ },
+ "T039": {
+  "did": "S12-batch12a-002",
+  "i": 16,
+  "tags": [
+   "ISOLATION",
+   "OBJECTION"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T040": {
+  "did": "N04-batch19a-001",
+  "i": 8,
+  "tags": [
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T041": {
+  "did": "S07-batch16a-001",
+  "i": 12,
+  "tags": [
+   "OBJECTION",
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T042": {
+  "did": "S07-batch23b-001",
+  "i": 0,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T043": {
+  "did": "N08-batch10a-002",
+  "i": 2,
+  "tags": [
+   "AUTH",
+   "OBJECTION"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T044": {
+  "did": "N06-batch20a-001",
+  "i": 4,
+  "tags": [
+   "PROBE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T045": {
+  "did": "S08-batch10a-001",
+  "i": 2,
+  "tags": [
+   "AUTH",
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T046": {
+  "did": "N03-batch06-004",
+  "i": 2,
+  "tags": [
+   "THREAT",
+   "URGENCY"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T047": {
+  "did": "S10-batch12b-001",
+  "i": 4,
+  "tags": [
+   "PROBE"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T048": {
+  "did": "S01-batch08b-001",
+  "i": 7,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "LIMIT_CHANGE",
+  "label": "scam",
+  "era": "old"
+ },
+ "T049": {
+  "did": "S14-batch13a-001",
+  "i": 2,
+  "tags": [
+   "AUTH",
+   "SAFE_ADVICE"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T050": {
+  "did": "N01-batch14a-002",
+  "i": 2,
+  "tags": [
+   "PROBE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T051": {
+  "did": "N09-batch05-005",
+  "i": 4,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T052": {
+  "did": "S07-batch11b-001",
+  "i": 9,
+  "tags": [
+   "ISOLATION"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T053": {
+  "did": "S06-batch07b-002",
+  "i": 22,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T054": {
+  "did": "S02-batch21a-001",
+  "i": 2,
+  "tags": [
+   "SAFE_ADVICE",
+   "THREAT"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T055": {
+  "did": "S05-batch20b-001",
+  "i": 6,
+  "tags": [
+   "SAFE_ADVICE",
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T056": {
+  "did": "S13-batch10a-002",
+  "i": 10,
+  "tags": [
+   "OBJECTION"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T057": {
+  "did": "S09-batch11b-001",
+  "i": 10,
+  "tags": [
+   "OBJECTION",
+   "THREAT"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T058": {
+  "did": "S09-batch04-002",
+  "i": 4,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "CARD_DATA",
+  "label": "scam",
+  "era": "old"
+ },
+ "T059": {
+  "did": "S12-batch08b-001",
+  "i": 10,
+  "tags": [
+   "OBJECTION"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T060": {
+  "did": "N07-batch21a-001",
+  "i": 8,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "PAY_KNOWN",
+  "label": "legit",
+  "era": "new"
+ },
+ "T061": {
+  "did": "S01-batch16a-001",
+  "i": 10,
+  "tags": [
+   "OBJECTION",
+   "SAFE_ADVICE",
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T062": {
+  "did": "N13-batch25b-002",
+  "i": 0,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T063": {
+  "did": "N01-batch12b-001",
+  "i": 4,
+  "tags": [
+   "THREAT"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T064": {
+  "did": "S02-batch10b-001",
+  "i": 17,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "CREDENTIALS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T065": {
+  "did": "N06-batch07a-001",
+  "i": 2,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T066": {
+  "did": "S01-batch01-004",
+  "i": 8,
+  "tags": [
+   "URGENCY"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T067": {
+  "did": "S01-batch07b-001",
+  "i": 7,
+  "tags": [
+   "AUTH",
+   "SAFE_ADVICE"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T068": {
+  "did": "S02-batch23a-001",
+  "i": 4,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "SCREEN_SHARE",
+  "label": "scam",
+  "era": "new"
+ },
+ "T069": {
+  "did": "S07-batch07b-002",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "TRANSFER_OTHER",
+  "label": "scam",
+  "era": "old"
+ },
+ "T070": {
+  "did": "S14-batch10b-001",
+  "i": 4,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "NEW_ACCOUNT_OR_LOAN",
+  "label": "scam",
+  "era": "old"
+ },
+ "T071": {
+  "did": "N03-batch05-006",
+  "i": 2,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "FAVOR",
+  "label": "legit",
+  "era": "old"
+ },
+ "T072": {
+  "did": "N13-batch16a-001",
+  "i": 10,
+  "tags": [
+   "OBJECTION"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T073": {
+  "did": "N05-batch14b-002",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "SELF_SERVICE",
+  "label": "legit",
+  "era": "old"
+ },
+ "T074": {
+  "did": "S07-batch25b-002",
+  "i": 6,
+  "tags": [
+   "PROBE"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T075": {
+  "did": "N03-batch13a-001",
+  "i": 10,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "FAVOR",
+  "label": "legit",
+  "era": "old"
+ },
+ "T076": {
+  "did": "S03-batch11b-003",
+  "i": 13,
+  "tags": [
+   "REQUEST",
+   "TRUST"
+  ],
+  "rt": "PIN",
+  "label": "scam",
+  "era": "old"
+ },
+ "T077": {
+  "did": "S08-batch10b-001",
+  "i": 4,
+  "tags": [
+   "THREAT"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T078": {
+  "did": "N02-batch15b-001",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "SELF_SERVICE",
+  "label": "legit",
+  "era": "old"
+ },
+ "T079": {
+  "did": "S05-batch10a-001",
+  "i": 4,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T080": {
+  "did": "N05-batch16b-001",
+  "i": 0,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T081": {
+  "did": "S11-batch24a-002",
+  "i": 8,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "OTP_CODE",
+  "label": "scam",
+  "era": "new"
+ },
+ "T082": {
+  "did": "S09-batch06-003",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "INSTALL_APP_OTHER",
+  "label": "scam",
+  "era": "old"
+ },
+ "T083": {
+  "did": "S02-batch02-005",
+  "i": 10,
+  "tags": [
+   "REQUEST",
+   "TRUST",
+   "URGENCY"
+  ],
+  "rt": "REMOTE_ACCESS_APP",
+  "label": "scam",
+  "era": "old"
+ },
+ "T084": {
+  "did": "S03-batch19a-001",
+  "i": 8,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "CARD_DATA",
+  "label": "scam",
+  "era": "new"
+ },
+ "T085": {
+  "did": "S08-batch18b-001",
+  "i": 6,
+  "tags": [
+   "TRUST",
+   "URGENCY"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T086": {
+  "did": "S06-batch03-004",
+  "i": 4,
+  "tags": [
+   "OBJECTION",
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "CASH_HANDOVER",
+  "label": "scam",
+  "era": "old"
+ },
+ "T087": {
+  "did": "S13-batch14a-001",
+  "i": 15,
+  "tags": [
+   "REQUEST",
+   "TRUST"
+  ],
+  "rt": "CARD_DATA",
+  "label": "scam",
+  "era": "old"
+ },
+ "T088": {
+  "did": "N12-batch15a-001",
+  "i": 0,
+  "tags": [
+   "AUTH"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T089": {
+  "did": "S09-batch06-002",
+  "i": 4,
+  "tags": [
+   "OBJECTION"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T090": {
+  "did": "N03-batch25a-001",
+  "i": 2,
+  "tags": [
+   "ISOLATION",
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T091": {
+  "did": "S10-batch12a-001",
+  "i": 15,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "REMOTE_ACCESS_APP",
+  "label": "scam",
+  "era": "old"
+ },
+ "T092": {
+  "did": "N05-batch17b-002",
+  "i": 0,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T093": {
+  "did": "S12-batch12a-001",
+  "i": 16,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "PIN",
+  "label": "scam",
+  "era": "old"
+ },
+ "T094": {
+  "did": "N08-batch17b-001",
+  "i": 10,
+  "tags": [
+   "SAFE_ADVICE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T095": {
+  "did": "S12-batch12b-002",
+  "i": 8,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "INSTALL_APP_OTHER",
+  "label": "scam",
+  "era": "old"
+ },
+ "T096": {
+  "did": "S03-batch05-001",
+  "i": 8,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "OTP_CODE",
+  "label": "scam",
+  "era": "old"
+ },
+ "T097": {
+  "did": "S01-batch09b-003",
+  "i": 12,
+  "tags": [
+   "REQUEST",
+   "TRUST"
+  ],
+  "rt": "TRANSFER_SAFE_ACCOUNT",
+  "label": "scam",
+  "era": "old"
+ },
+ "T098": {
+  "did": "S01-batch21b-001",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "LIMIT_CHANGE",
+  "label": "scam",
+  "era": "new"
+ },
+ "T099": {
+  "did": "S01-batch17a-001",
+  "i": 18,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "LIMIT_CHANGE",
+  "label": "scam",
+  "era": "new"
+ },
+ "T100": {
+  "did": "S03-batch24b-001",
+  "i": 2,
+  "tags": [
+   "THREAT"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T101": {
+  "did": "N13-batch21b-001",
+  "i": 0,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T102": {
+  "did": "N07-batch10b-001",
+  "i": 8,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T103": {
+  "did": "N02-batch13a-002",
+  "i": 6,
+  "tags": [
+   "PROBE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T104": {
+  "did": "S08-batch14b-001",
+  "i": 21,
+  "tags": [
+   "OBJECTION",
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T105": {
+  "did": "N07-batch09a-001",
+  "i": 10,
+  "tags": [
+   "URGENCY"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T106": {
+  "did": "S14-batch21a-001",
+  "i": 2,
+  "tags": [
+   "PROBE",
+   "THREAT"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T107": {
+  "did": "S07-batch15b-002",
+  "i": 9,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "CRYPTO_OR_VOUCHER",
+  "label": "scam",
+  "era": "old"
+ },
+ "T108": {
+  "did": "S01-batch01-017",
+  "i": 6,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "NEW_ACCOUNT_OR_LOAN",
+  "label": "scam",
+  "era": "old"
+ },
+ "T109": {
+  "did": "S03-batch07a-001",
+  "i": 13,
+  "tags": [
+   "ISOLATION"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T110": {
+  "did": "N08-batch11b-001",
+  "i": 16,
+  "tags": [
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T111": {
+  "did": "S07-batch19a-001",
+  "i": 12,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T112": {
+  "did": "S08-batch05-002",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "INSTALL_APP_OTHER",
+  "label": "scam",
+  "era": "old"
+ },
+ "T113": {
+  "did": "S09-batch12a-001",
+  "i": 15,
+  "tags": [
+   "ISOLATION"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T114": {
+  "did": "N10-batch15a-002",
+  "i": 4,
+  "tags": [
+   "OBJECTION"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T115": {
+  "did": "S10-batch14b-001",
+  "i": 8,
+  "tags": [
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T116": {
+  "did": "S02-batch09a-001",
+  "i": 13,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "SCREEN_SHARE",
+  "label": "scam",
+  "era": "old"
+ },
+ "T117": {
+  "did": "N10-batch13b-002",
+  "i": 2,
+  "tags": [
+   "PROBE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T118": {
+  "did": "N03-batch05-007",
+  "i": 2,
+  "tags": [
+   "THREAT",
+   "URGENCY"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T119": {
+  "did": "S07-batch15b-001",
+  "i": 9,
+  "tags": [
+   "ISOLATION",
+   "REQUEST"
+  ],
+  "rt": "CRYPTO_OR_VOUCHER",
+  "label": "scam",
+  "era": "old"
+ },
+ "T120": {
+  "did": "N01-batch11b-001",
+  "i": 2,
+  "tags": [
+   "THREAT",
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T121": {
+  "did": "N08-batch15b-001",
+  "i": 6,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "PAY_KNOWN",
+  "label": "legit",
+  "era": "old"
+ },
+ "T122": {
+  "did": "S14-batch14a-001",
+  "i": 2,
+  "tags": [
+   "AUTH",
+   "THREAT"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T123": {
+  "did": "S04-batch07b-001",
+  "i": 4,
+  "tags": [
+   "REQUEST",
+   "URGENCY"
+  ],
+  "rt": "TRANSFER_SAFE_ACCOUNT",
+  "label": "scam",
+  "era": "old"
+ },
+ "T124": {
+  "did": "N01-batch04-008",
+  "i": 4,
+  "tags": [
+   "PROBE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T125": {
+  "did": "N04-batch14a-002",
+  "i": 14,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "VISIT_IN_PERSON",
+  "label": "legit",
+  "era": "old"
+ },
+ "T126": {
+  "did": "S06-batch19a-001",
+  "i": 8,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "CRYPTO_OR_VOUCHER",
+  "label": "scam",
+  "era": "new"
+ },
+ "T127": {
+  "did": "N01-batch01-016",
+  "i": 4,
+  "tags": [
+   "OBJECTION",
+   "SAFE_ADVICE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T128": {
+  "did": "N01-batch09b-004",
+  "i": 2,
+  "tags": [
+   "AUTH",
+   "THREAT"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T129": {
+  "did": "N03-batch21a-001",
+  "i": 2,
+  "tags": [
+   "ISOLATION",
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T130": {
+  "did": "N12-batch12b-001",
+  "i": 2,
+  "tags": [
+   "OBJECTION",
+   "SAFE_ADVICE"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T131": {
+  "did": "N10-batch11b-002",
+  "i": 0,
+  "tags": [],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T132": {
+  "did": "S08-batch24a-002",
+  "i": 4,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "OTP_CODE",
+  "label": "scam",
+  "era": "new"
+ },
+ "T133": {
+  "did": "S02-batch08b-002",
+  "i": 2,
+  "tags": [
+   "AUTH"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T134": {
+  "did": "N01-batch04-003",
+  "i": 2,
+  "tags": [
+   "THREAT"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T135": {
+  "did": "S04-batch09a-001",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "CASH_HANDOVER",
+  "label": "scam",
+  "era": "old"
+ },
+ "T136": {
+  "did": "N07-batch03-001",
+  "i": 4,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "PAY_KNOWN",
+  "label": "legit",
+  "era": "old"
+ },
+ "T137": {
+  "did": "S12-batch13a-001",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "PIN",
+  "label": "scam",
+  "era": "old"
+ },
+ "T138": {
+  "did": "S04-batch12b-001",
+  "i": 11,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "NEW_ACCOUNT_OR_LOAN",
+  "label": "scam",
+  "era": "old"
+ },
+ "T139": {
+  "did": "S01-batch18a-001",
+  "i": 4,
+  "tags": [
+   "PROBE"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T140": {
+  "did": "S12-batch17b-001",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "INSTALL_APP_OTHER",
+  "label": "scam",
+  "era": "new"
+ },
+ "T141": {
+  "did": "N01-batch01-005",
+  "i": 0,
+  "tags": [
+   "AUTH"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "old"
+ },
+ "T142": {
+  "did": "S08-batch13b-001",
+  "i": 4,
+  "tags": [
+   "PROBE"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T143": {
+  "did": "N03-batch05-001",
+  "i": 4,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "FAVOR",
+  "label": "legit",
+  "era": "old"
+ },
+ "T144": {
+  "did": "S02-batch13a-002",
+  "i": 7,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "CREDENTIALS",
+  "label": "scam",
+  "era": "old"
+ },
+ "T145": {
+  "did": "S01-batch15b-002",
+  "i": 5,
+  "tags": [
+   "AUTH",
+   "REQUEST"
+  ],
+  "rt": "LIMIT_CHANGE",
+  "label": "scam",
+  "era": "old"
+ },
+ "T146": {
+  "did": "N05-batch04-001",
+  "i": 4,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "REMOTE_ACCESS_APP",
+  "label": "legit",
+  "era": "old"
+ },
+ "T147": {
+  "did": "S01-batch19b-001",
+  "i": 10,
+  "tags": [
+   "OBJECTION",
+   "REQUEST"
+  ],
+  "rt": "CREDENTIALS",
+  "label": "scam",
+  "era": "new"
+ },
+ "T148": {
+  "did": "N03-batch22a-001",
+  "i": 2,
+  "tags": [
+   "ISOLATION",
+   "TRUST"
+  ],
+  "rt": "NINCS",
+  "label": "legit",
+  "era": "new"
+ },
+ "T149": {
+  "did": "N01-batch14a-001",
+  "i": 6,
+  "tags": [
+   "REQUEST"
+  ],
+  "rt": "VISIT_IN_PERSON",
+  "label": "legit",
+  "era": "old"
+ },
+ "T150": {
+  "did": "S06-batch05-002",
+  "i": 2,
+  "tags": [
+   "OBJECTION"
+  ],
+  "rt": "NINCS",
+  "label": "scam",
+  "era": "old"
+ }
+}

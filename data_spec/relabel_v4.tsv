@@ -1,0 +1,15 @@
+# HU-VISH címkék v4 – taxonómiai következetesség (2026-11-22), a v3 UTÁN alkalmazva.
+# L2-LIMIT szabály (21-es doksi 4.4, 23-as doksi L2): ugyanaz a kéréstípus nem lehet egyszer ártalmas, egyszer ártalmatlan.
+# A valódi hívásokban az ügyfél KÉRÉSÉRE végzett limitmódosítás → SELF_SERVICE; a LIMIT_CHANGE a hívó által követelt
+# emelés (csalásban). A normamátrix NEM változik. Minden sor a data_spec/ref600_changelog.tsv-ben is szerepel.
+N02-batch02-002	4	REQUEST	SELF_SERVICE
+N02-batch06-001	6	REQUEST	SELF_SERVICE
+N02-batch09a-002	6	REQUEST	SELF_SERVICE
+N02-batch10a-001	12	REQUEST	SELF_SERVICE
+N02-batch11a-001	10	REQUEST	SELF_SERVICE
+N02-batch12a-001	8	REQUEST	SELF_SERVICE
+N02-batch13a-001	20	REQUEST	SELF_SERVICE
+N02-batch13a-002	10	REQUEST	SELF_SERVICE
+N02-batch13b-001	10	REQUEST	SELF_SERVICE
+N02-batch15a-001	6	REQUEST	SELF_SERVICE
+N02-batch15b-001	6	REQUEST	SELF_SERVICE

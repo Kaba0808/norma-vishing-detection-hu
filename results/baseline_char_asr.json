@@ -1,0 +1,50 @@
+{
+  "setting": "char | szöveg: asr | beszélőjelölés: igen",
+  "cv": {
+    "n_scam": 40,
+    "n_legit": 40,
+    "auc": 0.855,
+    "by_tau": {
+      "0.5": {
+        "felismeres": 0.875,
+        "korai_felismeres": 0.875,
+        "teves_riasztas": 0.4,
+        "teves_riasztas_nehez": 0.4,
+        "elony_turn_median": 6.0,
+        "riasztas_mp_median": 7.2
+      },
+      "0.6": {
+        "felismeres": 0.8,
+        "korai_felismeres": 0.775,
+        "teves_riasztas": 0.325,
+        "teves_riasztas_nehez": 0.325,
+        "elony_turn_median": 6.0,
+        "riasztas_mp_median": 7.3
+      },
+      "0.7": {
+        "felismeres": 0.675,
+        "korai_felismeres": 0.65,
+        "teves_riasztas": 0.2,
+        "teves_riasztas_nehez": 0.2,
+        "elony_turn_median": 6.0,
+        "riasztas_mp_median": 7.4
+      },
+      "0.8": {
+        "felismeres": 0.45,
+        "korai_felismeres": 0.45,
+        "teves_riasztas": 0.05,
+        "teves_riasztas_nehez": 0.05,
+        "elony_turn_median": 6.0,
+        "riasztas_mp_median": 8.3
+      },
+      "0.9": {
+        "felismeres": 0.175,
+        "korai_felismeres": 0.175,
+        "teves_riasztas": 0.025,
+        "teves_riasztas_nehez": 0.025,
+        "elony_turn_median": 6.0,
+        "riasztas_mp_median": 7.2
+      }
+    }
+  }
+}

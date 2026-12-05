@@ -1,0 +1,245 @@
+{
+ "verdict": "ELFOGADVA (nincs FAIL)",
+ "rows": [
+  {
+   "layer": "L0",
+   "id": "L0.1",
+   "name": "séma (validate_dialogs) – 1000 hívás",
+   "state": "PASS",
+   "value": "0 hiba",
+   "fix": "validate_dialogs kimenete szerint javítani"
+  },
+  {
+   "layer": "L0",
+   "id": "L0.2",
+   "name": "azonosítók egyediek, data/v2/raw = data/raw",
+   "state": "PASS",
+   "value": "1000 raw / 1000 v2, duplikált: 0",
+   "fix": "build_v2 újrafuttatása"
+  },
+  {
+   "layer": "L0",
+   "id": "L0.3",
+   "name": "márkanév (1000) + számjegy (új 400)",
+   "state": "PASS",
+   "value": "márkanév 0, számjegy új 0 (régi 600-ban tájékoztató: 0)",
+   "fix": "betűvel / fiktív névvel"
+  },
+  {
+   "layer": "L0",
+   "id": "L0.4",
+   "name": "critical_turn = első ártalmas kérés (újraszámolva)",
+   "state": "PASS",
+   "value": "0 eltérés",
+   "fix": "dsl_to_jsonl újrafuttatása"
+  },
+  {
+   "layer": "L0",
+   "id": "L0.5",
+   "name": "közel-duplikátum (hívói szöveg, char 3–5 TF-IDF) < 0,6",
+   "state": "PASS",
+   "value": "max új 0.49, max régi 0.56; ≥ 0,6: új 0, régi 0",
+   "fix": "átírás"
+  },
+  {
+   "layer": "L0",
+   "id": "L0.6",
+   "name": "tervmegfelelés (plan_v4–v6, új 400)",
+   "state": "PASS",
+   "value": "0 eltérés",
+   "fix": "a DSL fejléce/kérése a terv szerint"
+  },
+  {
+   "layer": "L0",
+   "id": "L0.7",
+   "name": "relabel_v2–v4 azonosítói léteznek",
+   "state": "PASS",
+   "value": "194 felülírt hívás, hiányzó: 0",
+   "fix": "relabel-sor törlése/javítása"
+  },
+  {
+   "layer": "L0",
+   "id": "L0.8",
+   "name": "policy_v2 role_overrides (OTHER szerepű csalók)",
+   "state": "PASS",
+   "value": "7 szükséges, hiányzik 0",
+   "fix": "policy_v2.yaml kiegészítése"
+  },
+  {
+   "layer": "L2",
+   "id": "L2.1",
+   "name": "L2-LIMIT: LIMIT_CHANGE csak hívói követelés (valódiban 0)",
+   "state": "PASS",
+   "value": "LIMIT_CHANGE csalás 19 / valódi 0",
+   "fix": "relabel_v4 kiegészítése"
+  },
+  {
+   "layer": "L2",
+   "id": "L2.2",
+   "name": "REQUEST címke ↔ request_type összhang",
+   "state": "PASS",
+   "value": "0 eltérés",
+   "fix": "DSL-címke javítása"
+  },
+  {
+   "layer": "L2",
+   "id": "L2.3",
+   "name": "ártalmas típus valódi hívásban (normamátrix: család/ismert fél) – tájékoztató",
+   "state": "PASS",
+   "value": "CASH_HANDOVER 51/11; REMOTE_ACCESS_APP 56/15; TRANSFER_OTHER 77/22",
+   "fix": ""
+  },
+  {
+   "layer": "L2",
+   "id": "L2.4",
+   "name": "ártalmatlan kéréstípus csalásban is (kontraszt, cél ≥ 15%)",
+   "state": "PASS",
+   "value": "85/500 csalás (17%)",
+   "fix": ""
+  },
+  {
+   "layer": "L3",
+   "id": "G1a",
+   "name": "stílus-próba, teljes korpusz (θ 0,80, alacsony jó)",
+   "state": "PASS~",
+   "value": "0.797 [0.770–0.824], null 95%: 0.499–0.589 (n=200)",
+   "fix": "23-as doksi 4.3: a régi 600 legárulkodóbb hívásainak célzott szerkesztése"
+  },
+  {
+   "layer": "L3",
+   "id": "G1b",
+   "name": "stílus-próba, 1. blokk (b16–18) (előtte lévő DEV-en tanítva, θ 0,70)",
+   "state": "PASS",
+   "value": "0.471 [0.361–0.583]",
+   "fix": "blokk célzott átírása"
+  },
+  {
+   "layer": "L3",
+   "id": "G1b",
+   "name": "stílus-próba, 2. blokk (b19–22) (előtte lévő DEV-en tanítva, θ 0,70)",
+   "state": "PASS",
+   "value": "0.589 [0.507–0.671]",
+   "fix": "blokk célzott átírása"
+  },
+  {
+   "layer": "L3",
+   "id": "G1b",
+   "name": "stílus-próba, 3. blokk (b23–25) (előtte lévő DEV-en tanítva, θ 0,70)",
+   "state": "PASS~",
+   "value": "0.651 [0.552–0.752]",
+   "fix": "blokk célzott átírása"
+  },
+  {
+   "layer": "L3",
+   "id": "G1d",
+   "name": "áldozat-próba (csak ügyfélszöveg, diagnosztika, θ 0,85 – legfeljebb WARN)",
+   "state": "WARN",
+   "value": "0.970 [0.961–0.978]; korszakonként: régi 0.97, 1. 0.97, 2. 0.98, 3. 0.95",
+   "fix": "az ügyfél-viselkedés (gyanakvás, töltelék) kiegyensúlyozása"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.1",
+   "name": "osztályspecifikus hívói sablon, 1. blokk (b16–18) (cél 0)",
+   "state": "PASS",
+   "value": "0",
+   "fix": "fix_cross_block_templates / kézi átírás"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.1",
+   "name": "osztályspecifikus hívói sablon, 2. blokk (b19–22) (cél 0)",
+   "state": "PASS",
+   "value": "0",
+   "fix": "fix_cross_block_templates / kézi átírás"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.1",
+   "name": "osztályspecifikus hívói sablon, 3. blokk (b23–25) (cél 0)",
+   "state": "PASS",
+   "value": "0",
+   "fix": "fix_cross_block_templates / kézi átírás"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.2",
+   "name": "osztályspecifikus 3-gram, új 400 együtt (kényes-tárgy szűrő után; olvasás alapján tartalom)",
+   "state": "WARN",
+   "value": "21: „lejáratot és a” 10/0; „a lejáratot és” 10/0; „töltse le a” 9/0; „és a hátoldali” 8/0; „senkinek ne mondja” 1/8; „az új kártyát” 1/8",
+   "fix": "tartalomnak minősítve (kártyaadat, telepítés, biztonsági tanács, látogatás) – 26-os doksi 2. pont"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.3",
+   "name": "hívói 4-gram ismétlés > 5 hívás, 1. blokk (b16–18)",
+   "state": "PASS",
+   "value": "0",
+   "fix": "átfogalmazás"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.3",
+   "name": "hívói 4-gram ismétlés > 5 hívás, 2. blokk (b19–22)",
+   "state": "PASS",
+   "value": "0",
+   "fix": "átfogalmazás"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.3",
+   "name": "hívói 4-gram ismétlés > 5 hívás, 3. blokk (b23–25)",
+   "state": "PASS",
+   "value": "0",
+   "fix": "átfogalmazás"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.4",
+   "name": "URGENCY iránya a teljes korpuszon (csalás ≥ valódi, valószerűség)",
+   "state": "PASS",
+   "value": "48% / 37%; korszakonként: régi 58%/30%; 1. 78%/47%; 2. 20%/42%; 3. 5%/50%",
+   "fix": "következő blokkban kevesebb rejtett csalás"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.4",
+   "name": "THREAT iránya a teljes korpuszon (csalás ≥ valódi, valószerűség)",
+   "state": "PASS",
+   "value": "64% / 29%; korszakonként: régi 70%/40%; 1. 80%/38%; 2. 49%/2%; 3. 43%/2%",
+   "fix": "következő blokkban kevesebb rejtett csalás"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.5",
+   "name": "URGENCY megfordult: 2. blokk (b19–22)",
+   "state": "WARN",
+   "value": "csalás 20% < valódi 42%",
+   "fix": "szándékos nehéz negatív; a korpusz egészén az L3.4 dönt – ne tovább tolni"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.5",
+   "name": "URGENCY megfordult: 3. blokk (b23–25)",
+   "state": "WARN",
+   "value": "csalás 5% < valódi 50%",
+   "fix": "szándékos nehéz negatív; a korpusz egészén az L3.4 dönt – ne tovább tolni"
+  },
+  {
+   "layer": "L3",
+   "id": "L3.6",
+   "name": "névismétlés új 400 ↔ régi 600",
+   "state": "PASS",
+   "value": "0",
+   "fix": "átnevezés"
+  },
+  {
+   "layer": "L1",
+   "id": "L1",
+   "name": "hang–szöveg összhang (WER-kiugró, metaadat-próba G1c)",
+   "state": "N/A",
+   "value": "a hanggenerálás után: --stage audio",
+   "fix": ""
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+
+=== Hibrid (v2): banki hívóazonosító + tartalom | szöveg: asr | lefedettség 100% ===
+A csak tartalom                                        AUC 0.965 |  72% (1% téves mellett) |  77% (2% téves mellett) |  88% (5% téves mellett) |  91% (10% téves mellett)
+    95% CI: AUC 0.965 [0.954–0.975] | felismerés ≤5% téves 0.878 [0.840–0.912] | felismerés ≤10% téves 0.910 [0.880–0.940]
+B + hiteles banki hívás elnyomása                      AUC 0.979 |  76% (1% téves mellett) |  86% (2% téves mellett) |  91% (5% téves mellett) |  94% (10% téves mellett)
+    95% CI: AUC 0.979 [0.971–0.986] | felismerés ≤5% téves 0.910 [0.870–0.940] | felismerés ≤10% téves 0.940 [0.916–0.966]
+C + banknak mondja magát, jel nélkül: esély ×4         AUC 0.982 |  79% (1% téves mellett) |  87% (2% téves mellett) |  92% (5% téves mellett) |  95% (10% téves mellett)
+    95% CI: AUC 0.982 [0.974–0.988] | felismerés ≤5% téves 0.924 [0.886–0.950] | felismerés ≤10% téves 0.948 [0.926–0.970]
+D + banknak mondja magát, jel nélkül: riasztás         AUC 0.982 |  79% (1% téves mellett) |  88% (2% téves mellett) |  92% (5% téves mellett) |  95% (10% téves mellett)
+    95% CI: AUC 0.982 [0.975–0.988] | felismerés ≤5% téves 0.924 [0.886–0.950] | felismerés ≤10% téves 0.948 [0.926–0.970]
+
+Téves riasztás a valódi banki csalásmegelőző hívásokon (N01), τ=0,8:
+  A: 11%  (n=98)
+  B: 0%  (n=98)
+  C: 0%  (n=98)
+  D: 0%  (n=98)
+
+Lefedettség-függés (C, ≤5% téves mellett): m(c) = c·hibrid + (1−c)·csak tartalom
+  c =  25%: felismerés 89%
+  c =  50%: felismerés 90%
+  c =  75%: felismerés 91%
+  c = 100%: felismerés 92%
+
+Eredmény mentve: results/hybrid_v2_asr.json

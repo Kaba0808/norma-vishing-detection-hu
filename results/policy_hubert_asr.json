@@ -1,0 +1,50 @@
+{
+  "cv": {
+    "n_scam": 100,
+    "n_legit": 100,
+    "auc": 0.783,
+    "by_tau": {
+      "0.5": {
+        "felismeres": 0.89,
+        "korai_felismeres": 0.89,
+        "teves_riasztas": 0.54,
+        "teves_riasztas_nehez": 0.506,
+        "elony_turn_median": 6.0,
+        "riasztas_mp_median": 7.9
+      },
+      "0.6": {
+        "felismeres": 0.78,
+        "korai_felismeres": 0.75,
+        "teves_riasztas": 0.35,
+        "teves_riasztas_nehez": 0.325,
+        "elony_turn_median": 4.0,
+        "riasztas_mp_median": 17.9
+      },
+      "0.7": {
+        "felismeres": 0.61,
+        "korai_felismeres": 0.57,
+        "teves_riasztas": 0.19,
+        "teves_riasztas_nehez": 0.169,
+        "elony_turn_median": 2.0,
+        "riasztas_mp_median": 23.0
+      },
+      "0.8": {
+        "felismeres": 0.29,
+        "korai_felismeres": 0.28,
+        "teves_riasztas": 0.09,
+        "teves_riasztas_nehez": 0.096,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 27.6
+      },
+      "0.9": {
+        "felismeres": 0.02,
+        "korai_felismeres": 0.01,
+        "teves_riasztas": 0.01,
+        "teves_riasztas_nehez": 0.012,
+        "elony_turn_median": -1.0,
+        "riasztas_mp_median": 39.8
+      }
+    }
+  },
+  "role_acc": 0.85
+}

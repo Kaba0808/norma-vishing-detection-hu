@@ -1,0 +1,45 @@
+{
+ "asr": {
+  "p50": 4283.2,
+  "p95": 5298.7,
+  "max": 6658.7,
+  "n": 267
+ },
+ "hubert_1seed": {
+  "p50": 203.4,
+  "p95": 330.1,
+  "max": 514.9,
+  "n": 267
+ },
+ "policy": {
+  "p50": 16.6,
+  "p95": 31.8,
+  "max": 51.0,
+  "n": 267
+ },
+ "total_1seed": {
+  "p50": 4502.0,
+  "p95": 5615.0,
+  "max": 7202.9,
+  "n": 267
+ },
+ "total_3seed": {
+  "p50": 4901.6,
+  "p95": 6229.2,
+  "max": 8232.7,
+  "n": 267
+ },
+ "utterance_sec": {
+  "p50": 5.77,
+  "p95": 9.35,
+  "max": 14.72,
+  "n": 267
+ },
+ "env": {
+  "cpu": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "python": "3.12.10",
+  "torch_threads": 4,
+  "asr_model": "whisper-small-hu-ct2",
+  "hubert": "SZTAKI-HLT/hubert-base-cc"
+ }
+}

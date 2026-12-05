@@ -1,0 +1,67 @@
+{
+ "frozen_at": "2026-11-22T22:40:22",
+ "model_files": {
+  "hubert/req_s42/config.json": "76c68269e4237e1c8c5acacb0eb6b8ad1b4d74f5a93eff1652f07f7014f9a4b0",
+  "hubert/req_s42/meta.json": "288b81b383b06c0e696a1d41c0534130e64b6af28034486365212911f297469d",
+  "hubert/req_s42/model.pt": "c68d5dc53df60d45e8300c707d7fb0e9107be0a0658e9482e042f89f6ba66f31",
+  "hubert/req_s42/tokenizer.json": "b3977732c8aaf5e2c08f157642de06f63e5de3de3a88f94aa0f661f292dc3ab7",
+  "hubert/req_s42/tokenizer_config.json": "e3c8cc29b9f63c74f8e17b2ca26e4d110653ea87d67bc3fd6194235acbf2c7eb",
+  "hubert/req_s43/config.json": "76c68269e4237e1c8c5acacb0eb6b8ad1b4d74f5a93eff1652f07f7014f9a4b0",
+  "hubert/req_s43/meta.json": "86a6715855ef0bbf7868a367a5c46e31ea0f256335e725f8a63b8f90d80c68af",
+  "hubert/req_s43/model.pt": "14eebe3d8bd0810dd927dcf6c4e9592f48cb5d05953898a7b6142e91f31e15c1",
+  "hubert/req_s43/tokenizer.json": "b3977732c8aaf5e2c08f157642de06f63e5de3de3a88f94aa0f661f292dc3ab7",
+  "hubert/req_s43/tokenizer_config.json": "e3c8cc29b9f63c74f8e17b2ca26e4d110653ea87d67bc3fd6194235acbf2c7eb",
+  "hubert/req_s44/config.json": "76c68269e4237e1c8c5acacb0eb6b8ad1b4d74f5a93eff1652f07f7014f9a4b0",
+  "hubert/req_s44/meta.json": "24b1914b14056dfe6ee3d52be1bde7933872a00efb2e40f9a77578a79d436c62",
+  "hubert/req_s44/model.pt": "7c28720a3e068357c095a0541bda686035e67abf772196dcbca646b7d8a15e18",
+  "hubert/req_s44/tokenizer.json": "b3977732c8aaf5e2c08f157642de06f63e5de3de3a88f94aa0f661f292dc3ab7",
+  "hubert/req_s44/tokenizer_config.json": "e3c8cc29b9f63c74f8e17b2ca26e4d110653ea87d67bc3fd6194235acbf2c7eb",
+  "hubert/tags_s42/config.json": "76c68269e4237e1c8c5acacb0eb6b8ad1b4d74f5a93eff1652f07f7014f9a4b0",
+  "hubert/tags_s42/meta.json": "9ba717be2bbaee52833d7a1c7c72007fd959439c9c900d414bc4aa4e1bef3e43",
+  "hubert/tags_s42/model.pt": "10f6b1ec5fbba02a5fb15428b6a8b4e90f9a9897d9d33066fc787c3755ac6826",
+  "hubert/tags_s42/tokenizer.json": "b3977732c8aaf5e2c08f157642de06f63e5de3de3a88f94aa0f661f292dc3ab7",
+  "hubert/tags_s42/tokenizer_config.json": "e3c8cc29b9f63c74f8e17b2ca26e4d110653ea87d67bc3fd6194235acbf2c7eb",
+  "hubert/tags_s43/config.json": "76c68269e4237e1c8c5acacb0eb6b8ad1b4d74f5a93eff1652f07f7014f9a4b0",
+  "hubert/tags_s43/meta.json": "1e7e7281eaeca9de036f26eafd87ee12711988712c2dbbe60bc664d00493bc48",
+  "hubert/tags_s43/model.pt": "ac8594db4e12fe5f4aa59da3dc836bf4674d5fd10459eae4b811affe0c6465e6",
+  "hubert/tags_s43/tokenizer.json": "b3977732c8aaf5e2c08f157642de06f63e5de3de3a88f94aa0f661f292dc3ab7",
+  "hubert/tags_s43/tokenizer_config.json": "e3c8cc29b9f63c74f8e17b2ca26e4d110653ea87d67bc3fd6194235acbf2c7eb",
+  "hubert/tags_s44/config.json": "76c68269e4237e1c8c5acacb0eb6b8ad1b4d74f5a93eff1652f07f7014f9a4b0",
+  "hubert/tags_s44/meta.json": "e6f05ef85b7801ddb874bf6fe6a57653cd17d79fc1c69e2eeaeca20bd2a7e0d7",
+  "hubert/tags_s44/model.pt": "03685e60ea1273434abf96b731a1dc4c78280dacfa36886b6d5c24abbe550378",
+  "hubert/tags_s44/tokenizer.json": "b3977732c8aaf5e2c08f157642de06f63e5de3de3a88f94aa0f661f292dc3ab7",
+  "hubert/tags_s44/tokenizer_config.json": "e3c8cc29b9f63c74f8e17b2ca26e4d110653ea87d67bc3fd6194235acbf2c7eb",
+  "policy/meta.json": "eca13b602e9f82299a4a11783dc09d63f881c9095d455e1ee7dc8b21d7561017",
+  "policy/policy.pkl": "44b5e9687e03f6ed262772905133c5a06e182a5bfa4fc87dc2628e52c8817eb8"
+ },
+ "model_aggregate": "693793b50be39204d669170469997884afc35216469d2681786955a67bfc0a4c",
+ "code_aggregate": "3e59d3adf216fbad6496782b53e158ecf513ad574d0ca026ea62fabf4cad0f58",
+ "spec_aggregate": "2ec7a9a75547728ffb30cf0abbf52f7b9c7187d68b5800c10179f6e2982b2507",
+ "data_aggregate": "d0404b763b3605c9cf0db7bf3db1efd1094c71057ff2dd5f5125a4a15339ad14",
+ "policy_meta": {
+  "tau": {
+   "fp05": 0.8156722156636498,
+   "fp10": 0.7605158474174906
+  },
+  "group": true,
+  "seed": 42,
+  "text": "asr",
+  "stage2": "lr",
+  "stage1_kind": {
+   "tags": "huBERT",
+   "req": "huBERT",
+   "role": "TF-IDF"
+  },
+  "stage1_oof_files": {
+   "results/hubert_v2_tags_ens_turn_probs_asr.jsonl": "fc04acb4e9b7c1d0f350b1f6239d684663426a3b02afb5642c0228f20470f516",
+   "results/hubert_v2_req_ens_turn_probs_asr.jsonl": "6f55566e436d362930bee5e1a87e6944566c36a1cd677c7c118b2da176d0038d"
+  },
+  "dev_cv": {
+   "auc": 0.965,
+   "felismeres_fp05": 0.884,
+   "felismeres_fp10": 0.93,
+   "n": 1000
+  },
+  "policy_pkl_sha256": "44b5e9687e03f6ed262772905133c5a06e182a5bfa4fc87dc2628e52c8817eb8"
+ }
+}

@@ -1,0 +1,2 @@
+2026-11-22T23:38:09	C:\Users\Lenovo\Documents\Egyetem\K&H STEM Pályázat\holdout\HX\raw\*.jsonl	scripts\score_holdout.py HX
+2026-11-22T23:43:24	C:\Users\Lenovo\Documents\Egyetem\K&H STEM Pályázat\holdout\ADV\raw\*.jsonl	scripts\score_holdout.py ADV

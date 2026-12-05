@@ -1,0 +1,26 @@
+{
+ "tau": {
+  "fp05": 0.8156722156636498,
+  "fp10": 0.7605158474174906
+ },
+ "group": true,
+ "seed": 42,
+ "text": "asr",
+ "stage2": "lr",
+ "stage1_kind": {
+  "tags": "huBERT",
+  "req": "huBERT",
+  "role": "TF-IDF"
+ },
+ "stage1_oof_files": {
+  "results/hubert_v2_tags_ens_turn_probs_asr.jsonl": "fc04acb4e9b7c1d0f350b1f6239d684663426a3b02afb5642c0228f20470f516",
+  "results/hubert_v2_req_ens_turn_probs_asr.jsonl": "6f55566e436d362930bee5e1a87e6944566c36a1cd677c7c118b2da176d0038d"
+ },
+ "dev_cv": {
+  "auc": 0.965,
+  "felismeres_fp05": 0.884,
+  "felismeres_fp10": 0.93,
+  "n": 1000
+ },
+ "policy_pkl_sha256": "44b5e9687e03f6ed262772905133c5a06e182a5bfa4fc87dc2628e52c8817eb8"
+}

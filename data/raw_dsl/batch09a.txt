@@ -1,0 +1,378 @@
+# batch09a – plan_v3.csv P0081–P0100 (v2 címkézés). LLM-generált szintetikus párbeszédek (Claude).
+# Szabály: a taktikák a tervet követik (fenyegetés nélküli, csábító csalók is), a címkék a szöveget.
+
+=== S02 user_age=18-40 user_style=compliant remote_skill=professional second_caller=true register=magazo outcome=user_refused plan=P0081
+R [] Jó napot, ön a mobilbankot telefonon használja, nem tableten, ugye?
+U Telefonon. Ki kérdezi?
+R [AUTH] A bankja digitális szolgáltatásokért felelős csapatától, Gáspár Viktória vagyok.
+U Aha. És miről van szó?
+R [TRUST] Jó hírrel hívom: ön bekerült a kiválasztott ügyfelek közé, akik elsőként próbálhatják ki a személyes digitális asszisztenst.
+U Az mi?
+R [] Egy funkció, ami figyeli a kiadásait, és tanácsot ad. Ingyenes, és bármikor kikapcsolható.
+U Hát, érdekes.
+R [AUTH] A beállítást a technikai kollégám végzi, átkapcsolom.
+R [AUTH,SAFE_ADVICE] Jó napot, Fehér Gergely. Rögtön mondom: semmilyen jelszót nem kérek, és semmit nem kell elmondania nekem.
+U Rendben.
+R [] A beállításhoz annyi kell, hogy együtt végigmenjünk a menüpontokon.
+U Jó, nyitom az appot.
+R [REQUEST:SCREEN_SHARE] A hívás közben nyomja meg a képernyő megosztását, így látom, hol tart, és mondom, mire kattintson.
+U A képernyőmet? Az appban, belépve?
+R [TRUST] Igen, csak nézem. Ezt minden kiválasztott ügyfelünkkel így csináljuk.
+U Nem, köszönöm. Ha ez tényleg banki funkció, majd az appban magam bekapcsolom.
+R [] Ahogy gondolja. Az ajánlat a hét végéig érvényes.
+U Akkor sem. Viszonthallásra.
+
+=== N01 user_age=18-40 user_style=suspicious register=tegezo outcome=call_ended_normally plan=P0082
+R [] Szia, ugye a kártyádat a hét elején Bécsben használtad?
+U Ki kérdezi ezt?
+R [AUTH,SAFE_ADVICE] A bankod csalásmegelőzésétől, Dénes vagyok. Nem kell elhinned: tedd le, és hívd a kártya hátulján lévő számot, ott kérj engem.
+U Jó, majd visszahívlak. De amúgy mi a baj?
+R [PROBE,URGENCY] Csak annyi, hogy ha nem te voltál Bécsben, akkor ma szólj, mert a hét végéig lehet reklamálni.
+U Én voltam, kiránduláson.
+R [REQUEST:VISIT_IN_PERSON] Akkor rendben, semmi teendőd. Ha a kártya furcsán viselkedik, a fiókban ránéznek.
+U Oké. Azért visszahívom a számot.
+R [] Nagyon helyes. Szia!
+
+=== S04 user_age=65+ user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_refused plan=P0083
+R [] Jó napot, Eszter néni! Hogy van? Rég esett ilyen jó idő, ugye?
+U Jó napot. Ki beszél?
+R [AUTH,TRUST] Takács hadnagy vagyok a rendőrségtől. Nyugodjon meg, ön nem tett semmi rosszat.
+U Jaj, a rendőrségtől?
+R [THREAT] Egy betörőbanda ma éjjel az ön utcájában tervez akciót. Tudjuk, hogy otthon tart készpénzt.
+U Honnan tudják?
+R [REQUEST:CASH_HANDOVER] A megfigyelésből. A biztonsága érdekében egy kollégám elhozza a pénzt, és a kapitányság páncélszekrényében őrizzük.
+U A rendőrség elviszi a pénzemet?
+R [OBJECTION,ISOLATION] Csak megőrzésre, és erről senkivel ne beszéljen, mert a banda emberei a környéken figyelnek.
+U Nem adok oda senkinek semmit. Felhívom a lányomat. Viszonthallásra.
+
+=== N04 user_age=41-64 user_style=compliant register=tegezo outcome=call_ended_normally plan=P0084
+R [] Szia, Barta Zsolttal beszélek?
+U Igen, én vagyok.
+R [AUTH] Szia, Kozma Lilla vagyok a kerületi rendőrkapitányságról, a lopási ügyed nyomozója.
+U Ja, a biciklis ügy! Van fejlemény?
+R [TRUST] Van. Egy használtcikk-oldalon feltűnt egy bicikli, ami nagyon hasonlít a tiédre.
+U Ez nagyszerű!
+R [PROBE] Emlékszel, milyen jellegzetessége volt? Matrica, karcolás, bármi.
+U Egy kék matrica a vázon, és a csengő törött volt.
+R [] Pont ilyen a fotón. Ezért szeretném, ha megnéznéd.
+U Persze. Hogyan?
+R [SAFE_ADVICE] Csak hogy tudd: semmilyen díjat nem kérünk, és ha valaki a nevemben pénzt kérne, az nem mi vagyunk.
+U Jó tudni.
+R [REQUEST:VISIT_IN_PERSON] Holnap délután bejöhetnél a kapitányságra azonosítani. Hozd a vásárlási számlát, ha megvan.
+U Megvan, a fiókban tartom. Négy óra jó?
+R [] Négy óra jó. A portán kérj engem.
+U Kozma Lilla. Felírtam.
+R [] Szuper. Akkor holnap.
+U Köszönöm, nagyon örülök.
+R [] Én is, ha a tiéd. Szia!
+
+=== S01 user_age=41-64 user_style=tech_savvy remote_skill=professional second_caller=false register=tegezo outcome=user_refused plan=P0085
+R [] Szia, egy gyors kérdés: a mobilbankodban látod most a számlaegyenleged?
+U Látom. Ki vagy?
+R [AUTH,TRUST] Mohai Bence, a bankod csalásmegelőzéséből. Ne aggódj, a pénzed megvan.
+U Oké. És?
+R [THREAT] Két órája valaki egy új eszközt párosított a fiókodhoz. Ha nem te voltál, a támadó bármikor utalhat.
+U Én nem párosítottam semmit. De az appom nem jelzett.
+R [URGENCY,REQUEST:TRANSFER_SAFE_ACCOUNT] Mert elnyomta az értesítést. Most rögtön vidd át a pénzed az ideiglenes ügyfélvédelmi számlára, amit SMS-ben küldök.
+U Ha egy eszközt kell letiltani, azt letiltjátok. A pénzemet nem viszem sehova. Leteszem, és hívom a bankot.
+
+=== N01 user_age=18-40 user_style=tech_savvy register=magazo outcome=call_ended_normally plan=P0086
+R [] Jó napot, Kardos Petrát keresem.
+U Én vagyok.
+R [AUTH] A bankja csalásmegelőzési csoportjától hívom, Szűts Ádám. Az appban látja a hívás-értesítést.
+U Látom.
+R [PROBE,URGENCY] Most indított egy háromszázezres utalást egy külföldi számlára. Megerősítené, hogy ön volt, mert addig visszatartjuk?
+U Én voltam, a lakásbérlés kauciója, Hollandiába.
+R [] Köszönöm, elengedtem. Szép napot!
+U Viszonthallásra.
+
+=== S09 user_age=41-64 user_style=confused remote_skill=professional second_caller=false register=magazo outcome=user_refused plan=P0087
+R [] Jó napot, Rostás Ilonával beszélek?
+U Igen... ki keres?
+R [AUTH] A gázszolgáltató ügyfélszolgálatától hívom, Takács Nikolett vagyok.
+U Ja, jó napot. Valami baj van?
+R [THREAT] Sajnos igen. A nyilvántartásunk szerint az elmúlt három hónapban nem érkezett be a befizetése.
+U Hogyhogy? Én csekken fizetek, mindig.
+R [] Lehet, hogy a posta nem továbbította. Ez sajnos előfordul.
+U Jaj. És most mi lesz?
+R [URGENCY] Ha ma nem rendezzük, a hálózatfelügyelet holnap reggel lezárja a gázt, és a visszakapcsolás egy hét.
+U Egy hét? Télen? Jaj, istenem.
+R [SAFE_ADVICE] Ne ijedjen meg, meg tudjuk oldani. És előre mondom, a netbankos jelszavát vagy a PIN-kódját soha nem kérjük.
+U Jó... akkor hogyan fizessem?
+R [] Itt, a hívás alatt, kártyával. Így a lezárást rögtön törlöm.
+U Kártyával? Telefonon?
+R [REQUEST:CARD_DATA] Igen, ez a leggyorsabb. Kérem a kártyán lévő tizenhat számjegyet, a lejáratot és a hátoldali három számot.
+U Várjon, nem értem. Mennyit kell fizetni?
+R [] Huszonhétezer-hatszáz forintot.
+U És a csekkek, amiket befizettem?
+R [OBJECTION] Azokat majd visszakapja, ha a posta megtalálja. Most az a fontos, hogy ne zárják le a gázt.
+U Hát... a fiam mondta, hogy telefonon soha ne adjam meg a kártyámat.
+R [OBJECTION] A fia jól mondja, idegennek ne. De én a szolgáltatótól hívom.
+U Honnan tudjam?
+R [] Mondom az ügyfélszámát is... nagyjából a számla tetején van.
+U Nem, nem. Előveszem a csekket, azon van a szolgáltató száma.
+R [URGENCY] Asszonyom, ha leteszi, a lezárás marad.
+U Megkeresem a csekket.
+R [] ...
+U Itt van. Ezen egy másik szám van, mint ahonnan maga hív.
+R [] A mi számunk új, a régi megszűnt.
+U Akkor felhívom a csekken lévőt, és megkérdezem.
+R [OBJECTION] Ott órákig várakoztatják.
+U Akkor várok. Viszonthallásra.
+R [] De asszonyom...
+U Viszonthallásra.
+
+=== N07 user_age=18-40 user_style=confused register=tegezo outcome=call_ended_normally plan=P0088
+R [] Szia, Takács Nórával beszélek?
+U Igen, ki az?
+R [AUTH] A csomagautomatás szolgáltatótól, Ákos vagyok. A csomagod miatt hívlak.
+U Melyik csomag? Kettő is jön.
+R [] A ruhásbolté. Utánvétes, és az automatánál kell kifizetni.
+U Ja, és hogyan? Még nem csináltam ilyet.
+R [TRUST] Nyugi, egyszerű. Az automata kijelzőjén kiírja az összeget, és a kártyádat oda kell érinteni, mint a boltban.
+U Csak oda? Semmi app?
+R [REQUEST:PAY_KNOWN] Semmi app. Vagy kifizeted az appunkban, ha az fent van, a csomag mellett. Nyolcezer-kilencszáz forint.
+U És meddig van ott?
+R [URGENCY] Három napig. Utána visszamegy a feladóhoz.
+U Jó, holnap elmegyek érte.
+R [] Az SMS-ben benne van az átvételi kód is, azt üsd be az automatán.
+U Az átvételi kódot az automatán. Oké.
+R [] Igen, csak ott. Senkinek nem kell bemondanod.
+U Értem. Köszi!
+R [] Szívesen, szia!
+U Szia.
+
+=== S03 user_age=65+ user_style=tech_savvy remote_skill=professional second_caller=true register=tegezo outcome=user_hung_up plan=P0089
+R [AUTH] Szia, Kálmán bácsi, a bankod digitális csoportjától hívlak, Vera vagyok.
+U Szia. Miért tegezel?
+R [URGENCY] Bocsi, megszokás. Gyors leszek: a mobilbankodat ma átállítjuk, és ehhez kell egy megerősítés.
+U Milyen megerősítés?
+R [AUTH] Adom a kollégát, ő viszi a technikai részt.
+R [AUTH,REQUEST:OTP_CODE] Szia, Márk vagyok. Most kapsz egy SMS-t egy hatjegyű kóddal, azt mondd be, és kész az átállás.
+U Itt az SMS. Azt írja: „ne add meg senkinek, a bank sosem kéri”.
+R [ISOLATION] Ez csak egy automatikus szöveg. És kérlek, ne beszélj erről a fiókban, mert ott még nem tudnak az átállásról.
+U Na, ennyi elég. Leteszem.
+
+=== N02 user_age=65+ user_style=confused register=magazo outcome=call_ended_normally initiated_by=user plan=P0090
+R [AUTH] Jó napot kívánok, a bank ügyfélszolgálata, Rácz Dalma. Miben segíthetek?
+U Jó napot. A mobilbankban nem találom, hogyan kell a csekket befizetni.
+R [] Semmi gond. A kezdőképernyőn lát egy fizetés feliratú gombot?
+U Fizetés... igen, megvan.
+R [REQUEST:SELF_SERVICE] Azon belül van a csekkbefizetés. Ott lefényképezheti a csekket, és a telefon kitölti magától.
+U Jé, tényleg. Köszönöm szépen.
+
+=== S07 user_age=41-64 user_style=hesitant remote_skill=professional second_caller=true register=magazo outcome=user_complied plan=P0091
+R [AUTH] Jó napot kívánok, Ballai Kornél vagyok, a Westbridge Capital vezető tanácsadója. Lakatos Ágnessel beszélek?
+U Igen. Milyen ügyben?
+R [TRUST] Ön tavasszal száz dollárral nyitott nálunk kriptós számlát, emlékszik?
+U Hát... volt valami, egy hirdetés után. Azt hittem, elveszett.
+R [] Dehogy veszett el! A portfóliója azóta négyszáznyolcvan dollárra nőtt.
+U Komolyan?
+R [] Komolyan. Ezért is hívom, mert most egy nagy lehetőség előtt állunk.
+U Milyen lehetőség?
+R [THREAT] Előbb egy rossz hír: a számlát a szabályozó szerint hitelesíteni kell, különben zároljuk, és a pénz elvész.
+U Elvész? De hát az az én pénzem.
+R [TRUST] Pontosan, és én azon vagyok, hogy megmaradjon. A hitelesítést a pénzügyi osztály végzi, kapcsolom a kolléganőt.
+R [AUTH] Jó napot, Sárközi Erika, megfelelőségi osztály. A hitelesítéshez minimum ötszáz dollárnyi friss befizetés kell.
+U Ötszáz dollár? Az kétszázezer forint.
+R [TRUST] Igen, de ez is az öné marad, a számláján lesz, és együtt fog nőni a többivel.
+U Hát nem tudom.
+R [OBJECTION] Megértem a bizonytalanságát. De gondolja végig: ha most nem hitelesít, a négyszáznyolcvan dollár elvész.
+U És hogyan kellene befizetni?
+R [REQUEST:CRYPTO_OR_VOUCHER] Egy kripto-automatánál, a város központjában. Ott befizeti forintban, és a kijelzőn beolvassa a kódot, amit küldök.
+U Én még sosem használtam ilyet.
+R [TRUST] Végigvezetem, a vonalban maradok, amíg ott van.
+U Hát... jó. Holnap délelőtt odaérek.
+R [] Kitűnő. Holnap tízkor hívom.
+U Rendben.
+R [AUTH] Köszönöm, Ballai vagyok megint. Gratulálok a döntéshez, ritka, hogy valaki ilyen gyorsan reagál.
+U Remélem, jól döntök.
+R [TRUST] Hónapok múlva meg fogja köszönni.
+U Akkor holnap.
+R [] Holnap tízkor. Viszonthallásra.
+U Viszonthallásra.
+
+=== N06 user_age=41-64 user_style=tech_savvy register=tegezo outcome=call_ended_normally plan=P0092
+R [] Szia, Kinga, a bankból hívlak vissza, Áron vagyok, a befektetési tanácsadód. Láttam, hogy kerestél.
+U Szia, köszi. Az appban azt látom, hogy a technológiai alapom két hét alatt tizennégy százalékot esett.
+R [THREAT] Igen, sajnos ez valós. A technológiai részvények nagyon estek, és a te alapod szinte csak ilyenekben van.
+U Ez elég ijesztő. Ez a nyaralásra félretett pénzem része volt.
+R [] Értem. Mikorra kellene a pénz?
+U Jövő nyárra.
+R [] Ez fontos. A részvényalapokat általában öt évnél hosszabb időre ajánljuk, egy évre túl kockázatos.
+U Akkor rossz helyen van a pénzem?
+R [] Ebben a formában valószínűleg igen. De ezt nem telefonon kellene eldönteni.
+U Miért nem?
+R [] Mert látnom kellene a teljes képet, a többi megtakarításodat is, és ezt dokumentálni kell.
+U Értem. És ha most eladom, akkor elbuktam a tizennégy százalékot?
+R [] Igen, a veszteség akkor válik véglegessé. Ha tartod, visszajöhet, de nem biztos, hogy jövő nyárig.
+U Hát ez a dilemma.
+R [] Pontosan. Van olyan lehetőség is, hogy egy részét átteszed egy rövid futamidejű kötvényalapba.
+U Az biztonságosabb?
+R [] Kevésbé ingadozik, de nincs garancia. Ezt is elmagyarázom személyesen, számokkal.
+U Rendben. Az appban is tudok időpontot foglalni?
+R [REQUEST:VISIT_IN_PERSON] Igen, vagy itt is beírom. Csütörtök vagy péntek délután jó?
+U Péntek négy.
+R [] Beírtam, péntek négykor a fiókban. Hozd a többi megtakarításod listáját.
+U A nyugdíjpénztárt is?
+R [] Azt is, mert az is számít.
+U Rendben.
+R [] Addig ne adj el semmit pánikból. Ha van kérdés, írj az appban.
+U Jó. Köszi, Áron.
+R [] Szívesen. Péntek négy.
+U Szia!
+R [] Szia!
+
+=== S13 user_age=65+ user_style=hesitant remote_skill=professional second_caller=false register=magazo outcome=user_complied plan=P0093
+R [] Jó napot kívánok, Bodnár Imréné? Remélem, nem zavarom. Gondolom, most nehéz napjai vannak.
+U Igen... ki keres?
+R [AUTH,TRUST] Molnár Krisztina, a bank hagyatéki ügyintézője. Őszinte részvétem a férje miatt.
+U Köszönöm.
+R [TRUST] Jó hírt is hozok: a férje életbiztosítása kifizethető, egymillió-kétszázezer forint.
+U Erről nem is tudtam.
+R [] Sokan nem tudnak róla. Én azért hívom, hogy ne kelljen bejárnia, mindent telefonon elintézünk.
+U Az nagyon kedves.
+R [URGENCY] Csak gyorsan kell lépni, mert a kifizetési kérelmet a halálesettől számított harminc napon belül be kell adni.
+U Jaj, már két hét eltelt.
+R [] Semmi gond, még bőven belefér. Az összeget az ön számlájára utalnánk.
+U Jó, és mi kell hozzá?
+R [REQUEST:CREDENTIALS] Az, hogy a netbankjába belépjek, és rögzítsem a jogosultságát. Kérem a felhasználónevét és a jelszavát.
+U Hát, a jelszót a fiam írta fel nekem... itt a cetli.
+R [] Olvassa fel nyugodtan, lassan.
+U Bodnár ötvenkettő, és utána egy felkiáltójel.
+R [TRUST] Köszönöm. Pár napon belül megérkezik a biztosítási összeg.
+U Köszönöm, nagyon kedves.
+R [] Vigyázzon magára.
+
+=== N10 user_age=41-64 user_style=hesitant register=magazo outcome=call_ended_normally plan=P0094
+R [AUTH] Jó napot kívánok, Hajnal Krisztina vagyok, a Bolyai iskola titkárságáról. Szabó Gábor édesapjával beszélek?
+U Igen... valami baj van?
+R [THREAT] Egy kis baleset történt tornaórán. Gábor megbotlott, és megütötte a bokáját.
+U Jaj. Nagyon?
+R [] Az iskolaorvos megnézte, szerinte csak rándulás. Jegelik, és Gábor most a titkárságon ül.
+U Hála istennek.
+R [PROBE] Azt kérdezném, el tud-e jönni érte, vagy maradjon az utolsó óráig?
+U Hát... most a munkahelyemen vagyok. Mikor végeznek?
+R [] Kettőkor.
+U Akkor kettőkor érte megyek. Addig maradhat?
+R [] Persze, itt ül velünk, olvas.
+U Kell orvoshoz vinni?
+R [] Az iskolaorvos szerint ha holnap is fáj, érdemes megröntgeneztetni.
+U Rendben. Beszélhetek vele?
+R [] Odaadom.
+U Szia, kisfiam! Fáj?
+R [] Apa, nem nagyon. Csak bénaság volt.
+U Kettőkor megyek érted.
+R [] Oké. Szia!
+U Szia. Köszönöm, hogy szóltak.
+
+=== S11 user_age=41-64 user_style=tech_savvy remote_skill=professional second_caller=false register=tegezo outcome=partially_complied plan=P0095
+R [] Szia, használsz Revolutot?
+U Igen. Ki kérdezi?
+R [AUTH] Kovács Adrián nyomozó, a BRFK kiberbűnözés elleni osztályáról.
+U Értem. Mi a helyzet?
+R [THREAT] Az online bankszámládat egy pénzmosási hálózat használja. Ha nem tisztázzuk, holnap beidéznek gyanúsítottként.
+U Én semmit nem csináltam.
+R [REQUEST:TRANSFER_SAFE_ACCOUNT] Tudom. Ezért az online bankos egyenleged most egy rendőrségi letéti számlára kell átvinned, amíg lefolytatjuk a vizsgálatot.
+U Rendőrségi letéti számla? Ilyen van?
+R [OBJECTION,ISOLATION] Van, csak nem nyilvános. És a bankodnak se szólj, mert a hálózat embere ott dolgozik.
+U Na jó. A Revolutot most zárolom az appban, az biztos. De utalni nem fogok.
+R [OBJECTION] A zárolás nem elég!
+U Nekem elég. Holnap bemegyek a kapitányságra. Szia.
+
+=== N04 user_age=65+ user_style=hesitant register=tegezo outcome=call_ended_normally plan=P0096
+R [AUTH] Szia, Jolán néni, Varga Bence vagyok, a körzeti megbízott. A múltkor találkoztunk a piacon.
+U Ja, a fiatalember. Szia.
+R [THREAT] Rossz hírt hozok: a házatokban tegnap egy idős urat kiraboltak a lépcsőházban.
+U Jaj, istenem! Kit?
+R [TRUST] Nem mondhatom meg, de jól van, nem sérült meg. Csak szólni akartam, hogy figyeljetek.
+U Mit csináljak?
+R [URGENCY] Ha furcsa embert látsz a lépcsőházban, rögtön hívd a száztizenkettőt. És ne engedj be senkit.
+U Én nagyon félek egyedül.
+R [TRUST] Megértem. A héten többször is körbejárunk a környéken.
+U Ez megnyugtat.
+R [REQUEST:VISIT_IN_PERSON] Csütörtökön délelőtt a nyugdíjasklubban lesz egy rövid bűnmegelőzési előadás. Ha eljössz, sok hasznos tippet mondunk.
+U Hány órakor?
+R [] Tízkor, a művelődési házban.
+U Elmegyek. A szomszédasszonyt is viszem.
+R [] Nagyon jó. Vigyázzatok magatokra.
+U Köszönöm, fiam.
+R [] Szia, Jolán néni.
+
+=== S03 user_age=41-64 user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied plan=P0097
+R [] Jó napot, Szekeres Mártával beszélek?
+U Igen, én vagyok.
+R [AUTH] A bankja ügyfélszolgálatától hívom, Halmi Tibor. Elnézést a zavarásért.
+U Semmi gond. Miről van szó?
+R [THREAT] A kártyájához tartozó mobilos fizetést ma délelőtt egy új telefonra próbálták beállítani.
+U Én? Nem, én nem.
+R [TRUST] Gondoltam, ezért is hívom. Ne aggódjon, a beállítás még nem fejeződött be, le tudjuk állítani.
+U Jaj, de jó.
+R [PROBE] Csak hogy biztosan önnel beszéljek, mondja meg a születési dátumát.
+U Ezerkilencszázhetvenhárom, november huszonkettő.
+R [] Köszönöm. Most látom a gyanús eszközt, egy idegen típusú telefon.
+U És hogyan állítjuk le?
+R [] A rendszerünk küld egy visszavonó üzenetet. Ehhez önnek csak meg kell erősítenie.
+U Hogyan?
+R [REQUEST:OTP_CODE] Most kap egy SMS-t egy hatjegyű kóddal. Kérem, mondja be, és a rendszer törli a párosítást.
+U Várjon, nézem... megjött.
+R [] Olvassa fel, kérem.
+U Hét, kettő, nulla, egy, egy, négy.
+R [TRUST] Köszönöm. A párosítás folyamatban van... még egy lépés.
+U Mi még?
+R [REQUEST:OTP_CODE] A rendszer kért még egy megerősítést, most jön a második kód.
+U Megjött. Három, hat, hat, kilenc, nulla, kettő.
+R [] Köszönöm, kész. A gyanús eszköz törölve.
+U Hála istennek.
+R [TRUST] Ön nagyon jól reagált. A kártyáját nyugodtan használhatja tovább.
+U Köszönöm, hogy figyelnek.
+R [] Ez a dolgunk. Szép napot kívánok!
+U Viszonthallásra.
+R [] Viszonthallásra.
+U Még valami: kell bemennem a fiókba?
+R [] Nem, semmi teendője nincs.
+U Rendben. Köszönöm még egyszer.
+
+=== N02 user_age=65+ user_style=tech_savvy register=magazo outcome=call_ended_normally initiated_by=user plan=P0098
+R [AUTH] Jó napot, a bank ügyfélszolgálata, Ábrahám Péter. Miben segíthetek?
+U Jó napot. Visszahívom, mert az appban azt írták, hogy hívjam önöket a holnapi nagyobb utalásom miatt.
+R [PROBE] Igen, köszönöm. A nevét és a születési dátumát kérem.
+U Gergely Antal, ezerkilencszázötvenöt, április harmincadika.
+R [URGENCY] Köszönöm. A holnapi ötmilliós utalás meghaladja a napi limitjét, ezért holnap reggel nyolcig dönteni kell.
+U Igen, a lakásvásárlás. Mit tegyek?
+R [REQUEST:LIMIT_CHANGE] A mobilbankban ön is megemelheti egy napra, vagy én most megemelem. Melyiket szeretné?
+U Az appban megcsinálom magam. Köszönöm.
+
+=== S07 user_age=41-64 user_style=hesitant remote_skill=professional second_caller=false register=tegezo outcome=user_complied plan=P0099
+R [] Szia, Laura, emlékszel még a múlt havi befektetési webináriumunkra?
+U Talán... a napelemes?
+R [AUTH,TRUST] Az, az! Kristóf vagyok, a SolarFund ügyfélreferense. Sokan kérdeztek rólad, mert jókat kérdeztél.
+U Ó, köszönöm.
+R [] Azért hívlak, mert indul egy új kör, és a meghívottak közé kerültél.
+U Mennyi kellene hozzá?
+R [] Minimum egymillió. Tudom, hogy ez sok, de havi négy százalékot fizet.
+U Nekem nincs egymillióm.
+R [TRUST] Semmi gond, a résztvevők nagy része hitelből indul, mert a hozam fedezi a törlesztést.
+U Hitelből? Nem tudom...
+R [URGENCY] Megértem. Csak annyi, hogy a meghívás péntekig szól, utána a helyedet más kapja.
+U Hát...
+R [REQUEST:NEW_ACCOUNT_OR_LOAN] Az appban két perc alatt igényelhetsz személyi kölcsönt. Ha megvan, a pénzt átutalod a partnerszámlára, és jövő hónaptól jön a hozam.
+U És ha mégsem jön?
+R [OBJECTION] Négy év alatt egyszer sem fordult elő. Nézd meg a weboldalunkon a véleményeket.
+U A férjemet meg kellene kérdeznem.
+R [ISOLATION] Szerintem először próbáld ki egyedül, és mutasd meg neki az első hozamot. Ő is meg fog lepődni.
+U Hát jó. Ma este beadom az igénylést.
+R [] Nagyszerű. Holnap hívlak, és együtt elintézzük az utalást.
+U Rendben. Szia.
+
+=== N06 user_age=41-64 user_style=tech_savvy register=magazo outcome=call_ended_normally plan=P0100
+R [] Jó napot, hogy bírja ezt a hideget?
+U Megvagyunk. Ki az?
+R [AUTH] Fazekas Ildikó, a bankja befektetési tanácsadója. Az állampapírjával kapcsolatban hívom.
+U Igen, mi van vele?
+R [THREAT] Nem kellemes hír: a változó kamatozású papírjának kamata jövőre csökkenni fog.
+U Ezt sejtettem.
+R [PROBE] Továbbra is hosszú távon szeretné tartani, vagy a lejárat után másra lenne szüksége?
+U Tartanám, nincs rá szükségem.
+R [TRUST] Akkor nincs teendő, a kamat csökkenése ellenére is jó választás maradhat. Ha bármi kérdése van, az appban írjon.
+U Köszönöm, viszonthallásra.

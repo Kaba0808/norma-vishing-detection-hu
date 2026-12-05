@@ -1,0 +1,43 @@
+{
+ "task": "tags",
+ "seed": 44,
+ "base_model": "SZTAKI-HLT/hubert-base-cc",
+ "epochs": 4,
+ "lr": 4e-05,
+ "max_len": 160,
+ "batch": 16,
+ "text": "asr",
+ "n_dialogs": 1000,
+ "TAGS": [
+  "AUTH",
+  "THREAT",
+  "URGENCY",
+  "ISOLATION",
+  "TRUST",
+  "PROBE",
+  "OBJECTION",
+  "REQUEST",
+  "SAFE_ADVICE"
+ ],
+ "RTYPES": [
+  "TRANSFER_SAFE_ACCOUNT",
+  "TRANSFER_OTHER",
+  "REMOTE_ACCESS_APP",
+  "INSTALL_APP_OTHER",
+  "CREDENTIALS",
+  "OTP_CODE",
+  "CARD_DATA",
+  "PIN",
+  "LIMIT_CHANGE",
+  "CASH_HANDOVER",
+  "CRYPTO_OR_VOUCHER",
+  "SCREEN_SHARE",
+  "NEW_ACCOUNT_OR_LOAN",
+  "VISIT_IN_PERSON",
+  "SELF_SERVICE",
+  "PAY_KNOWN",
+  "FAVOR"
+ ],
+ "train_data_sha256": "a1590649956a45d6441aaa9af4d18624fc6325fbe62a53858561ad0341b44c2a",
+ "model_pt_sha256": "03685e60ea1273434abf96b731a1dc4c78280dacfa36886b6d5c24abbe550378"
+}

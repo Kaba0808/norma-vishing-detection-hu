@@ -1,0 +1,54 @@
+{
+ "asr_after_end": {
+  "p50": 3295.8,
+  "p95": 4855.7,
+  "max": 37727.2,
+  "n": 189
+ },
+ "hubert_1seed": {
+  "p50": 248.4,
+  "p95": 370.2,
+  "max": 510.2,
+  "n": 189
+ },
+ "policy": {
+  "p50": 18.5,
+  "p95": 31.5,
+  "max": 39.1,
+  "n": 189
+ },
+ "total_1seed": {
+  "p50": 3605.6,
+  "p95": 5150.5,
+  "max": 38173.2,
+  "n": 189
+ },
+ "total_3seed": {
+  "p50": 4173.1,
+  "p95": 5748.5,
+  "max": 39012.6,
+  "n": 189
+ },
+ "utterance_sec": {
+  "p50": 5.804,
+  "p95": 9.1906,
+  "max": 14.721,
+  "n": 189
+ },
+ "wer": 0.4241,
+ "chunk_rtf": {
+  "p50": 1.7382,
+  "p95": 2.0621,
+  "max": 13.546100000000001,
+  "n": 412
+ },
+ "env": {
+  "mode": "stream",
+  "chunk_sec": 2.0,
+  "cpu": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "torch_threads": 6,
+  "asr_threads": 6,
+  "asr_model": "whisper-small-hu-ct2",
+  "hubert": "SZTAKI-HLT/hubert-base-cc"
+ }
+}

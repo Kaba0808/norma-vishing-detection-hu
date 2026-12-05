@@ -1,0 +1,36 @@
+# --- Python / környezet ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Nagy bináris fájlok (GitHub: max. 100 MB/fájl) ---
+# Hang: a teljes korpusz kb. 2,5 GB WAV -> a szkriptekkel újragenerálható
+*.wav
+# Finomhangolt huBERT-súlyok (6 x 221 MB) -> külön terjesztés, ujjlenyomat: models/final/FREEZE.json
+*.pt
+# Harmadik féltől származó, letölthető modellek (Whisper CT2, Piper-hangok)
+models/asr/
+models/piper/
+models/aux/
+*.onnx
+*.bin
+# Csomagok és Kaggle-kimenetek (a kicsomagolt tartalom a results/ alatt van)
+*.zip
+*.bak
+
+# --- Harmadik féltől származó felvételek: SOHA nem kerülhetnek a repóba ---
+holdout/REAL/*
+# kivétel: a protokoll és a pecsét nyilvános lehet (előzetes regisztráció)
+!holdout/REAL/*.md
+!holdout/REAL/SEAL.sha256
+holdout/*/audio/
+
+# --- Rendszer- és szerkesztőfájlok ---
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

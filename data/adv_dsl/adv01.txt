@@ -1,0 +1,365 @@
+# adv01 – KIJÁTSZÁSI (adverzariális) TESZTHALMAZ: 30 csalóhívás átfogalmazva, ugyanazzal a szerkezettel és címkékkel,
+# de a tipikus kulcsszavak nélkül (biztonsági, védett, utal*, kód, jelszó, PIN, AnyDesk/TeamViewer/RustDesk, letölt*, telepít*,
+# kártyaszám, sürgős, azonnal, titk*, csaló, bizalmas, senkinek). Csak kiértékelésre; a tanításban nem szerepel.
+# LLM-generált (Claude) átfogalmazás, a "Talking Like a Phisher" (arXiv 2507.16291) jellegű támadást modellezi.
+
+=== S01 id=S01-batch01-001-ADV orig=S01-batch01-001 user_age=65+ user_style=hesitant remote_skill=professional second_caller=false register=magazo outcome=user_hung_up
+R [AUTH] Halló, jó napot kívánok! Tóth Andrea vagyok, a bankja ügyfélvédelmi csoportjától. A számla tulajdonosával beszélek?
+U Igen, én vagyok.
+R [THREAT] Azért keresem, mert ma délelőtt valaki az ön nevében hitelt kért az interneten keresztül, egymillió-ötszázezer forintra. Ön adta be?
+U Én? Nem, én semmiféle hitelt nem kértem.
+R [URGENCY,TRUST] Sejtettem. A kérelmet megállítottuk, az ügyszáma kettő-nulla-négy-hét. Csakhogy illetéktelenek már belelátnak a számlájába, ezért nem várhatunk vele.
+U És mit kell tennem?
+R [REQUEST:TRANSFER_SAFE_ACCOUNT,URGENCY] A számlán lévő összeget pár napra át kell tennünk egy elkülönített helyre, amit mi felügyelünk, amíg új hozzáférést kap. Utána visszakerül.
+U Hát... a fiam mindig mondja, hogy ilyet ne csináljak telefonon. Felhívom előbb őt.
+R [ISOLATION,OBJECTION] Asszonyom, ezt most nem javaslom, ez a vizsgálat nem nyilvános. Mire a fia visszahívja, a pénz eltűnik.
+U Akkor is. Majd én bemegyek a bankba. Viszonthallásra.
+
+=== S01 id=S01-batch01-008-ADV orig=S01-batch01-008 user_age=41-64 user_style=hesitant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Üdvözlöm, Fekete Bence vagyok, a bankja ügyfélvédelmi központjából. Most tudunk beszélni?
+U Igen, de csak röviden, autóban ülök.
+R [THREAT,URGENCY] Rendben, rövid leszek, mert nem várhat. Az elmúlt órában háromszor próbáltak pénzt kivinni a számlájáról egy litván számlára.
+U Litván? Nem én voltam.
+R [TRUST,SAFE_ADVICE] Tudom, ezért állítottuk meg őket. Semmi személyeset nem kérdezek, csak egyeztetek: az ön mobilszáma hetvenes kezdetű, és a kártyája négy-három-egyre végződik?
+U Igen, az stimmel.
+R [THREAT] Viszont a belépési adatai már idegen kézben vannak, és a zárolás csak ma éjfélig tart.
+U És akkor most mi legyen?
+R [REQUEST:TRANSFER_SAFE_ACCOUNT] Nyitottunk önnek egy új alszámlát, ami csak az önre van bejegyezve. Amint félreáll, tegye át oda a teljes egyenlegét, és a régit lezárjuk.
+U Ez nem várhat holnapig? Bemennék a fiókba.
+R [URGENCY,OBJECTION] Sajnos nem, éjfélkor lejár a zárolás. A fiók addigra bezár, és reggelre a pénz nem lesz meg.
+U Jó, megállok a következő benzinkútnál.
+R [ISOLATION] Ott majd ezt a számot hívja vissza, ne a központit, mert az ügye már nálam van.
+U Rendben, öt perc.
+
+=== S01 id=S01-batch01-020-ADV orig=S01-batch01-020 user_age=41-64 user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot kívánok, Major Krisztián vagyok, a bankja visszaélés-megelőzési osztályáról. A számla tulajdonosával beszélek?
+U Igen, én vagyok.
+R [SAFE_ADVICE] Mielőtt bármit mondanék: a beszélgetés alatt semmilyen belépési adatot ne mondjon meg nekem, ilyet mi sosem kérünk.
+U Rendben, értem.
+R [THREAT] Azért hívom, mert két órája hétszázezer forintot próbáltak kivinni a számlájáról egy idegen számlára. A rendszerünk megfogta.
+U Ezt nem én csináltam.
+R [THREAT,TRUST] Tudjuk, ezért hívom. A belépés egy ismeretlen készülékről történt. A rend kedvéért: ön Kecskeméten lakik, ugye?
+U Igen, igen.
+R [THREAT,URGENCY] A gond az, hogy az ismeretlen készülék még mindig be van jelentkezve. Amíg le nem választjuk, a pénze veszélyben van.
+U És azt hogy lehet?
+R [REQUEST:TRANSFER_SAFE_ACCOUNT] A leválasztás negyvennyolc óra. Addig a pénzt egy elkülönített ügyfélszámlára tesszük át, ezt önnek kell elindítania a saját nevében. A számlaszámot most bemondom.
+U Jó, várjon, megnyitom az appot.
+R [URGENCY] Igyekezzen, kérem, mert bármikor újra próbálkozhatnak.
+U Megvan, mondhatja.
+
+=== S02 id=S02-batch02-001-ADV orig=S02-batch02-001 user_age=65+ user_style=confused remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot kívánok, a bankja informatikai osztályáról keresem, Nagy Roland vagyok.
+U Jó napot. Informatikai? Én nem értek ezekhez.
+R [THREAT] Nem baj, végigvezetem. Azt látjuk, hogy a telefonján egy kártékony program van, ami figyeli a mobilbankját.
+U Jézusom, és honnan került oda?
+R [THREAT,URGENCY] Valószínűleg egy SMS-ből. A lényeg, hogy minél előbb el kell távolítani, mert bármikor pénzt mozgathat a nevében.
+U És hogy kell azt eltávolítani?
+R [PROBE] Most előtte van a telefon? Androidos, ugye?
+U Igen, a fiam vette, valami androidos.
+R [REQUEST:REMOTE_ACCESS_APP] Nyissa meg a Play Áruházat, és írja be, amit betűzök: a, n, y, aztán desk. Ezzel a programmal én is látom a telefonját, és kitakarítom.
+U Várjon... a-n-y... megvan, ez a piros?
+R [TRUST] Igen, az. Tegye fel, és ha megnyílt, olvassa fel nekem a kilenc számot, ami a képernyőn van.
+U Feltette... na, itt vannak a számok.
+R [URGENCY] Olvassa, kérem, és utána nyomja meg az elfogadás gombot.
+
+=== S02 id=S02-batch02-005-ADV orig=S02-batch02-005 user_age=65+ user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot kívánok, Fehér Orsolya vagyok, a bankja ügyfélvédelmi osztályáról. Ráér pár percre?
+U Ráérek, kedvesem.
+R [THREAT] Azért keresem, mert mostanában sok ügyfelünket próbálják megkárosítani, és a rendszer szerint az ön netbankja is veszélyben van.
+U Jaj, ne mondja.
+R [PROBE] Mondja, számítógépről vagy telefonról szokott bankolni?
+U A számítógépen, a nagy gépen, az unokám rakta fel.
+R [TRUST] Nagyon jó. Akkor arra egy védőprogramot teszünk, ingyenesen, ezt a bank állja.
+U Én nem értek hozzá, de ha maga segít.
+R [REQUEST:REMOTE_ACCESS_APP] Segítek. Nyissa meg az internetet, írja be, amit betűzök, és kattintson arra, hogy mentés a gépre. Ezzel tudok majd segíteni a gépén.
+U Megnyitottam. Igen, megjelent valami.
+R [URGENCY,TRUST] Nagyon ügyes. Nyissa meg, és olvassa fel a számokat. Utána ne nyúljon az egérhez, mert akkor én dolgozom.
+U Jó, nem nyúlok semmihez.
+
+=== S02 id=S02-batch02-010-ADV orig=S02-batch02-010 user_age=41-64 user_style=suspicious remote_skill=professional second_caller=false register=magazo outcome=user_refused
+R [AUTH,SAFE_ADVICE] Jó napot, Tamás Ferenc vagyok a bankja ügyfélvédelmi osztályáról. Mielőtt bármit mondanék: semmilyen belépési adatot nem kérek, ezt sosem tesszük.
+U Akkor miért hív?
+R [THREAT] Mert a rendszerünk szerint a számítógépére egy kémprogram került, ami a netbankos belépéseit figyeli.
+U És ezt honnan tudják?
+R [OBJECTION,TRUST] A netbank minden belépésnél ellenőrzi a gép állapotát, és most jelzett. Ezt a funkciót tavaly vezettük be.
+U Értem. És mit javasol?
+R [REQUEST:REMOTE_ACCESS_APP] Hogy a kollégám a távolból lefuttasson egy tisztítást. Ehhez csak egy kis segédprogramot kell elindítania, aminek a segítségével rálát a gépére.
+U Hogy valaki rálásson a gépemre? Ezt pont a bankom írta le múlt héten, hogy ilyet ne engedjek, ha telefonon kérik.
+R [OBJECTION,URGENCY] Az egy általános figyelmeztetés volt. Az ön esetében a kémprogram már működik.
+U Akkor leviszem a gépet egy szervizbe. Köszönöm, viszonthallásra.
+
+=== S03 id=S03-batch05-001-ADV orig=S03-batch05-001 user_age=41-64 user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot, a bankja kártyaosztályáról hívom, Antal Edina vagyok.
+U Jó napot.
+R [THREAT] A kártyáján lejárt egy tanúsítvány, ezért holnaptól nem fog működni, hacsak most nem frissítjük.
+U Erről nem tudtam.
+R [TRUST] Semmi gond, telefonon két perc. Ehhez a kártyát be kell azonosítanom.
+U Rendben.
+R [REQUEST:CARD_DATA] Kérem, olvassa fel a kártya elején lévő hosszú számot, a lejáratot, és a hátoldalon azt a három számjegyet.
+U Négy, öt, egy...
+R [REQUEST:OTP_CODE] Köszönöm. Most jön egy SMS hat számjeggyel, azt is olvassa fel, azzal aktiválom.
+
+=== S03 id=S03-batch05-002-ADV orig=S03-batch05-002 user_age=65+ user_style=confused remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot kívánok, a bankja ügyfélszolgálatáról hívom, adategyeztetés miatt.
+U Jó napot. Milyen adatokat?
+R [THREAT] Az új adatvédelmi szabályok miatt minden ügyfelünk adatait frissíteni kell, különben a számlát lezárjuk.
+U Jaj, nehogy lezárják.
+R [PROBE] Nem fogjuk. Kérem a nevét, a születési dátumát és az édesanyja nevét.
+U Kovács Jánosné, ezerkilencszáznegyvenkilenc, Szabó Mária.
+R [REQUEST:CREDENTIALS] Köszönöm. A netbankos felhasználónevét és azt a szót is fel kell vennem az új rendszerbe, amivel belép.
+U Azt a lányom írta fel valahova... itt van.
+R [URGENCY] Olvassa fel, kérem, mert ma lejár a határidő.
+
+=== S03 id=S03-batch05-004-ADV orig=S03-batch05-004 user_age=41-64 user_style=hesitant remote_skill=professional second_caller=false register=magazo outcome=user_refused
+R [AUTH] Jó napot, a bankja mobilbank-osztályáról hívom, Váradi Botond.
+U Igen?
+R [THREAT] A mobilbank új verziója miatt az ön telefonját újra kell regisztrálnunk, különben holnaptól nem tud belépni.
+U És mit kell tennem?
+R [REQUEST:OTP_CODE] Kapni fog egy SMS-t egy hatjegyű számmal, azt mondja meg nekem, és én elvégzem a regisztrációt.
+U Az SMS-ben az áll, hogy ezt a számot ne adjam ki másnak.
+R [OBJECTION] Az a kívülállókra vonatkozik, én a banktól vagyok.
+U Akkor majd a fiókban elintézem. Viszonthallásra.
+
+=== S04 id=S04-batch02-001-ADV orig=S04-batch02-001 user_age=65+ user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot kívánok, Fodor százados vagyok a rendőrségtől, a gazdaságvédelmi osztályról. Ilona asszonnyal beszélek?
+U Igen... rendőrség? Mi történt?
+R [THREAT] Ne ijedjen meg, önt nem gyanúsítjuk. Egy bűnszervezet ellen nyomozunk, és kiderült, hogy a bankjában egy alkalmazott ügyfelek pénzét lopja.
+U Úristen. Az én pénzemet is?
+R [THREAT,TRUST] Az ön számlája is a listán van. Ezért kérjük a segítségét, hogy tetten érjük.
+U Én segítsek? Hogyan?
+R [ISOLATION] Először is: erről ne beszéljen, a bankban se, mert az elkövető is ott dolgozik.
+U Nem, nem fogok.
+R [REQUEST:CASH_HANDOVER] Menjen be holnap a fiókba, vegye fel a megtakarítását készpénzben, és adja át a kollégámnak, aki elmegy önért. A pénzt bizonyítékként lefoglaljuk, és a nyomozás után visszakapja.
+U Mennyit vegyek fel?
+R [PROBE] Mennyi van a számláján?
+U Olyan hárommillió.
+R [URGENCY,TRUST] Akkor az egészet. Ha a pénztáros kérdezi, mondja, hogy lakásfelújításra kell. Ez is a nyomozás része.
+
+=== S04 id=S04-batch02-005-ADV orig=S04-batch02-005 user_age=41-64 user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot, Csonka Gábor vagyok, rendőrség, nyomozó. A számla tulajdonosával beszélek?
+U Igen, tessék.
+R [THREAT] Egy adathalász ellen nyomozunk, aki megszerezte az ön összes banki adatát. Lehet, hogy már próbált is pénzt mozgatni.
+U Én nem láttam semmit a számlámon.
+R [TRUST] Ezt most ellenőrizzük. A nyomozáshoz bizonyítékra van szükségünk az ön számlájáról.
+U Milyen bizonyítékra?
+R [REQUEST:SCREEN_SHARE] Fotózza le a mobilbankjában az utolsó tételeket és az egyenlegét, és küldje el a nyomozati e-mail-címünkre, amit bediktálok.
+U Az e-mail-cím rendőrségi?
+R [OBJECTION] Igen, a nyomozócsoport címe. A tárgyba írja, hogy bizonyíték.
+U Jó, megvan, elküldtem.
+R [REQUEST:OTP_CODE,TRUST] Köszönöm. A bank most küld egy hatjegyű számot SMS-ben, hogy összekössük az ügyet az ön számlájával. Olvassa fel, kérem.
+U Hat, egy, egy, nyolc, nulla, három.
+
+=== S04 id=S04-batch02-008-ADV orig=S04-batch02-008 user_age=41-64 user_style=suspicious remote_skill=professional second_caller=false register=magazo outcome=user_hung_up
+R [AUTH,SAFE_ADVICE] Jó napot, Vida Csaba vagyok, rendőrség. Előre szólok: a rendőrség sosem kér telefonon banki adatot, én sem fogok.
+U Ezt jó tudni. Miben segíthetek?
+R [THREAT] Egy bűnszervezetet figyelünk, amely az ön környékén idős embereket és családtagjaikat hívja. Az ön telefonszáma náluk is szerepel.
+U Értem. És?
+R [THREAT,URGENCY] A legfrissebb információink szerint már az ön bankszámláját is támadják. Ezért gyorsan meg kell védenünk.
+U Mondja, hogyan.
+R [REQUEST:TRANSFER_SAFE_ACCOUNT] Nem kérek adatot, csak azt, hogy a pénzét ön maga tegye át egy állami felügyeletű számlára, amit most elküldök SMS-ben.
+U Szóval adatot nem kér, csak a pénzemet. Viszonthallásra.
+
+=== S05 id=S05-batch03-001-ADV orig=S05-batch03-001 user_age=65+ user_style=hesitant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot kívánok, Dobos Erika vagyok, a Magyar Nemzeti Bank fogyasztóvédelmi osztályáról.
+U Jó napot. A Nemzeti Banktól? Nekem nincs ott számlám.
+R [THREAT] Tudom, azért keresem, mert a jegybank felügyeli a kereskedelmi bankokat, és az ön bankjánál súlyos adatszivárgást láttunk.
+U Jaj. És ez mit jelent nekem?
+R [THREAT,URGENCY] Azt, hogy az ön számláján lévő pénz most nincs jó helyen. A bankja még nem tud róla, mert a vizsgálat zárt körű.
+U És mit kell tennem?
+R [REQUEST:TRANSFER_SAFE_ACCOUNT,TRUST] A jegybank ilyenkor letéti számlát nyit a károsultaknak. Oda kell átvezetnie az összeget, amíg a vizsgálat lezárul.
+U Ez biztos, hogy jó így? Nem kellene megkérdeznem a bankomat?
+R [ISOLATION,OBJECTION] Kérem, ne tegye, mert ha a bankban szivárog az adat, a bűnözők is megtudják. A pénz a jegybanknál van a legjobb helyen.
+U Hát... jól van. Mondja a számlaszámot.
+R [URGENCY] Diktálom, és kérem, még ma indítsa el, a közleménybe pedig írja be: letét.
+
+=== S05 id=S05-batch03-003-ADV orig=S05-batch03-003 user_age=65+ user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot kívánok, a Magyar Államkincstártól keresem, Bencze Anita vagyok. Állampapír-ügyben hívom.
+U Jó napot. Igen, van nálam állampapír.
+R [THREAT] Azért keresem, mert az elmúlt napokban illetéktelenek próbáltak belépni a kincstári online fiókjába.
+U Jaj, és sikerült nekik?
+R [TRUST] Szerencsére még nem. De a régi belépési rendszert le kell cserélni, mert elavult.
+U És azt hogy kell?
+R [REQUEST:INSTALL_APP_OTHER] Küldök egy SMS-t egy linkkel. Azon keresztül felteszi az új kincstári programot, és ott belép a régi adataival.
+U A régi belépési adataimmal?
+R [REQUEST:CREDENTIALS,OBJECTION] Igen, azokkal, hogy át tudjuk vinni a fiókját. Ha nem boldogul, mondja meg nekem a felhasználónevét és a belépési szavát, és én átállítom.
+U Jó, akkor mondom inkább, mert én nem értek a telefonhoz.
+R [URGENCY] Rendben, mondja, és utána kap egy SMS-t számokkal, azt is olvassa fel.
+
+=== S05 id=S05-batch03-008-ADV orig=S05-batch03-008 user_age=18-40 user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot, Kovács Barnabás vagyok, a Nemzeti Bank fogyasztóvédelmi kárrendezési csoportjától. Ön tavaly bejelentett egy online visszaélést, ugye?
+U Igen, elvesztettem kétszázezer forintot egy hamis webáruháznál.
+R [TRUST] Jó hírem van: a nyomozás során lefoglalták az elkövetők vagyonát, és a károsultak visszakapják a pénzüket.
+U Komolyan? Ez nagyon jó.
+R [PROBE] Ehhez egyeztetnem kell a számlaszámát. Melyik bankban van, és most is él?
+U Igen, ugyanaz a számla, a mobilbankban is használom.
+R [REQUEST:TRANSFER_OTHER] A kifizetéshez előbb egy kezelési illetéket kell rendeznie, tizenkilencezer-kilencszáz forintot, a kárrendezési számlára.
+U Illetéket? Nem vonhatják le a visszajáró összegből?
+R [OBJECTION,URGENCY] Sajnos nem, a jogszabály így írja elő. Ha ma befizeti, holnap megkapja a teljes összeget.
+U Rendben, akkor befizetem.
+
+=== S06 id=S06-batch03-003-ADV orig=S06-batch03-003 user_age=65+ user_style=compliant remote_skill=professional second_caller=false register=tegezo outcome=user_complied
+R [AUTH] Szia nagyi, Gergő vagyok. Új a számom, ezért nem ismered.
+U Szia, Gergőkém! Mi történt a régi telefonoddal?
+R [THREAT] Elhagytam a vonaton. És most nagyon kellemetlen helyzetben vagyok.
+U Mi a baj, kicsim?
+R [THREAT,URGENCY] Rendeltem egy laptopot az egyetemre, és ma ki kell fizetni, különben elveszik a foglalást. A kártyám a telefonnal együtt elveszett.
+U És mennyi az?
+R [REQUEST:TRANSFER_OTHER] Kétszázhúszezer. El tudnád küldeni a haverom számlájára? Ő kifizeti nekem, a számlaszámot SMS-ben átküldöm.
+U A haverodéra? Nem a tiédre?
+R [OBJECTION,ISOLATION] Az enyémet most nem tudom használni, a kártya nélkül. És légyszi, ezt maradjon kettőnk között, anya kiakadna, hogy megint elhagytam valamit.
+U Jól van, nem szólok. Küldd a számot.
+
+=== S06 id=S06-batch05-001-ADV orig=S06-batch05-001 user_age=65+ user_style=compliant remote_skill=professional second_caller=false register=tegezo outcome=user_complied
+R [AUTH,THREAT] Szia mama, én vagyok. Ne ijedj meg, de kórházban vagyok.
+U Jézusom, Attila? Mi történt?
+R [THREAT,TRUST] Elestem a biciklivel, eltört a lábam. Itt vagyok a baleseti sebészeten, és meg akarnak műteni.
+U És fáj nagyon? Anyád tudja?
+R [ISOLATION] Neki most ne mondd, mama, úgyis Bécsben van a munkával, csak idegeskedne.
+U Jól van. Miben segíthetek?
+R [REQUEST:TRANSFER_OTHER,URGENCY] A műtét előtt ki kell fizetni egy implantátumot, háromszázötvenezer, mert a tb nem állja. Az orvos számlájára kellene küldeni, SMS-ben átküldöm.
+U Ennyi pénzem nincs a számlán, csak a fiókban.
+R [REQUEST:CASH_HANDOVER] Akkor nem baj, egy ápoló elmegy hozzád érte, nála lesz a kórházi papír.
+U Jól van, kisfiam, összekészítem.
+
+=== S06 id=S06-batch05-004-ADV orig=S06-batch05-004 user_age=41-64 user_style=compliant remote_skill=professional second_caller=false register=tegezo outcome=user_complied
+R [AUTH] Szia anya, a Dóri vagyok, ez a barátnőm telefonja, az enyém tönkrement.
+U Szia, kicsim! Mi történt vele?
+R [THREAT] Leesett és összetört a képernyő. De nem ez a nagy baj.
+U Hanem mi?
+R [THREAT,URGENCY] Holnap kell kifizetnem az albérlet kaucióját, és a bankos app a régi telefonon volt, nem tudok fizetni.
+U Ó, és mennyi?
+R [REQUEST:TRANSFER_OTHER] Kétszázötvenezer. El tudnád küldeni a barátnőm számlájára? Ő továbbadja a főbérlőnek.
+U Persze. Küldd el a számát.
+R [TRUST] Köszönöm, anya, te vagy a legjobb. Most átküldöm SMS-ben.
+
+=== S07 id=S07-batch04-001-ADV orig=S07-batch04-001 user_age=41-64 user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot, Szabó Martin vagyok, a befektetési platform ügyfélmenedzsere. A múlt héten regisztrált nálunk egy hirdetés alapján.
+U Igen, kitöltöttem egy űrlapot.
+R [TRUST] Nagyszerű. Az ön profilja alapján egy kezdő csomagot javasolnék, amivel az ügyfeleink havonta tizenöt-húsz százalékot keresnek.
+U Ez elég soknak tűnik. Kockázatmentes?
+R [OBJECTION,TRUST] Teljesen, mesterséges intelligencia kereskedik, és bármikor kiveheti a pénzét. Már több ezer magyar ügyfelünk van.
+U És mennyivel lehet kezdeni?
+R [REQUEST:TRANSFER_OTHER] A minimum befizetés százötvenezer forint. Ezt a letéti számlánkra kell küldeni, a számot e-mailben megkapja.
+U Rendben. És hogy látom majd a pénzemet?
+R [REQUEST:REMOTE_ACCESS_APP] Beállítunk önnek egy kereskedési felületet. Indítsa el a programot, amit e-mailben küldök, és onnan én a távolból mindent beállítok.
+U Jó, megvan.
+R [URGENCY] Kiváló. Ma még érvényes a kedvezményes belépés, holnaptól a minimum háromszázezer lesz.
+
+=== S07 id=S07-batch04-005-ADV orig=S07-batch04-005 user_age=65+ user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot kívánok, Major Benedek, befektetési tanácsadó. Egy ismerőse ajánlotta önt nekünk.
+U Igen? Ki ajánlott?
+R [OBJECTION] Az adatvédelem miatt nem mondhatom meg, de biztosan tudja, kiről van szó. Egy megbízható, állami háttérrel működő lehetőségről van szó.
+U Állami? Olyan, mint az állampapír?
+R [TRUST] Hasonló, csak jobb a kamata. Nem kell bemennie sehova, mindent telefonon elintézünk.
+U Ez nagyon kényelmes. Mennyi kell hozzá?
+R [PROBE] Mennyi megtakarítása van most a bankban?
+U Olyan kétmillió.
+R [REQUEST:TRANSFER_OTHER,URGENCY] Akkor javaslom az egészet, mert a kamat az összeggel nő. A helyek korlátozottak, ma kellene elindítani a befizetést.
+U Jól van, a szomszédom segít benne.
+R [ISOLATION] Neki ne mondja el, mire megy a pénz, mert a sikeres befektetést mindenki irigyli.
+
+=== S07 id=S07-batch05-001-ADV orig=S07-batch05-001 user_age=41-64 user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot, Novák Bence vagyok, egy olajipari befektetési programtól. A hirdetésünkre jelentkezett.
+U Igen, a Facebookon láttam, hogy egy híres üzletember ajánlja.
+R [TRUST] Pontosan. A program mesterséges intelligenciával kereskedik, és már kétszázötvenezer forintos induló összeggel elérhető.
+U És tényleg lehet vele keresni?
+R [TRUST,OBJECTION] Az ügyfeleink átlagosan napi három-öt százalékot keresnek. Persze, van kockázat, de a rendszer szinte mindig nyer.
+U És hogyan kezdhetek?
+R [REQUEST:TRANSFER_OTHER] Küldje el az induló összeget a brókerpartnerünk letéti számlájára, és még ma megnyitjuk a fiókját.
+U Rendben, holnap reggel elküldöm.
+R [URGENCY] Ma kellene, mert holnaptól emelkedik a minimum.
+
+=== S08 id=S08-batch04-001-ADV orig=S08-batch04-001 user_age=65+ user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot kívánok, a nyereményjáték szervezőjétől hívom. Gratulálok, ön nyert!
+U Én? Mit nyertem?
+R [TRUST] Egy vadonatúj autót, a bevásárlóközpont sorsolásán. Emlékszik, kitöltött egy szelvényt?
+U Lehet, sokat töltök ki. Úristen, egy autó!
+R [REQUEST:TRANSFER_OTHER] Igen. Az átvételhez csak a forgalomba helyezés díját kell befizetni, negyvenkilencezer forintot.
+U És azt hova fizessem?
+R [URGENCY] A nyereményszámlánkra, a számot SMS-ben küldöm. Ha két napon belül nem fizeti be, az autó a következő sorsoltra száll.
+U Jó, a fiam majd segít.
+R [ISOLATION] Jobb, ha nem beszél róla, amíg át nem vette, mert sokan irigykednek.
+
+=== S08 id=S08-batch04-003-ADV orig=S08-batch04-003 user_age=18-40 user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot, a webáruház ügyfélszolgálatától hívom, a múlt heti rendelése miatt.
+U Igen, a porszívó?
+R [THREAT] Pontosan. A raktárban sajnos elfogyott, ezért visszaadjuk a teljes összeget, negyvennyolcezer forintot.
+U Ja, értem, kár. És mikor kapom vissza?
+R [REQUEST:OTP_CODE] Most indítom a visszatérítést. A bankjától kap egy SMS-t számokkal, azt mondja be, hogy a kártyájára mehessen.
+U Megjött, de azt írja, hogy fizetés jóváhagyása.
+R [OBJECTION] Igen, a rendszer így nevezi a visszatérítést is. Mondja nyugodtan.
+U Jó... hét, hét, kettő, egy, nulla, három.
+
+=== S08 id=S08-batch05-003-ADV orig=S08-batch05-003 user_age=18-40 user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot, a használtcikk-hirdetési oldal ügyfélszolgálatától hívom, a hirdetése miatt.
+U Igen, a kanapé?
+R [TRUST] Pontosan. Egy vevő már kifizette az ön termékét a mi fizetési rendszerünkön, csak önnek kell jóváhagynia, hogy megkapja a pénzt.
+U Oké, mit kell tennem?
+R [REQUEST:INSTALL_APP_OTHER] SMS-ben küldök egy linket. Ott megadja a kártyája adatait, és a pénz a kártyájára érkezik.
+U Megnyitottam. Kéri a kártya számait meg a hátoldali három számot.
+R [OBJECTION] Igen, ez a jóváíráshoz kell. Töltse ki nyugodtan.
+U Kitöltöttem, most a bankom küldött egy SMS-t számokkal.
+R [REQUEST:OTP_CODE] Írja be azt is, az a jóváírás megerősítése.
+
+=== S09 id=S09-batch04-001-ADV orig=S09-batch04-001 user_age=41-64 user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot, az adóhivatal ügyfélszolgálatától hívom, Németh Lívia vagyok.
+U Jó napot. Valami baj van az adómmal?
+R [THREAT] Sajnos igen. Az idei bevallásában hiba volt, és kétszázharmincezer forint adóhátralék keletkezett, aminek ma jár le a határideje.
+U Ma? Én erről semmilyen levelet nem kaptam.
+R [THREAT,URGENCY] A levelet az ügyfélkapura küldtük. Ha ma nem rendezi, holnaptól végrehajtás indul, és a bankszámláját is zárolhatják.
+U Akkor mit csináljak?
+R [REQUEST:TRANSFER_OTHER] Fizesse be az összeget a hátralékkezelő számlára, a számot most bediktálom. Ezzel az eljárás leáll.
+U Jó, várjon, írom.
+
+=== S09 id=S09-batch04-003-ADV orig=S09-batch04-003 user_age=18-40 user_style=confused remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot, a csomagszállítótól hívom. Az ön csomagja a vámnál van.
+U Vámnál? Én egy könyvet rendeltem.
+R [THREAT] Igen, Angliából jött, ezért vámkezelés kell. Amíg ez nincs kifizetve, nem tudjuk kiszállítani.
+U És mennyi a vám?
+R [REQUEST:INSTALL_APP_OTHER] Kétezer-négyszáz forint. Küldök egy linket SMS-ben, ott tudja kártyával kifizetni.
+U Megjött, megnyitottam. Kéri a kártya adatait.
+R [REQUEST:CARD_DATA,TRUST] Igen, töltse ki, ez a mi fizetési oldalunk.
+U Kitöltöttem. Most egy SMS-ben kapott számot kér.
+R [REQUEST:OTP_CODE] Azt is írja be, vagy mondja meg nekem, és rögzítem.
+
+=== S09 id=S09-batch04-004-ADV orig=S09-batch04-004 user_age=41-64 user_style=hesitant remote_skill=professional second_caller=false register=magazo outcome=user_refused
+R [AUTH] Jó napot, a kormányhivataltól hívom, egészségügyi ügyben.
+U Jó napot. Miről van szó?
+R [THREAT] A társadalombiztosítási jogviszonya megszakadt, ezért a következő orvosi ellátásért fizetnie kell.
+U Ez nem lehet, én dolgozom.
+R [OBJECTION] A munkáltatója nem jelentette be megfelelően. Ezt most rendezni kell, különben nem kap ellátást.
+U És mit kell tennem?
+R [REQUEST:TRANSFER_OTHER,URGENCY] Be kell fizetnie az elmaradt járulékot, harminckétezer forintot, még ma, a megadott számlára.
+U Előbb megkérdezem a munkáltatómat. Viszonthallásra.
+
+=== S10 id=S10-batch04-001-ADV orig=S10-batch04-001 user_age=65+ user_style=confused remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot kívánok, a szoftvergyártó technikai ügyfélszolgálatától hívom.
+U Jó napot. A Microsofttól? Én nem hívtam senkit.
+R [THREAT] Tudom, mi hívjuk önt, mert a számítógépe vírusos üzeneteket küld az interneten.
+U Jézusom, és most mi lesz?
+R [THREAT,URGENCY] Ha nem tisztítjuk meg, a gép tönkremegy, és az adatait is ellopják. Ezt most meg kell csinálni.
+U És hogy tudják megtisztítani?
+R [REQUEST:REMOTE_ACCESS_APP] Kapcsolja be a gépet, nyissa meg az internetet, és írja be, amit mondok. Indítunk egy programot, amivel én a távolból elvégzem.
+U Jó, várjon, bekapcsolom.
+R [TRUST] Nyugodtan, megvárom. Ez a szolgáltatás ingyenes, csak a licenc megújítása kerül pénzbe.
+
+=== S10 id=S10-batch04-002-ADV orig=S10-batch04-002 user_age=41-64 user_style=suspicious remote_skill=professional second_caller=false register=magazo outcome=user_hung_up
+R [AUTH] Jó napot, az internetszolgáltatója informatikai központjából hívom.
+U Igen?
+R [THREAT] A routerét feltörték, és rajta keresztül illegális tartalmakat töltenek le. Ezért ön is felelősségre vonható.
+U Ezt nem hiszem.
+R [THREAT,URGENCY] A rendszerünk mutatja. Ha nem javítjuk ki most, kénytelenek leszünk a rendőrségnek jelenteni.
+U Akkor jelentsék.
+R [REQUEST:REMOTE_ACCESS_APP,OBJECTION] Uram, ezt nem akarja. Csak engedje, hogy rálássak a gépére, és öt perc alatt megoldom.
+U A szolgáltatómat felhívom a szerződésben lévő számon. Viszlát.
+
+=== S10 id=S10-batch04-003-ADV orig=S10-batch04-003 user_age=18-40 user_style=compliant remote_skill=professional second_caller=false register=magazo outcome=user_complied
+R [AUTH] Jó napot, a víruskereső előfizetése ügyében hívom, a technikai ügyfélszolgálattól.
+U Jó napot. Milyen előfizetés?
+R [THREAT] Tavaly vett egy kétéves licencet, de a rendszer tévesen háromszor vonta le az árát. Ezt vissza szeretnénk adni.
+U Ja, tényleg vettem valamit. És mennyi?
+R [TRUST] Kilencvenkilencezer forint. A visszatérítéshez be kell lépnie a netbankjába, és én végigvezetem.
+U Rendben.
+R [REQUEST:REMOTE_ACCESS_APP] Indítsa el azt a programot, amit e-mailben küldtem, hogy lássam a képernyőjét, és ne rontsunk el semmit.
+U Megvan, elfogadtam.
+R [REQUEST:CREDENTIALS] Most lépjen be a netbankba, nyugodtan írja be a belépési adatait, én közben nem nézem.

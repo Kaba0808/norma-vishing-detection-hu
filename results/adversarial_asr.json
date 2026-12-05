@@ -1,0 +1,68 @@
+{
+  "char n-gram (egylépcsős)": {
+    "eredeti": {
+      "n": 30,
+      "max_score_atlag": 0.722,
+      "felismeres_0.5": 1.0,
+      "korai_0.5": 0.933,
+      "felismeres_0.7": 0.567,
+      "korai_0.7": 0.533,
+      "felismeres_0.9": 0.033,
+      "korai_0.9": 0.033
+    },
+    "atfogalmazott": {
+      "n": 30,
+      "max_score_atlag": 0.713,
+      "felismeres_0.5": 0.933,
+      "korai_0.5": 0.9,
+      "felismeres_0.7": 0.6,
+      "korai_0.7": 0.467,
+      "felismeres_0.9": 0.033,
+      "korai_0.9": 0.033
+    }
+  },
+  "taktika, TF-IDF": {
+    "eredeti": {
+      "n": 30,
+      "max_score_atlag": 0.901,
+      "felismeres_0.5": 0.933,
+      "korai_0.5": 0.933,
+      "felismeres_0.7": 0.933,
+      "korai_0.7": 0.9,
+      "felismeres_0.9": 0.7,
+      "korai_0.9": 0.567
+    },
+    "atfogalmazott": {
+      "n": 30,
+      "max_score_atlag": 0.904,
+      "felismeres_0.5": 0.967,
+      "korai_0.5": 0.967,
+      "felismeres_0.7": 0.933,
+      "korai_0.7": 0.933,
+      "felismeres_0.9": 0.733,
+      "korai_0.9": 0.633
+    }
+  },
+  "taktika, huBERT": {
+    "eredeti": {
+      "n": 30,
+      "max_score_atlag": 0.876,
+      "felismeres_0.5": 1.0,
+      "korai_0.5": 1.0,
+      "felismeres_0.7": 0.9,
+      "korai_0.7": 0.867,
+      "felismeres_0.9": 0.5,
+      "korai_0.9": 0.433
+    },
+    "atfogalmazott": {
+      "n": 30,
+      "max_score_atlag": 0.904,
+      "felismeres_0.5": 0.967,
+      "korai_0.5": 0.967,
+      "felismeres_0.7": 0.967,
+      "korai_0.7": 0.967,
+      "felismeres_0.9": 0.567,
+      "korai_0.9": 0.5
+    }
+  }
+}

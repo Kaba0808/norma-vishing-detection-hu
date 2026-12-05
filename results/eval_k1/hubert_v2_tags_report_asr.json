@@ -1,0 +1,56 @@
+{
+  "AUTH": {
+    "f1": 0.827,
+    "precision": 0.776,
+    "recall": 0.884,
+    "n": 752
+  },
+  "THREAT": {
+    "f1": 0.745,
+    "precision": 0.676,
+    "recall": 0.831,
+    "n": 549
+  },
+  "URGENCY": {
+    "f1": 0.691,
+    "precision": 0.625,
+    "recall": 0.773,
+    "n": 497
+  },
+  "ISOLATION": {
+    "f1": 0.834,
+    "precision": 0.804,
+    "recall": 0.867,
+    "n": 180
+  },
+  "TRUST": {
+    "f1": 0.65,
+    "precision": 0.565,
+    "recall": 0.764,
+    "n": 1088
+  },
+  "PROBE": {
+    "f1": 0.846,
+    "precision": 0.8,
+    "recall": 0.897,
+    "n": 593
+  },
+  "OBJECTION": {
+    "f1": 0.686,
+    "precision": 0.633,
+    "recall": 0.75,
+    "n": 623
+  },
+  "REQUEST": {
+    "f1": 0.849,
+    "precision": 0.809,
+    "recall": 0.892,
+    "n": 1283
+  },
+  "SAFE_ADVICE": {
+    "f1": 0.848,
+    "precision": 0.789,
+    "recall": 0.917,
+    "n": 420
+  }
+}

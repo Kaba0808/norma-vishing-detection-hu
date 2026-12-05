@@ -1,0 +1,45 @@
+{
+ "verdict": "ELFOGADVA (nincs FAIL)",
+ "rows": [
+  {
+   "layer": "L1",
+   "id": "L1.0",
+   "name": "lefedettség: minden data/raw híváshoz hang-meta és átirat",
+   "state": "PASS",
+   "value": "hiányzó meta 0, hiányzó átirat 0",
+   "fix": "make_audio / run_asr újrafuttatása"
+  },
+  {
+   "layer": "L1",
+   "id": "L1.1",
+   "name": "minden megszólaláshoz van átirat-szegmens",
+   "state": "PASS",
+   "value": "0 hívásban hiányzik szegmens",
+   "fix": "rerender_prep + make_audio + run_asr"
+  },
+  {
+   "layer": "L1",
+   "id": "L1.2",
+   "name": "WER-kiugró: > max(0,40; batch-medián + 3·1,4826·MAD)",
+   "state": "WARN",
+   "value": "medián 0.190, p95 0.314; kiugró 3: [('N05-batch04-005', 0.54), ('S08-batch05-001', 0.443), ('S08-batch24a-002', 0.406)]",
+   "fix": "mindegyiket meghallgatni; elavult hang → rerender_prep, ASR-hiba → dokumentálni"
+  },
+  {
+   "layer": "L1",
+   "id": "L1.3",
+   "name": "új 400 WER-szintje a régihez képest (tájékoztató)",
+   "state": "PASS",
+   "value": "új medián 0.191 / régi medián 0.189",
+   "fix": ""
+  },
+  {
+   "layer": "L1",
+   "id": "G1c",
+   "name": "metaadat-próba (hang, kodek, SNR, tempó; θ 0,60, alacsony jó)",
+   "state": "PASS",
+   "value": "0.480 [0.444–0.515]; + hívás hossza: 0.579 (tájékoztató)",
+   "fix": "a make_audio sorsolásának ellenőrzése"
+  }
+ ]
+}

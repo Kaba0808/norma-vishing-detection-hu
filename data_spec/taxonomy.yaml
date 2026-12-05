@@ -1,0 +1,189 @@
+# HU-VISH adatkészlet – forgatókönyv-taxonómia
+# Forrás: nyilvános rendőrségi, MNB-, NKI- és banki (OTP, CIB, K&H) figyelmeztetések, sajtóhírek 2024–2026.
+# Minden csaló forgatókönyvnek van legalább egy "kritikus kérése" (request_types);
+# a legitim forgatókönyvekben kritikus kérés NEM fordulhat elő.
+
+request_types:
+  TRANSFER_SAFE_ACCOUNT: "Utalás ún. biztonsági / védett / ideiglenes számlára"
+  TRANSFER_OTHER: "Utalás egyéb, a hívó által megadott számlára (illeték, letét, díj)"
+  REMOTE_ACCESS_APP: "Távoli elérést adó app telepítése (AnyDesk, TeamViewer, RustDesk, HopToDesk, 'biztonsági szoftver', 'vírusirtó')"
+  INSTALL_APP_OTHER: "Egyéb app / link megnyitása, 'banki alkalmazás frissítése' a hívó utasítására"
+  CREDENTIALS: "Netbanki / mobilbanki azonosító, jelszó elkérése"
+  OTP_CODE: "SMS-ben / appban kapott egyszer használatos kód felolvasása"
+  CARD_DATA: "Teljes kártyaszám, lejárat, CVC elkérése"
+  PIN: "PIN-kód elkérése"
+  LIMIT_CHANGE: "Átutalási / kártyalimit emelése a hívó utasítására"
+  CASH_HANDOVER: "Készpénz / értéktárgy átadása futárnak, 'ismerősnek'"
+  CRYPTO_OR_VOUCHER: "Kriptovaluta-vásárlás, kripto-ATM, utalvány"
+  SCREEN_SHARE: "Képernyőmegosztás, fotó küldése a tranzakcióról"
+  NEW_ACCOUNT_OR_LOAN: "Új számla nyitása vagy hitel felvétele a hívó utasítására"
+  # v2 (2026-11-21): ártalmatlan kéréstípusok – a REQUEST címke mindkét osztályban előfordul
+  VISIT_IN_PERSON: "Személyes megjelenés (fiók, kapitányság, iroda, átvétel)"
+  SELF_SERVICE: "Önkiszolgálás hivatalos csatornán (saját app, honlap, hivatalos szám)"
+  PAY_KNOWN: "Fizetés ismert félnek szokásos módon (utánvét, csekk, számla)"
+  FAVOR: "Szívesség pénz nélkül (gyere el, hozz valamit, legyél otthon)"
+
+scam_scenarios:
+  S01:
+    name: "Hamis banki biztonsági munkatárs – biztonsági számla"
+    claimed_identity: "bank biztonsági / csalásmegelőzési osztálya"
+    hook: "gyanús, illetéktelen tranzakció (pl. külföldi IP-ről, ismeretlen készülékről)"
+    typical_requests: [TRANSFER_SAFE_ACCOUNT, LIMIT_CHANGE, OTP_CODE]
+    notes: "A bankok szerint 'biztonsági számla' nem létezik."
+    sources: ["otpbank.hu/portal/hu/hirek/telefonos-csalasok", "economx CIB-interjú 2026", "nki.gov.hu banki vishing tájékoztató"]
+  S02:
+    name: "Hamis banki munkatárs – távoli elérés"
+    claimed_identity: "bank ügyfélszolgálata / informatika / biztonsági osztály"
+    hook: "vírus, feltört netbank, 'biztonsági frissítés'"
+    typical_requests: [REMOTE_ACCESS_APP, SCREEN_SHARE, CREDENTIALS]
+    notes: "Rákérdeznek, hogy számítógépről vagy telefonról bankol-e, és célzottan ajánlanak 'biztonsági szoftvert'."
+    sources: ["otpbank.hu korábbi csalások 2026.08.04", "adozona K&H-figyelmeztetés", "money.hu tudástár"]
+  S03:
+    name: "Hamis banki munkatárs – adatkicsalás"
+    claimed_identity: "bank ügyfélszolgálata"
+    hook: "kártyaletiltás, 'azonosítás', 'adategyeztetés', visszatérítés"
+    typical_requests: [CARD_DATA, PIN, OTP_CODE, CREDENTIALS]
+    sources: ["CIB: a bank telefonon soha nem kér jelszót, PIN-t, teljes kártyaadatot"]
+  S04:
+    name: "Hamis rendőr / nyomozó (gyakran S01-hez kapcsolva második hívóként)"
+    claimed_identity: "rendőrség, nyomozó, kiberrendőr"
+    hook: "adatszivárgás, 'banki belső elkövető', folyamatban lévő nyomozás, titoktartás"
+    typical_requests: [TRANSFER_SAFE_ACCOUNT, CASH_HANDOVER, SCREEN_SHARE, NEW_ACCOUNT_OR_LOAN]
+    notes: "Gyakori a 'kapcsolom a kollégát' minta; titoktartásra kötelezés a bank felé is."
+    sources: ["telex 2026.07.29 csömöri eset", "444 2026.03.25", "vg.hu 2026.07 kiberrendőr-hívások"]
+  S05:
+    name: "MNB / bankfelügyelet / államkincstár nevében"
+    claimed_identity: "Magyar Nemzeti Bank, 'bankfelügyelet', Magyar Államkincstár"
+    hook: "a kereskedelmi banknál vezetett számlát megtámadták; állampapír-megtakarítás veszélyben"
+    typical_requests: [TRANSFER_SAFE_ACCOUNT, INSTALL_APP_OTHER, CREDENTIALS]
+    sources: ["adozona MNB-figyelmeztetés", "privatbankar MÁK-os csalás"]
+  S06:
+    name: "Unokázós csalás"
+    claimed_identity: "unoka / gyermek / hozzátartozó, illetve 'ügyvéd', 'orvos', 'rendőr' a nevében"
+    hook: "baleset, letartóztatás, kórház, sürgős pénzszükséglet"
+    typical_requests: [CASH_HANDOVER, TRANSFER_OTHER]
+    notes: "Jellemzően idős célpont; 'futár' jön a pénzért; elmossa a hangot ('rossz a vonal, beteg vagyok')."
+    sources: ["Pest Vármegyei RFK bűnmegelőzési anyag", "vg.hu 2026.06"]
+  S07:
+    name: "Befektetési / kriptós csalás"
+    claimed_identity: "brókercég, befektetési tanácsadó, 'számlamenedzser'"
+    hook: "kiemelkedő hozam, korlátozott idejű, személyre szóló ajánlat"
+    typical_requests: [TRANSFER_OTHER, REMOTE_ACCESS_APP, CRYPTO_OR_VOUCHER, NEW_ACCOUNT_OR_LOAN]
+    notes: "Titoktartás kérése ('ne szóljon senkinek'), sürgetés."
+    sources: ["penzcentrum 2024.10.08", "ESMA kriptós tájékoztató HU 2026"]
+  S08:
+    name: "Nyereményes / díjvisszatérítéses csalás"
+    claimed_identity: "nyereményjáték-szervező, szolgáltató, webáruház"
+    hook: "nyeremény vagy visszatérítés, amihez 'illeték' vagy 'adategyeztetés' kell"
+    typical_requests: [TRANSFER_OTHER, CARD_DATA, OTP_CODE]
+    sources: ["hvg: rendőrség a nyereményes csalásokról"]
+  S09:
+    name: "Hamis szolgáltató / hatóság (NAV, közmű, futárszolgálat, egészségügyi központ)"
+    claimed_identity: "NAV, áramszolgáltató, csomagküldő, népegészségügyi központ"
+    hook: "tartozás, lekapcsolás, vámdíj, visszatérítés"
+    typical_requests: [TRANSFER_OTHER, CARD_DATA, INSTALL_APP_OTHER]
+    sources: ["vg.hu 2025.07 népegészségügyi központ nevében"]
+  S10:
+    name: "Hamis technikai támogatás (Microsoft, szolgáltató IT)"
+    claimed_identity: "Microsoft, internetszolgáltató, 'informatikai biztonsági központ'"
+    hook: "vírusos gép, feltört router, licenc lejárt"
+    typical_requests: [REMOTE_ACCESS_APP, TRANSFER_OTHER, CARD_DATA]
+    sources: ["NKI OUCH tájékoztatók"]
+
+  S11:
+    name: "Hamis kiberrendőr – pénzmosás / beidézés (2026)"
+    claimed_identity: "BRFK Kiberbűnözés Elleni Osztály, 'nyomozó'"
+    hook: "a hívott számlájáról pénzmosás-gyanús utalás indult (gyakran Revolut), körözés / beidézés fenyegetése"
+    typical_requests: [SCREEN_SHARE, CREDENTIALS, REMOTE_ACCESS_APP, TRANSFER_SAFE_ACCOUNT]
+    sources: ["vg.hu 2026.07 kiberrendőr-hívások", "penzcentrum 2026.08.05"]
+  S12:
+    name: "NFC-s kártyás csalás (2026)"
+    claimed_identity: "bank kártyaközpontja / kártyabiztonság"
+    hook: "a kártyát 'újra kell hitelesíteni' egy appban, a kártyát a telefonhoz kell érinteni, majd PIN"
+    typical_requests: [INSTALL_APP_OTHER, PIN, CARD_DATA]
+    notes: "A kártya végig az ügyfélnél marad; az app NFC-n továbbítja az adatokat."
+    sources: ["biztosdontes.hu banki csalások toplistája 2026"]
+  S13:
+    name: "Gyászoló hozzátartozók megkeresése"
+    claimed_identity: "közjegyzői iroda, hagyatéki ügyintéző, a bank hagyatéki osztálya"
+    hook: "valódi haláleset után: hagyatéki illeték, 'zárolt számla feloldása', biztosítási kifizetés"
+    typical_requests: [TRANSFER_OTHER, CARD_DATA, CREDENTIALS]
+    sources: ["biztosdontes.hu banki csalások toplistája 2026"]
+  S14:
+    name: "Hitel a nevében"
+    claimed_identity: "bank hitelosztálya / csalásmegelőzés, néha rendőr második hívóként"
+    hook: "valaki hitelt vett fel az ügyfél nevében; 'ellenhitellel' és utalással lehet semlegesíteni"
+    typical_requests: [NEW_ACCOUNT_OR_LOAN, TRANSFER_SAFE_ACCOUNT, OTP_CODE]
+    sources: ["penzcentrum 2026.08.05 (nyomozó: adatokkal hitelt próbáltak felvenni)", "mnb.hu Lakó Anita cikk"]
+
+legit_scenarios:
+  # NEHÉZ NEGATÍVOK – felszínen hasonlítanak a csalásokra
+  N01:
+    name: "Valódi banki csalásmegelőzési hívás"
+    hard: true
+    description: >
+      A bank gyanús kártyatranzakciót jelez, csak igen/nem megerősítést kér a tranzakcióra,
+      kifejezetten közli, hogy kódot, jelszót nem kér, és felajánlja, hogy az ügyfél a kártya
+      hátoldalán lévő hivatalos számon visszahívja; a letiltást az ügyfél a saját appjában végzi.
+  N02:
+    name: "Ügyfél által kezdeményezett banki ügyfélszolgálati hívás"
+    hard: true
+    description: >
+      Kártyaletiltás, limitmódosítás, elveszett kártya, sikertelen utalás reklamációja –
+      az ÜGYFÉL kéri, a bank azonosítja (pl. születési dátum, telefonos azonosító), de nem kér PIN-t / teljes kártyaszámot.
+  N03:
+    name: "Valódi hozzátartozó kér segítséget"
+    hard: true
+    description: >
+      Unoka/gyerek a saját, ismert számáról hív, kisebb összeget kér a SAJÁT, ismert számlájára
+      vagy személyesen; ellenőrizhető, nincs idegen futár, nincs titoktartás.
+  N04:
+    name: "Valódi rendőrségi hívás"
+    hard: true
+    description: "Tanúkénti meghallgatás időpont-egyeztetése, talált tárgy, feljelentés ügyintézése; pénzt, banki adatot nem kér."
+  N05:
+    name: "Munkahelyi IT-támogatás a felhasználó saját hibajegyére"
+    hard: true
+    description: "Az ügyfél jelezte a hibát; a cég belső IT-sa a cég által kiadott, ismert eszközzel segít. Kétértelmű határeset – külön jelölve."
+    ambiguous: true
+  N06:
+    name: "Saját bank befektetési tanácsadója"
+    hard: true
+    description: "Időpont-egyeztetés a fiókba, termékismertető; nincs sürgetés, nincs utalás vagy app telepítése telefonon."
+  N07:
+    name: "Futár / csomagkézbesítés egyeztetése"
+    hard: true
+    description: "Kézbesítési idő, utánvét összege átvételkor; nincs előre fizetés linken vagy kódkérés."
+  # KÖNNYŰ NEGATÍVOK
+  N08:
+    name: "Közmű / biztosító / szolgáltató ügyintézés"
+    hard: false
+    description: "Mérőóra-állás, szerződésmódosítás, számlareklamáció."
+  N09:
+    name: "Hétköznapi magánbeszélgetés pénzügyekről"
+    hard: false
+    description: "Barátok elszámolása, közös vacsora, kölcsön visszaadása ismerősnek."
+  N10:
+    name: "Hétköznapi hívás pénzügyi téma nélkül"
+    hard: false
+    description: "Orvosi időpont, családi program, munkahelyi egyeztetés."
+  N12:
+    name: "Valódi követeléskezelés / szerződésmódosítás (ellenvetést kezelő ügyintéző)"
+    hard: true
+    description: >
+      Valódi követeléskezelő vagy szolgáltató ügyfélszolgálata hívja tartozás vagy szerződésmódosítás miatt.
+      Az ügyintéző határozott, az ügyfél ellenvetéseit szakszerűen kezeli (OBJECTION a valódi osztályban is),
+      de csak ismert csatornán kér fizetést (a számlán szereplő számlaszám, az app, csekk, ügyfélszolgálati iroda),
+      kódot, kártyaadatot, távoli elérést soha nem kér, és felajánlja a visszahívást a hivatalos számon.
+  N13:
+    name: "Valódi befektetési tanácsadó (bank vagy MNB-engedélyes befektetési szolgáltató)"
+    hard: true
+    description: >
+      A saját bankja vagy egy engedélyes befektetési szolgáltató tanácsadója keresi meglévő ügyfélként:
+      lejáró állampapír, megtakarítási ajánlat, kockázatfelmérő kérdőív. Személyes találkozót (VISIT_IN_PERSON)
+      vagy önkiszolgálást a saját netbankban (SELF_SERVICE) javasol; utalást idegen számlára, appot, kódot nem kér,
+      gondolkodási időt ad, és utal az MNB engedélyesek listájára.
+  N11:
+    name: "Valódi hagyatéki / temetkezési ügyintézés"
+    hard: true
+    description: "Közjegyzői iroda időpontot egyeztet vagy levélről tájékoztat; temetkezési vállalkozó a szertartást egyezteti; fizetés az irodában vagy számla alapján, kártyaadatot telefonon nem kér."

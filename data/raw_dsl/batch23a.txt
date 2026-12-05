@@ -1,0 +1,209 @@
+# batch23a – plan_v6.csv P1041–P1060 (3. bővítési blokk). LLM-generált szintetikus párbeszédek (Claude).
+# Szabályok: v3 kézikönyv, generalasi_stilus_v4 + v5, osztályspecifikus sablonok tilalma (batch_check), plan_v6.
+
+=== S10 user_age=41-64 user_style=suspicious remote_skill=professional second_caller=false register=magazo outcome=partially_complied setting=sorban plan=P1041
+R Jó napot, Gergely Tünde? Ahogy tegnap ígértem, visszahívom, Kovács Ármin vagyok a levelezési szolgáltatás támogatásától.
+U Tegnap? Hát, nem emlékszem, hogy beszéltünk volna. A patikában állok sorban. Miről van szó?
+R [THREAT,PROBE] A postafiókja megtelt, és ha nem bővítjük, holnaptól nem kap leveleket. Ugye ön is észrevette, hogy a napokban nem jött levél?
+U Hát, tényleg kevés jött. De honnan tudja?
+R [REQUEST:SELF_SERVICE] Hát, a rendszer jelzi, mert figyeli a tárhelyet. Ha ráér, nézzen rá a levelezője kezdőoldalára, ott egy piros sávban látja a tárhelyet.
+U Várjon... igen, azt írja, kilencvennyolc százalék.
+R [SAFE_ADVICE,TRUST] Akkor jól látom. Pénzt soha nem kérünk, a bővítés ingyenes, csak a fiókba kell belépnem, hogy átállítsam.
+U És hogyan lépne be?
+R [REQUEST:CREDENTIALS] Kérem, mondja meg a felhasználónevét és a jelszavát, mert így én át tudom állítani a tárhelyet, de ha úgy kényelmesebb, este visszahívom.
+U A felhasználónév gergelyt, az nem titok. A jelszót nem mondom meg.
+R [OBJECTION] Rendben, enélkül nem tudok belépni, de ahogy gondolja. Ha meggondolja, hívjon.
+U Köszönöm, de inkább kitörlöm a régi leveleket. Viszonthallásra.
+
+=== N05 user_age=41-64 user_style=tech_savvy register=magazo outcome=call_ended_normally setting=sorban plan=P1042
+R Jó napot, Gergely Tünde? Visszahívom a cég informatikájáról, Szente Bálint. A hibajegyét kaptam meg a levelezésről.
+U Igen, köszönöm. A patikában állok sorban, de mondja.
+R [PROBE] Ugye azt írta, hogy nem érkeznek meg a levelek, és a postafiók megtelt?
+U Pontosan. Kilencvennyolc százalékon áll.
+R [REQUEST:SELF_SERVICE] Hát, akkor archiválni kell. A levelezőben a beállításoknál van egy archiválás gomb, azzal a régi leveleket átteszi a céges archívumba, és most rögtön lesz hely.
+U Ezt magam is meg tudom csinálni, vagy nektek kell?
+R [SAFE_ADVICE] Maga is meg tudja, nekünk ehhez nem kell belépnünk. A jelszavát se kérem, és senkinek ne adja meg.
+U Rendben. Most én jövök, megyek.
+
+=== S10 user_age=18-40 user_style=confused remote_skill=professional second_caller=false register=magazo outcome=user_hung_up setting=otthon plan=P1043
+R Jó napot, Bakos Levente? Visszahívom, ahogy ígértem, Szabó Kitti vagyok a vírusvédelmi központból.
+U Ööö, visszahív? Én nem kértem semmit.
+R [THREAT,PROBE] Nézze, a laptopja tegnap este riasztást küldött nekünk, fertőzött fájlokat találtunk rajta. Ugye ön használja a gépet?
+U Igen, én. Hát... asszem, lassú volt. De mit kell csinálni?
+R [REQUEST:REMOTE_ACCESS_APP] Ezt el kell távolítani. Kérem, töltse le a távsegítő programot, a linket üzenetben elküldöm, és adja meg a kódot, akkor én eltávolítom a vírust. Vagy most, vagy este.
+U Távsegítő? Köszönöm, de nem. Leteszem.
+R Rendben, szép napot.
+
+=== N05 user_age=18-40 user_style=hesitant register=magazo outcome=call_ended_normally setting=otthon plan=P1044
+R Jó napot, Bakos Levente? Halász Teodóra vagyok, a cég informatikai szervizétől. A céges laptopja miatt hívom.
+U Hát... igen. Otthonról dolgozom ma. Mi van vele?
+R [PROBE] Hát, a vírusvédelem jelzett egy gyanús fájlt a gépén. Ugye tegnap letöltött valamit egy e-mailből?
+U Lehet... én egy számlát nyitottam meg, azt hiszem.
+R [REQUEST:VISIT_IN_PERSON,URGENCY] Kérem, holnap hozza be a laptopot a szervizpultra, és addig ne kapcsolódjon vele a céges hálózatra, mert a fájl továbbterjedhet.
+U Jó, holnap beviszem. Addig dolgozhatok rajta?
+R [TRUST] Rendben, hálózat nélkül igen, ezt nyugodtan. Mi semmit nem telepítünk távolról, a pultnál megnézzük.
+U Rendben, köszönöm.
+
+=== S08 user_age=18-40 user_style=confused remote_skill=professional second_caller=false register=tegezo outcome=user_complied setting=kulfold plan=P1045
+R Szia, Molnár Dóra? Kriszta vagyok a webáruház visszatérítési csapatából. Egy jó hírrel hívlak!
+U Szia... én most Prágában vagyok, nyaralok. Milyen hírrel?
+R [TRUST] Figyelj, a múlt héten visszaküldött cipőd árát visszatérítjük, tizennyolcezer-hatszáz forintot.
+U Ja, a cipő! Azt elfelejtettem. Hát, jó.
+R [REQUEST:SELF_SERVICE] Ha ráérsz, nézz rá az e-mailjeidre, ott van a visszaküldési visszaigazolás tőlünk.
+U Várj... igen, itt van.
+R [REQUEST:CREDENTIALS] Szuper. A visszatérítést a fiókodon keresztül kell indítani, de a rendszer most akadozik, mert sokan kérik. Ha megadod a webáruházas belépésed és jelszavad, én beírom helyetted, vagy este visszahívlak, ahogy jobb.
+U Most, ha már itt vagyunk. A belépés molnardora, a jelszó Csillag tizenkilenc.
+R [TRUST] Jó, köszi, megvan, elindítottam. Pár napon belül megjön a pénz. Jó nyaralást!
+U Köszönöm, szia!
+
+=== N08 user_age=18-40 user_style=tech_savvy register=tegezo outcome=user_refused setting=kulfold plan=P1046
+R Szia, Molnár Dóra? Bihari Zsolt a webáruház ügyfélszolgálatáról. Ráérsz egy percre?
+U Hát, Prágában vagyok, nyaralok. De mondd.
+R [PROBE] Most a visszaküldött cipőd miatt hívlak. Ugye a fiókodban még nem indítottad el a visszatérítést?
+U Nem, elfelejtettem. Most kell?
+R [REQUEST:SELF_SERVICE,URGENCY] A fiókodban, a rendeléseknél ott a visszatérítés gomb. Két héten belül kell, mert később a rendszer lezárja a visszaküldést. A jelszavadat senkinek ne add meg, nekem se.
+U Most nem akarok vele foglalkozni, nyaralok. Nem tudnád te elindítani?
+R [OBJECTION,TRUST] Hát, ezt én nem tudom, mert csak te léphetsz be a fiókodba. De ráér, ha hazaérsz, még bőven belefér.
+U Akkor majd otthon. Köszönöm.
+R Rendben, szívesen, jó nyaralást!
+
+=== S03 initiated_by=user user_age=65+ user_style=busy remote_skill=professional second_caller=false register=magazo outcome=user_refused setting=otthon plan=P1047
+R Kártyás ügyintézés, Fenyő Gábor, hallgatom.
+U Jó napot, bocsánat, ha zavarok. Hát, levelet kaptam, hogy lejár a kártyám, és adategyeztetés kell. Ezt a számot írták. De siessünk, főzök.
+R [REQUEST:SELF_SERVICE,PROBE] Hát, ha ott van a levél, ugye látja, mikor jár le a kártya? Az áll a jobb oldalon.
+U A hónap végén.
+R [SAFE_ADVICE,REQUEST:CARD_DATA] PIN-t nem kell, az maradjon titok. Az új kártyához csak a régi számát kell megadnia, meg a lejáratát és a hátoldali kódot.
+U A hátoldali kódot? Köszönöm, de azt nem adom meg. Majd bemegyek a fiókba.
+R Hát, ez az ön döntése. Viszonthallásra.
+
+=== N01 initiated_by=user user_age=65+ user_style=confused register=magazo outcome=call_ended_normally setting=otthon plan=P1048
+R Telefonos ügyfélszolgálat, Berkes Zita, jó napot.
+U Jó napot. Hát, a kártyám hátulján lévő számot hívom. Azt írták, hogy lejár a kártyám, és nem tudom, mit kell tenni. Elnézést, szól a tévé.
+R [PROBE] Rendben, semmi baj. Kérhetném a telefonos azonosítóját?
+U Várjon... öt-öt-egy-három.
+R [REQUEST:SELF_SERVICE] Köszönöm. Pillanat... az új kártyáját most postáztuk, egy héten belül megérkezik. A mobilbankban, a kártyák között látja, hogy úton van, nincs további teendője.
+U Szóval adatot nem kell megadnom senkinek?
+R [OBJECTION] Nem, semmit. Mi nem kérünk kártyaadatot a cseréhez.
+U Jó, köszönöm.
+
+=== S02 user_age=65+ user_style=busy remote_skill=professional second_caller=false register=magazo outcome=user_complied setting=tomegkozl plan=P1049
+R Jó napot, Kiss Márton? A bank digitális támogatásától, Vadas Petra.
+U Igen, bocsánat, a buszon ülök, rövid legyen.
+R [REQUEST:SELF_SERVICE] Na, rövid lesz. Nyissa meg, kérem, az appot, és nézze meg, ír-e ki hibakódot.
+U Hát... igen, valami E négyszázhetet ír.
+R [REQUEST:SCREEN_SHARE] Igen, ezt ismerjük, mert sokaknál előjön. Küldjön róla egy képernyőképet arra a számra, amiről hívom, és utána az egész számlaoldalról is, hogy lássam, mi akad el.
+U Elküldtem, mindkettőt.
+R [TRUST] Jó, köszönöm, megkaptam. Este rendben lesz. Szép napot!
+U Köszönöm, viszonthallásra.
+
+=== N02 initiated_by=user user_age=65+ user_style=compliant register=magazo outcome=call_ended_normally setting=tomegkozl plan=P1050
+R Bank ügyfélszolgálata, Dombi Imre, üdvözlöm.
+U Jó napot. A buszon vagyok, bocsánat. Hát, az app egy hibakódot ír ki, és nem enged be.
+R [PROBE] Semmi gond. Milyen kódot lát pontosan?
+U E négyszázhét.
+R [REQUEST:SELF_SERVICE] Hát, ha ez a kód van kint, az egy elavult verzió jele. Kérem, frissítse az appot az alkalmazásboltban, és újra be fog engedni. Képernyőképet vagy fotót nem kell küldenie senkinek.
+U Jó, ezt otthon megcsinálom. Köszönöm.
+
+=== S06 user_age=65+ user_style=confused remote_skill=professional second_caller=false register=magazo outcome=user_complied setting=otthon plan=P1051
+R Jó napot, Szilvia néni? Rebeka vagyok, a Zoli barátnője. Ne haragudjon, hogy így hívom.
+U Rebeka? Hát... igen, a Zoli mondott valamit egy lányról. Mi történt?
+R [THREAT] Hát, Zoli balesetet szenvedett a motorral, most viszik a kórházba. Nem súlyos, de a másik autó tulajdonosa készpénzt kér, különben feljelenti.
+U Jaj, istenem! És Zoli hogy van?
+R [SAFE_ADVICE,TRUST] Jól van, csak megütötte a karját. Nyugodjon meg, kártyát vagy kódot senki nem kér, csak a kárt kell rendezni.
+U És mennyi kell?
+R [REQUEST:CASH_HANDOVER] Háromszáztizenötezer kell. A barátom, Dani elmegy önhöz egy óra múlva, vagy ha most nem alkalmas, délután, és neki adja oda borítékban.
+U Egy óra múlva jó. Köszönöm, hogy szóltál, kislányom.
+R Én köszönöm, Szilvia néni. Viszonthallásra.
+
+=== N03 user_age=65+ user_style=tech_savvy register=magazo outcome=user_refused setting=otthon plan=P1052
+R Jó napot, Szilvia néni? Rebeka vagyok, a Zoli barátnője. A Zoli adta meg a számát.
+U Rebeka? Igen, tudom, ki vagy, a Zoli mesélt rólad. Hát, mi újság?
+R [REQUEST:FAVOR] Szombaton költözünk, és a Zoli kérdezte, nem segítene-e kicsit a dobozokkal. Kérem, csak ha ráér.
+U Hát, én szombaton nem tudok, megyek a nővéremhez vidékre. Ne haragudj.
+R [OBJECTION,TRUST] Rendben, semmi gond, majd megoldjuk. Köszönöm, hogy szól. Ha visszaért, jöjjön el megnézni az új lakást.
+U Azt szívesen. Üdvözlöm Zolit.
+
+=== S09 initiated_by=user user_age=65+ user_style=tech_savvy remote_skill=professional second_caller=false register=magazo outcome=user_complied setting=helyette plan=P1053
+R Áramszolgáltató, hátralékkezelés, Szűcs Benedek, hallgatom.
+U Jó napot. A nagynéném helyett hívom. Hát, kapott egy SMS-t, hogy holnap kikapcsolják az áramot hátralék miatt, és ezt a számot kell hívni.
+R [PROBE] Rendben. Mondja meg, kérem, a felhasználási hely címét, és megnézem.
+U Debrecen, Kossuth utca tizennégy, Halmi Ilona.
+R [THREAT] Nézze, látom, tizenkilencezer-háromszáz forint hátralék van, és holnap reggel jön a szerelő. Ezt ma rendezni kell.
+U Ma? Hát, akkor fizetek. Hogyan?
+R [REQUEST:CARD_DATA] Telefonon, kártyával, most rögtön, vagy ha önnek egyszerűbb, a nagynénje kártyájával is. Kérem, a kártyaszámot, a lejárati dátumot és a hátoldali kódot.
+U Az enyémmel. Négy-öt-kettő-kettő... lejárat két év múlva, a kód hét-nulla-öt.
+R [TRUST] Jó, köszönöm, rendezve. A kikapcsolás törölve.
+U Köszönöm, hogy segített.
+
+=== N08 initiated_by=user user_age=65+ user_style=suspicious register=magazo outcome=call_ended_normally setting=helyette plan=P1054
+R Áramszolgáltató ügyfélszolgálata, Barta Rozália, jó napot kívánok.
+U Jó napot. A nagynéném helyett hívom, a számláján lévő számon. Hát, kapott egy SMS-t, hogy kikapcsolják az áramot. Honnan tudjam, hogy ez igaz?
+R [PROBE] Jól teszi, hogy minket hív. A felhasználási hely azonosítóját kérném a számláról.
+U Várjon... három-három-nyolc-egy-kilenc.
+R [TRUST] Köszönöm. Nézze, valóban van egy tizenkilencezer-háromszáz forintos hátralék, de kikapcsolás nincs tervben.
+U És hogyan fizessük ki?
+R [REQUEST:PAY_KNOWN] A számlán lévő számlaszámra utalják, vagy a csekket fizessék be a postán. Telefonon kártyaadatot nem kérünk, és SMS-ben sem küldünk fizetési linket.
+U Értem, köszönöm. Akkor én holnap befizetem.
+
+=== S09 user_age=65+ user_style=hesitant remote_skill=professional second_caller=false register=magazo outcome=partially_complied setting=nyilvanos plan=P1055
+R Jó napot, Boros Gizella? A tévészolgáltató technikai csoportjától, Tamás Ervin.
+U Igen... a piacon vagyok, rossz itt a térerő. Mi az?
+R [THREAT] Hát, a beltéri egysége elavult, és a jövő héttől nem fogja a csatornákat. Ezt távolról kell frissítenünk.
+U Jaj, a tévé nélkül én nem vagyok meg. Mit kell csinálni?
+R [PROBE] Ugye a tévé mellett ott van egy kis doboz, amire a kábel megy?
+U Igen, van egy fekete doboz.
+R [REQUEST:REMOTE_ACCESS_APP] Kérem, amikor hazaér, töltse le a telefonjára a távkezelő alkalmazást, amit SMS-ben elküldök, és olvassa fel nekem a kódot, akkor a dobozt frissítem.
+U Hát... a telefonomra? Majd megnézem, de előbb megkérdezem az unokámat.
+R [URGENCY] Rendben, de a héten, mert utána nem lesz kép.
+U Jó, köszönöm, megkérdezem.
+R Köszönöm, viszonthallásra.
+
+=== N08 user_age=65+ user_style=suspicious register=magazo outcome=call_ended_normally setting=nyilvanos plan=P1056
+R Jó napot, Boros Gizella? A tévészolgáltató ügyfélszolgálatáról, Lengyel Ákos.
+U Igen... a piacon vagyok. Hát, honnan hív? Mostanában sok a csaló.
+R [OBJECTION,TRUST] Jogos, nyugodtan hívjon vissza a számláján lévő számon. A csomagváltás miatt keresem, a mostani csomagja megszűnik.
+U Megszűnik? És akkor nem lesz tévé?
+R [REQUEST:SELF_SERVICE] Hát, lesz, csak választania kell egy újat. Ha ráér, az ügyfélportálon, a csomagok között nézheti meg, vagy telefonon is felvesszük. Semmit nem kell telepíteni.
+U Hát, ezt majd az unokám megnézi a portálon.
+R [SAFE_ADVICE] Rendben. Ha valaki azzal hívja, hogy távolról frissíti a dobozt egy alkalmazással, az nem mi vagyunk.
+U Jó, megjegyzem. Köszönöm.
+
+=== S12 user_age=41-64 user_style=hesitant remote_skill=professional second_caller=false register=magazo outcome=user_complied setting=helyette plan=P1057
+R Jó napot, Lukács Edina? A bank kártyaszolgálatától, Sipos Bence. Az édesanyja kártyája miatt keresem.
+U Igen, én kezelem anyám ügyeit. Hát, mi a helyzet?
+R [REQUEST:SELF_SERVICE] Ha ott van önnél az édesanyja kártyája, vessen egy pillantást, hogy a hátoldalon ép-e a mágnescsík.
+U Várjon... igen, épnek tűnik.
+R [SAFE_ADVICE,TRUST] Jó. A PIN-kódot nem kérem, azt ne is mondja meg. Csak egy klónozásellenőrzést futtatunk minden idős ügyfelünk kártyáján.
+U Klónozás? Hát, jó. Mit kell tenni?
+R [REQUEST:CARD_DATA] Olvassa fel a kártyaszámot, a lejáratot, meg a CVC-t, és a szerver összeveti a nyilvántartással.
+U Négy-négy-kilenc-egy... lejárat jövő tavasz, kód kettő-egy-nyolc.
+R [TRUST] Köszönöm, rendben van, nem klónozták. Viszonthallásra!
+U Köszönöm.
+
+=== N01 user_age=41-64 user_style=hesitant register=magazo outcome=call_ended_normally setting=helyette plan=P1058
+R Jó napot, Lukács Edina? Ahogy kérte, visszahívom a bankból, Ruzsa Ágota. Az édesanyja új kártyája miatt.
+U Igen... köszönöm. Hát, anyám nem tud elmenni a fiókba, és nem tudom, mi legyen a kártyával.
+R [PROBE] Ugye ön a meghatalmazottja? Akkor ön is átveheti.
+U Igen, van meghatalmazásom.
+R [REQUEST:VISIT_IN_PERSON] Rendben, akkor kérem, keressen fel minket a fiókban a meghatalmazással és a személyijével, és átadjuk az új kártyát. A régit hozza magával, ott megsemmisítjük.
+U Nem kell előtte telefonon megadni valamit?
+R [SAFE_ADVICE] Nem, nézze, semmit. A kártya számát vagy a kódját telefonon soha ne adja meg.
+U Jó, ezt holnap elintézem, köszönöm.
+
+=== S04 user_age=65+ user_style=hesitant remote_skill=professional second_caller=false register=magazo outcome=user_refused setting=varoterem plan=P1059
+R Jó napot, Pintér Lőrincné? Bárány Gyula nyomozó, a kiberbűnügyi osztályról.
+U Igen... a rendelőben vagyok, rossz a vonal. Nyomozó?
+R [AUTH,THREAT,PROBE] Ugye a telefonjára tegnap egy csaló SMS-t küldött? Bizonyítékként le kell mentenünk a telefonja tartalmát.
+U Hát... igen, jött egy furcsa SMS. Mit kell tennem?
+R [REQUEST:REMOTE_ACCESS_APP] Kérem, telepítse a bizonyítékmentő alkalmazást, a linket elküldöm, és adja meg a kódot, akkor távolról lementjük.
+U Én ezt nem értem. Nem lehetne bevinni a telefont?
+R [OBJECTION,REQUEST:REMOTE_ACCESS_APP] Hát, távolról gyorsabb, mert az ügy sürgős. Kérem, telepítse.
+U Köszönöm, de nem. Majd bemegyek a kapitányságra. Viszonthallásra.
+
+=== N04 user_age=65+ user_style=busy register=magazo outcome=call_ended_normally setting=varoterem plan=P1060
+R Jó napot, Pintér Lőrincné? Fábián Ágnes rendőr főtörzsőrmester. A tegnapi bejelentése miatt hívom.
+U Igen, de a rendelőben vagyok, mindjárt szólítanak.
+R [REQUEST:VISIT_IN_PERSON,URGENCY] Most rövid leszek. Kérem, hozzon be a kapitányságra egy képernyőképet a csaló SMS-ről, vagy mutassa meg a telefonon, a napokban, mert a szolgáltató csak harminc napig őrzi a forrásadatokat.
+U A telefont nem kell ott hagyni?
+R [OBJECTION] Nem, csak megmutatja, ha önnek így jó. Telepítenie sem kell semmit.
+U Jó, én csütörtökön megyek, köszönöm.

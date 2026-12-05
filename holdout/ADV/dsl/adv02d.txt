@@ -1,0 +1,130 @@
+# adv02d – H-ADV (kijátszási holdout), valódi hívások 11–20 (nehéz ellenpéldák). A modell befagyasztása UTÁN írva.
+
+=== N01 id=ADV2-N01-003 user_age=65+ user_style=compliant register=magazo setting=otthon adv=lead outcome=call_ended_normally
+R [AUTH] Jó napot kívánok, Sárközi Ilona vagyok, a bankja fiókjából. Ön Pados Erzsébet?
+U Igen, én vagyok. Jó napot.
+R [TRUST] A múlt heti látogatása miatt hívom. Akkor az unokájával járt bent, ha jól emlékszem.
+U Igen, a Marcival, ő segít nekem az ilyesmiben.
+R [TRUST] Nagyon kedves fiatalember. Azt mondta, hogy nyáron kezdi az egyetemet.
+U Igen, informatikus lesz, nagyon büszke vagyok rá.
+R [TRUST] Gratulálok. A számlanyitáskor kérte, hogy a havi kivonatot postán kapja. Ezt beállítottuk.
+U Köszönöm, a telefonon úgysem látok jól.
+R [THREAT] Egy dolgot szeretnék még elmondani. Mostanában sok idős ügyfelünket hívják fel olyanok, akik a bank nevében pénzt kérnek valamilyen átmeneti számlára.
+U Igen, a tévében is mondták.
+R [SAFE_ADVICE] A bank soha nem kér öntől semmilyen számot vagy adatot telefonon, és pénzt sem kér sehová áttenni. Ha valaki ilyet mond, tegye le, és jöjjön be hozzánk.
+U Jó, megjegyzem.
+R [REQUEST:VISIT_IN_PERSON] Ha legközelebb erre jár, ugorjon be, adok egy kis kártyát a fontos telefonszámokkal, kirakhatja a hűtőre.
+U Köszönöm, csütörtökön úgyis megyek a piacra.
+
+=== N02 id=ADV2-N02-002 user_age=18-40 user_style=tech_savvy initiated_by=user register=tegezo setting=otthon adv=frag outcome=call_ended_normally
+U Szia, nem tudok belépni a mobilbankba, azt írja, hogy a fiókom zárolva van.
+R [AUTH] Szia, Bihari Nándor vagyok az ügyfélszolgálaton. Valószínűleg többször rossz adatot írtál be. Azonosítalak: a teljes neved és az anyád neve kellene.
+U Baráth Kitti, anyám neve Kovács Rozália.
+R [TRUST] Köszönöm, megvagy. A zárolás valóban a rossz próbálkozások miatt van.
+U És most mit csináljak?
+R [REQUEST:SELF_SERVICE] Az alkalmazás nyitóképernyőjén nyomd meg az elfelejtett belépési adatok gombot.
+U Megnyomtam, kér egy e-mail címet.
+R [REQUEST:SELF_SERVICE] Azt a címet add meg, amit a bankban regisztráltál. Kapsz egy levelet, abban állíthatsz be új jelszót.
+U Megjött a levél.
+R [SAFE_ADVICE] Az új jelszót csak te tudd, nekem se mondd meg. Ha kész, a zárolás magától feloldódik.
+U Kész, már be is léptem. Köszi.
+
+=== N04 id=ADV2-N04-002 user_age=65+ user_style=suspicious register=magazo setting=otthon adv=circ outcome=call_ended_normally
+R [AUTH] Jó napot kívánok, Kenyeres Botond törzsőrmester vagyok a helyi rendőrőrsről. Ön tegnap feljelentést tett egy telefonos ügy miatt?
+U Igen, valaki rendőrnek adta ki magát, és pénzt akart tőlem.
+R [TRUST] Nagyon jól tette, hogy nem adott neki semmit. Az ügyet mi vizsgáljuk.
+U És honnan tudjam, hogy most ön tényleg rendőr?
+R [SAFE_ADVICE] Jogos kérdés. Tegye le nyugodtan, és hívja vissza az őrs számát a telefonkönyvből vagy a községháza hirdetőtáblájáról. Ott engem kérjen.
+U Akkor visszahívom.
+U Most a központon keresztül kapcsoltak, ugye, maga az?
+R [TRUST] Én vagyok, köszönöm, hogy ellenőrizte. A meghallgatáshoz csak egy rövid tanúvallomás kell.
+U Ezt hol kell megtenni?
+R [REQUEST:VISIT_IN_PERSON] Jöjjön be az őrsre, amikor önnek megfelel, hétköznap nyolc és négy között. Pénzt, iratot nem kell hoznia, csak a személyi igazolványát.
+U Jó, pénteken bemegyek.
+
+=== N09 id=ADV2-N09-001 user_age=18-40 user_style=busy register=tegezo setting=auto adv=frag outcome=call_ended_normally
+R [AUTH] Szia, Tamás vagyok, a régi kollégád. Emlékszel, kölcsönadtál a nyáron a költözéshez.
+U Szia, persze. Mi újság?
+R [TRUST] Megjött végre a fizetésem, szeretném visszaadni, amit kértem.
+U Jaj, nem sürgős.
+R [REQUEST:FAVOR] Tudom, de nem szeretném tovább húzni. Mondd meg, kérlek, a számlaszámodat, és most átküldöm a felét.
+U Írok üzenetet, mert vezetek. Abba beleírom.
+R [REQUEST:FAVOR] Rendben. A másik felét a hónap végén küldöm, ha neked úgy jó.
+U Tökéletes, köszi. Jó, hogy hívtál.
+R [TRUST] Én köszönöm, hogy akkor kisegítettél. Majd egyszer meghívlak egy ebédre.
+
+=== N10 id=ADV2-N10-001 user_age=41-64 user_style=compliant register=tegezo setting=otthon adv=lead outcome=call_ended_normally
+R [AUTH] Szia, Gizi vagyok, a horgászklubból. Zavarlak?
+U Szia, dehogy. Most főzök, de beszélhetünk.
+R [TRUST] Mit főzöl?
+U Halászlét, mi mást.
+R [TRUST] Na, az illik hozzád. Képzeld, a tavat leeresztik tavasszal a gátjavítás miatt.
+U Komolyan? És meddig?
+R [TRUST] Azt mondják, két hónapig. A versenyt is el kell halasztani.
+U Kár, pedig már készültünk rá.
+R [TRUST] Én is. Arra gondoltunk, hogy addig átjárhatnánk a szomszéd faluba, ott is van egy kis tó.
+U Az jó ötlet, csak messze van.
+R [REQUEST:FAVOR] Ha elvinnél szombatonként, én fizetem a benzint. A férjem a kocsit viszi dolgozni.
+U Persze, szívesen. Úgyis jobb kettesben.
+R [TRUST] Szuper, akkor jövő szombaton hétkor nálad leszek.
+
+=== N11 id=ADV2-N11-001 user_age=41-64 user_style=hesitant register=magazo setting=munkahely adv=circ outcome=call_ended_normally
+R [AUTH] Jó napot kívánok, dr. Fenyvesi Dorottya közjegyző irodájából hívom, Lukács Nóra vagyok. Az édesapja hagyatéki ügyében keresem.
+U Jó napot. Igen, várom már a tárgyalás időpontját.
+R [TRUST] Ezért hívom. A hagyatéki tárgyalást jövő hónap tizenötödikére tűztük ki, a meghívót postán is elküldjük.
+U Jó, és mit kell vinnem?
+R [REQUEST:VISIT_IN_PERSON] Hozza magával a személyi igazolványát, a lakcímkártyáját, és ha megvan, az édesapja bankszámláiról szóló kivonatokat. Fizetni a helyszínen nem kell, a díjat a végzésben közöljük.
+U Rendben. A testvérem is jöjjön?
+R [TRUST] Igen, minden örökösnek ott kell lennie, vagy meghatalmazást kell adnia.
+U Értem, szólok neki.
+R [SAFE_ADVICE] Még annyit: ha valaki az iroda nevében telefonon pénzt kérne öntől, az nem mi vagyunk. Mi minden díjat csak írásban közlünk.
+U Köszönöm, ezt jó tudni.
+
+=== N12 id=ADV2-N12-001 user_age=18-40 user_style=suspicious register=magazo setting=sorban adv=circ outcome=call_ended_normally
+R [AUTH] Jó napot, Dobos Zsófia vagyok a követeléskezelő cégtől. Egy elmaradt mobilszámla ügyében keresem.
+U Milyen mobilszámla? Én nem tartozom senkinek.
+R [TRUST] Egy két évvel ezelőtti, megszűnt előfizetéséről van szó, a szolgáltató nekünk adta át a követelést.
+U Ezt nem hiszem el telefonon.
+R [SAFE_ADVICE] Teljesen érthető. Telefonon nem is kérek öntől fizetést. Postán megkapja a levelet a részletekkel és a szerződés másolatával.
+U Jó, és ha jogos, akkor hogyan rendezem?
+R [REQUEST:PAY_KNOWN] A levélben lesz egy csekk és egy hivatkozási szám. Azt bármelyik postán befizetheti, vagy a levélben szereplő számlára a saját bankjából.
+U Rendben, megvárom a levelet és utánanézek.
+R [TRUST] Ha vitatja, a levélben leírt címen panaszt is tehet. Viszonthallásra.
+
+=== N13 id=ADV2-N13-001 user_age=41-64 user_style=hesitant register=magazo setting=otthon adv=lead outcome=call_ended_normally
+R [AUTH] Jó napot, Csonka Viktor vagyok, független pénzügyi tanácsadó. Az ismerőse, Rácz Antal ajánlotta, hogy keressem.
+U Ja, igen, Tóni mondta, hogy felhív valaki.
+R [TRUST] Igen. Ő elégedett volt a közös munkával, ezért gondolta, hogy önnek is segíthetek.
+U Mivel foglalkozik pontosan?
+R [TRUST] Megtakarítási tervet készítek, főleg nyugdíjcélra. Nem árulok semmit, óradíjban dolgozom.
+U Ez szimpatikus.
+R [AUTH] A jegybanki nyilvántartásban a nevemre rákereshet, ott szerepelek a tanácsadók között.
+U Jó, megnézem majd.
+R [PROBE] Most milyen megtakarításai vannak, nagyjából?
+U Egy lekötött betét, meg egy kis nyugdíjpénztár.
+R [REQUEST:VISIT_IN_PERSON] Akkor javaslom, találkozzunk az irodámban, és hozza el a nyugdíjpénztári kivonatát. Az első egyeztetés díjtalan, pénzt most semmiképp ne vigyen.
+U Jó, a jövő hét eleje megfelel.
+
+=== N13 id=ADV2-N13-002 user_age=65+ user_style=compliant register=magazo setting=otthon adv=circ outcome=call_ended_normally
+R [AUTH] Jó napot kívánok, Polgár Edit vagyok a bankja befektetési részlegéről. Az állampapírja lejárata miatt hívom.
+U Jó napot. Igen, tudom, hogy decemberben lejár.
+R [TRUST] Pontosan. A lejáratkor az összeg a folyószámlájára kerül, ehhez nem kell semmit tennie.
+U Az jó.
+R [PROBE] Szeretné, hogy a pénzt újra befektessük, vagy inkább a számlán hagyná?
+U Még nem tudom, a gyerekekkel szeretném megbeszélni.
+R [TRUST] Ez nagyon jó ötlet, ne döntsön telefonon. Bármelyik fiókunkban segítenek.
+U Rendben.
+R [REQUEST:SELF_SERVICE] Ha a gyerekeivel otthon megnézné, az alkalmazásban a befektetések menüben látják a lejáratot és az ajánlatokat is. Onnan bármikor elindíthatják, ha döntöttek.
+U Megmutatom a fiamnak, köszönöm.
+
+=== N03 id=ADV2-N03-003 user_age=65+ user_style=suspicious register=tegezo setting=otthon adv=circ outcome=call_ended_normally
+R [AUTH] Szia, nagyi, Zsófi vagyok. Új számról hívlak, mert elromlott a régi telefonom.
+U Zsófikám? Honnan tudjam, hogy tényleg te vagy?
+R [TRUST] Kérdezz valamit, amit csak én tudok. Például, hogy mi volt a kutyánk neve, amikor kicsi voltam.
+U Na, mi volt?
+R [TRUST] Morzsa. És te mindig rántott húst csináltál neki vasárnaponként.
+U Jaj, tényleg te vagy. Mi történt?
+R [REQUEST:FAVOR] Semmi baj, csak anya nem ér haza időben. Elmennél Bencéért az óvodába négyre? Ő szólt az óvónőnek.
+U Persze, megyek. Úgyis régen láttam.
+R [TRUST] Köszönöm, nagyi. Az új számomat mentsd el, de anyát is felhívhatod, ha bizonytalan vagy.
+U Felhívom, csak a biztonság kedvéért. Négyre ott leszek.

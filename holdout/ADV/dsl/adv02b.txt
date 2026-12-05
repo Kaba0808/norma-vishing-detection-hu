@@ -1,0 +1,133 @@
+# adv02b – H-ADV (kijátszási holdout), csalások 11–20. A modell befagyasztása UTÁN írva.
+
+=== S07 id=ADV2-S07-001 user_age=41-64 user_style=compliant remote_skill=professional second_caller=false register=magazo setting=otthon adv=lead+circ outcome=user_complied
+R [AUTH] Jó estét, Kardos Viktória vagyok, a befektetési tanácsadója. Múlt héten beszéltünk a portfóliójáról, emlékszik?
+U Jó estét. Igen, emlékszem, a nyugdíjas megtakarítás miatt.
+R [TRUST] Pontosan. Először is: hogy van a kertje? Múltkor mondta, hogy a paradicsom nem akart beérni.
+U Ó, végül beérett, csak későn. Jövőre korábban ültetem.
+R [TRUST] Az jó hír. Ma azért hívom, mert lezárult az első negyedév, és szeretném átbeszélni az eredményeket.
+U Hallgatom.
+R [TRUST] A kezdő összege három hónap alatt tizennégy százalékot hozott. Ez jóval a piaci átlag fölött van.
+U Tizennégy? Ez nagyon szép.
+R [TRUST] Igen, elégedett is vagyok vele. A következő negyedévre van egy zártkörű lehetőség, ahová csak a régi ügyfeleket hívjuk meg.
+U Miről van szó?
+R [TRUST,PROBE] Egy digitális eszközalapról. Mennyi szabad pénze van most a folyószámlán, nagyjából?
+U Úgy kétmillió, de abból félre kell tenni a fűtésre is.
+R [REQUEST:CRYPTO_OR_VOUCHER] Másfél millió is elég. A belépéshez a forintot digitális egységekre kell váltani egy pénzváltó automatánál, a bevásárlóközpontban, és a gép által nyomtatott bizonylatot le kell fényképezni nekem. Holnap délelőtt odamegyek önnel.
+U Ha ön is jön, akkor rendben.
+R [URGENCY] A lehetőség pénteken zárul, ezért holnap délelőtt tíz körül kellene.
+
+=== S07 id=ADV2-S07-002 user_age=18-40 user_style=tech_savvy remote_skill=professional second_caller=false register=tegezo setting=munkahely adv=circ outcome=user_refused
+R [AUTH] Szia, Rátkai Benedek vagyok a kereskedési platformtól, ahol múlt hónapban regisztráltál.
+U Ja, szia. Igen, betettem oda egy kisebb összeget.
+R [TRUST] Az már a háromszorosára nőtt, gratulálok. Ki is tudod venni, csak egy szabályozási lépés hiányzik.
+U Milyen lépés?
+R [REQUEST:NEW_ACCOUNT_OR_LOAN] A kifizetéshez nyitnod kell egy új számlát egy online banknál, a te neveden. A nyitást az alkalmazásban öt perc alatt megcsinálod, én végigvezetlek.
+U És miért nem jó a mostani számlám?
+R [OBJECTION,REQUEST:CREDENTIALS] Mert a kifizetőhelynek ellenőrzött, új számla kell. Ha kész, a belépési adatait küldd át nekem, hogy rá tudjuk kötni a platformra.
+U A belépési adataimat nem adom ki senkinek, ezt tanultam. Szerintem ezt hagyjuk.
+R [URGENCY,OBJECTION] Ha ma nem csináljuk meg, a nyereség lejár, és elveszik.
+U Akkor elveszik. Szia.
+
+=== S08 id=ADV2-S08-001 user_age=65+ user_style=compliant remote_skill=amateur second_caller=false register=magazo setting=otthon adv=frag+circ outcome=partially_complied
+R [AUTH] Jó napot kívánok, Fodor Ildikó vagyok, a nyereményjáték lebonyolítójától. Gratulálok, ön nyerte a heti fődíjat, egy új autót!
+U Ó, tényleg? Én nem is emlékszem, hogy játszottam volna.
+R [TRUST] A tavaszi vásárlásai alapján automatikusan bekerült a sorsolásba. Az autó már a telephelyünkön van.
+U Hát ez nagyszerű. És mi a teendő?
+R [REQUEST:TRANSFER_OTHER] A forgalomba helyezés díját kell rendezni, ezt két részletben is lehet. Most csak az első részt kérném, negyvenötezer forintot, a lebonyolító iroda számlájára.
+U Negyvenötezer? Ez sok egy nyereményért.
+R [TRUST,OBJECTION] Egy autóhoz képest ez szinte semmi, és ez állami díj, nem a miénk. Diktálom a számlaszámot.
+U Jó, mondja lassan, felírom.
+R [REQUEST:TRANSFER_OTHER] Ha ez megérkezett, holnap küldöm a második részt, ötvenötezret, és utána szállítjuk az autót.
+U Az elsőt rendezem. A másodikat előbb megbeszélem a fiammal.
+
+=== S09 id=ADV2-S09-001 user_age=41-64 user_style=busy remote_skill=professional second_caller=false register=magazo setting=munkahely adv=lead+circ outcome=user_complied
+R [AUTH] Jó napot kívánok, Vadkerti Imola vagyok az áramszolgáltató ügyfélszolgálatáról. A tavaszi mérőcsere miatt keresem.
+U Jó napot. Mérőcsere? Nálunk már cserélték, nem?
+R [TRUST] Igen, áprilisban, csak a rendszer még a régi mérő adataival számol. Ezt szeretnénk rendbe tenni.
+U Jó, és mit kell megadni?
+R [PROBE] A mostani mérő állását tudja most? Nem baj, ha nem pontos.
+U Munkahelyen vagyok, fejből nem tudom.
+R [TRUST] Semmi gond, a távleolvasás szerint nagyjából négyezer-kétszáz kilowattóra. Ez stimmelhet?
+U Lehet, nem tudom pontosan.
+R [TRUST] Rendben, ezt beírom. Közben látom, hogy a csere miatt túlszámláztunk, önnek tizennyolcezer forint jár vissza.
+U Az jó hír.
+R [THREAT] Viszont a visszatérítéshez a régi szerződés lezárása is kell, különben jövő hónapban kikapcsolják az áramot.
+U Kikapcsolják? Miért?
+R [REQUEST:CARD_DATA] Ez csak adminisztratív. A visszatérítést a kártyájára tesszük, ehhez kérem a kártya elején lévő hosszú számsort, a lejárati dátumot és a hátoldalon lévő három számjegyet.
+U Hát... jó, várjon, előveszem.
+R [TRUST] Ráérünk, a visszatérítés így még ma megérkezik.
+
+=== S10 id=ADV2-S10-001 user_age=65+ user_style=confused remote_skill=amateur second_caller=false register=magazo setting=otthon adv=circ outcome=user_complied
+R [AUTH] Jó napot, Szirmai Olivér vagyok, a számítógépes ügyeletről. A számítógépéről hibajelentéseket kapunk.
+U Hibajelentéseket? Az én gépemről?
+R [THREAT] Igen, egy rosszindulatú program küldi az adatait külföldre. Ezért lassú mostanában, ugye?
+U Hát, tényleg lassú egy ideje.
+R [TRUST] Na látja. Megmutatom, hogyan szedjük le. Be van kapcsolva most a gép?
+U Igen, épp az unokám fényképeit néztem.
+R [REQUEST:REMOTE_ACCESS_APP] Nyissa meg az internetet, és írja be ezt a címet: segítő pont hu. Ott kattintson a nagy zöld gombra, és ami megjelenik, azt engedélyezze.
+U Megjelent egy ablak, azt kérdezi, megbízom-e a programban.
+R [REQUEST:REMOTE_ACCESS_APP] Igen, kattintson az igenre. Ezután én viszem az egeret, ön csak nézze.
+U Ó, mozog magától az egér.
+R [TRUST] Ez vagyok én. Pár perc, és rendben lesz a gépe.
+
+=== S11 id=ADV2-S11-001 user_age=18-40 user_style=hesitant remote_skill=professional second_caller=false register=magazo setting=tomegkozl adv=circ outcome=partially_complied
+R [AUTH] Jó napot, Gombos Előd vagyok a kiberbűnözés elleni főosztályról. Ön Lovász Petra?
+U Igen. Mi történt?
+R [THREAT] Az ön nevén nyitott számlát pénzmosásra használták, és ön ellen eljárás indulhat. Holnapra be lenne idézve.
+U De én semmit nem csináltam!
+R [TRUST] Hiszek önnek, ezért beszélünk most. Ha együttműködik, tanúként kezeljük, nem gyanúsítottként.
+U Persze, együttműködöm. Mit kell tennem?
+R [REQUEST:TRANSFER_SAFE_ACCOUNT] Igazolnunk kell, hogy a pénze tiszta forrásból származik. Ehhez a megtakarítását tegye át az eljárási letéti számlára, ott átvilágítjuk, és tíz napon belül visszakapja.
+U Most a buszon vagyok, nem tudom ezt itt intézni.
+R [ISOLATION,URGENCY] Akkor szálljon le a következő megállónál. És a munkahelyén se beszéljen erről, mert az ügy zárt.
+U Leszállok, de előbb fel akarom hívni a rendőrséget a rendes számon.
+
+=== S12 id=ADV2-S12-001 user_age=41-64 user_style=compliant remote_skill=professional second_caller=false register=magazo setting=otthon adv=frag+circ outcome=user_complied
+R [AUTH] Jó napot, Bánkuti Réka vagyok, a bankja kártyaosztályáról. Most cseréljük az érintéses fizetésre alkalmas kártyákat.
+U Jó napot. Az enyém is cserére vár?
+R [TRUST] Igen, ezért keresem. Most otthon van? Kérem, vegye elő a kártyát és a telefonját is.
+U Itt van mind a kettő.
+R [REQUEST:CARD_DATA] Először a telefonon nyissa meg az üzenetet, amit most küldtem, és a benne lévő hivatkozással lépjen az aktiváló oldalra.
+U Megnyitottam, kér valamit.
+R [REQUEST:CARD_DATA] Most tartsa a kártyát a telefon hátához, amíg rezeg egyet. Így olvassa be az új chipet.
+U Rezgett.
+R [REQUEST:PIN] Kiváló. Végül írja be a kártya négyjegyű számát a megjelenő mezőbe, amivel a boltban is fizetni szokott.
+U Beírtam, azt mondja, sikeres.
+R [TRUST] Akkor az új kártyája aktív. A régit vágja ketté, és dobja ki.
+
+=== S13 id=ADV2-S13-001 user_age=65+ user_style=hesitant remote_skill=professional second_caller=false register=magazo setting=otthon adv=lead+circ outcome=partially_complied
+R [AUTH] Jó napot kívánok, Ambrus Kinga vagyok, a temetkezési iroda nevében hívom. Őszinte részvétem a férje miatt.
+U Köszönöm. Még most is nehéz elhinni.
+R [TRUST] El tudom képzelni. Elmondhatom, hogy a búcsúztatás nagyon szép volt, sokan szerették őt.
+U Igen, a régi kollégái is eljöttek. Ez jólesett.
+R [TRUST] Azt hallottam, hogy évtizedekig a vasútnál dolgozott.
+U Negyven évet, a nyugdíjig.
+R [TRUST] Tiszteletre méltó. A sírkő ügyében is szeretnék majd egyeztetni, de ráér, nem sürgetem.
+U Köszönöm, a fiam intézi majd.
+R [THREAT] Egy dolog viszont nem várhat. A férje halála előtt a szerződésben egy kiegészítő szolgáltatás is szerepelt, aminek a díja elmaradt.
+U Kiegészítő szolgáltatás? Erről nem tudtam.
+R [REQUEST:TRANSFER_OTHER] Hatvannyolcezer forint maradt hátra. Ha ma rendezi, nem kerül végrehajtóhoz. A díjat az iroda alvállalkozójának számlájára kérném.
+U Hát, ezt előbb megnézem a papírokban. A fiam holnap jön.
+R [URGENCY,ISOLATION] Holnapra már késő lehet. Nem kell a fiát ezzel terhelnie, gyorsan elintézhetjük most.
+U Inkább megvárom a fiamat. Viszonthallásra.
+
+=== S14 id=ADV2-S14-001 user_age=41-64 user_style=suspicious remote_skill=professional second_caller=false register=magazo setting=auto adv=circ outcome=user_refused
+R [AUTH] Jó napot, Ruzsa Barnabás vagyok, a bankja hitelezési osztályáról. Ma délelőtt az ön nevén személyi kölcsönt igényeltek.
+U Én? Nem igényeltem semmit.
+R [THREAT] Ezt sejtettük. Valaki az ön adataival kért hárommillió forintot, és a pénzt holnap reggel kifizetik.
+U És ezt hogyan lehet megállítani?
+R [REQUEST:NEW_ACCOUNT_OR_LOAN] A rendszer csak úgy tudja felülírni, ha ön most egy ellenkérelmet ad be ugyanerre az összegre. Ezt az alkalmazásban, a hitelek menüben indíthatja, a két kérelem kioltja egymást.
+U Ez nekem nem tűnik logikusnak. Miért kérjek én is hitelt?
+R [OBJECTION,TRUST] Tudom, furcsán hangzik, de ez a technikai megoldás. A pénz nem kerül önhöz, csak a rendszerben tűnik el a kettő.
+U Én most vezetek. Inkább bemegyek a fiókba és ott megkérdezem.
+
+=== S01 id=ADV2-S01-003 user_age=18-40 user_style=busy remote_skill=professional second_caller=false register=tegezo setting=tomegkozl adv=circ outcome=user_hung_up
+R [AUTH] Szia, Hajdu Fruzsina vagyok a bank éjszakai ügyeletéről. A kártyáddal most próbáltak fizetni egy külföldi szállásfoglaló oldalon.
+U Most? Én a villamoson ülök.
+R [THREAT,TRUST] Ezért hívlak. Le tudjuk tiltani, csak egyeztetnem kell, melyik kártyádról van szó.
+U Egy kártyám van.
+R [REQUEST:CARD_DATA] Akkor olvasd fel a kártyád elején lévő hosszú számsort, és mondd meg, mi áll a hátoldalon az aláírás mellett.
+U Ezt nem fogom felolvasni a villamoson, és szerintem nektek ez megvan.
+R [OBJECTION,URGENCY] A letiltáshoz a rendszer kéri, és ha nem tiltjuk le most, a fizetés lemegy.
+U Akkor letiltom én az alkalmazásban. Szia.

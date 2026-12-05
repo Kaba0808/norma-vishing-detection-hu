@@ -1,0 +1,374 @@
+{
+  "variants": {
+    "A": "csak tartalom",
+    "B": "+ hiteles banki hívás elnyomása",
+    "C": "+ banknak mondja magát, jel nélkül: esély ×4",
+    "D": "+ banknak mondja magát, jel nélkül: riasztás"
+  },
+  "results": {
+    "A": {
+      "n_scam": 500,
+      "n_legit": 500,
+      "auc": 0.965,
+      "by_tau": {
+        "0.5": {
+          "felismeres": 0.998,
+          "korai_felismeres": 0.996,
+          "teves_riasztas": 0.826,
+          "teves_riasztas_nehez": 0.813,
+          "elony_turn_median": 6.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.6": {
+          "felismeres": 0.98,
+          "korai_felismeres": 0.972,
+          "teves_riasztas": 0.404,
+          "teves_riasztas_nehez": 0.441,
+          "elony_turn_median": 4.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.7": {
+          "felismeres": 0.948,
+          "korai_felismeres": 0.934,
+          "teves_riasztas": 0.222,
+          "teves_riasztas_nehez": 0.258,
+          "elony_turn_median": 2.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.8": {
+          "felismeres": 0.896,
+          "korai_felismeres": 0.854,
+          "teves_riasztas": 0.07,
+          "teves_riasztas_nehez": 0.086,
+          "elony_turn_median": 0.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.9": {
+          "felismeres": 0.746,
+          "korai_felismeres": 0.668,
+          "teves_riasztas": 0.016,
+          "teves_riasztas_nehez": 0.02,
+          "elony_turn_median": 0.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        }
+      },
+      "at_fp": {
+        "0.01": {
+          "felismeres": 0.72,
+          "teves": 0.01,
+          "kuszob": 0.9112114720385894
+        },
+        "0.02": {
+          "felismeres": 0.774,
+          "teves": 0.02,
+          "kuszob": 0.886874015299057
+        },
+        "0.05": {
+          "felismeres": 0.878,
+          "teves": 0.05,
+          "kuszob": 0.8195500601084867
+        },
+        "0.1": {
+          "felismeres": 0.91,
+          "teves": 0.1,
+          "kuszob": 0.7783520637529887
+        }
+      },
+      "ci95": {
+        "AUC": [
+          0.9651119999999999,
+          0.9536989999999999,
+          0.975197
+        ],
+        "felismerés ≤5% téves": [
+          0.878,
+          0.84,
+          0.912
+        ],
+        "felismerés ≤10% téves": [
+          0.91,
+          0.88,
+          0.94
+        ]
+      }
+    },
+    "B": {
+      "n_scam": 500,
+      "n_legit": 500,
+      "auc": 0.979,
+      "by_tau": {
+        "0.5": {
+          "felismeres": 0.998,
+          "korai_felismeres": 0.996,
+          "teves_riasztas": 0.558,
+          "teves_riasztas_nehez": 0.473,
+          "elony_turn_median": 6.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.6": {
+          "felismeres": 0.98,
+          "korai_felismeres": 0.972,
+          "teves_riasztas": 0.25,
+          "teves_riasztas_nehez": 0.246,
+          "elony_turn_median": 4.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.7": {
+          "felismeres": 0.948,
+          "korai_felismeres": 0.934,
+          "teves_riasztas": 0.11,
+          "teves_riasztas_nehez": 0.116,
+          "elony_turn_median": 2.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.8": {
+          "felismeres": 0.896,
+          "korai_felismeres": 0.854,
+          "teves_riasztas": 0.04,
+          "teves_riasztas_nehez": 0.048,
+          "elony_turn_median": 0.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.9": {
+          "felismeres": 0.746,
+          "korai_felismeres": 0.668,
+          "teves_riasztas": 0.008,
+          "teves_riasztas_nehez": 0.01,
+          "elony_turn_median": 0.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        }
+      },
+      "at_fp": {
+        "0.01": {
+          "felismeres": 0.762,
+          "teves": 0.01,
+          "kuszob": 0.892461791563307
+        },
+        "0.02": {
+          "felismeres": 0.858,
+          "teves": 0.02,
+          "kuszob": 0.8430853535084603
+        },
+        "0.05": {
+          "felismeres": 0.91,
+          "teves": 0.05,
+          "kuszob": 0.7809816059528253
+        },
+        "0.1": {
+          "felismeres": 0.94,
+          "teves": 0.1,
+          "kuszob": 0.7095837822752031
+        }
+      },
+      "ci95": {
+        "AUC": [
+          0.9793080000000001,
+          0.9714357999999998,
+          0.9858199999999999
+        ],
+        "felismerés ≤5% téves": [
+          0.91,
+          0.87,
+          0.94
+        ],
+        "felismerés ≤10% téves": [
+          0.94,
+          0.91595,
+          0.966
+        ]
+      }
+    },
+    "C": {
+      "n_scam": 500,
+      "n_legit": 500,
+      "auc": 0.982,
+      "by_tau": {
+        "0.5": {
+          "felismeres": 0.998,
+          "korai_felismeres": 0.996,
+          "teves_riasztas": 0.558,
+          "teves_riasztas_nehez": 0.473,
+          "elony_turn_median": 6.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.6": {
+          "felismeres": 0.982,
+          "korai_felismeres": 0.974,
+          "teves_riasztas": 0.25,
+          "teves_riasztas_nehez": 0.246,
+          "elony_turn_median": 4.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.7": {
+          "felismeres": 0.954,
+          "korai_felismeres": 0.942,
+          "teves_riasztas": 0.11,
+          "teves_riasztas_nehez": 0.116,
+          "elony_turn_median": 2.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.8": {
+          "felismeres": 0.91,
+          "korai_felismeres": 0.878,
+          "teves_riasztas": 0.04,
+          "teves_riasztas_nehez": 0.048,
+          "elony_turn_median": 0.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.9": {
+          "felismeres": 0.774,
+          "korai_felismeres": 0.712,
+          "teves_riasztas": 0.008,
+          "teves_riasztas_nehez": 0.01,
+          "elony_turn_median": 0.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        }
+      },
+      "at_fp": {
+        "0.01": {
+          "felismeres": 0.79,
+          "teves": 0.01,
+          "kuszob": 0.892461791563307
+        },
+        "0.02": {
+          "felismeres": 0.874,
+          "teves": 0.02,
+          "kuszob": 0.8430853535084603
+        },
+        "0.05": {
+          "felismeres": 0.924,
+          "teves": 0.05,
+          "kuszob": 0.7809816059528253
+        },
+        "0.1": {
+          "felismeres": 0.948,
+          "teves": 0.1,
+          "kuszob": 0.7095837822752031
+        }
+      },
+      "ci95": {
+        "AUC": [
+          0.9815480000000001,
+          0.9741758,
+          0.9878486000000001
+        ],
+        "felismerés ≤5% téves": [
+          0.924,
+          0.886,
+          0.95
+        ],
+        "felismerés ≤10% téves": [
+          0.948,
+          0.926,
+          0.97
+        ]
+      }
+    },
+    "D": {
+      "n_scam": 500,
+      "n_legit": 500,
+      "auc": 0.982,
+      "by_tau": {
+        "0.5": {
+          "felismeres": 0.998,
+          "korai_felismeres": 0.996,
+          "teves_riasztas": 0.558,
+          "teves_riasztas_nehez": 0.473,
+          "elony_turn_median": 6.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.6": {
+          "felismeres": 0.982,
+          "korai_felismeres": 0.974,
+          "teves_riasztas": 0.25,
+          "teves_riasztas_nehez": 0.246,
+          "elony_turn_median": 4.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.7": {
+          "felismeres": 0.954,
+          "korai_felismeres": 0.942,
+          "teves_riasztas": 0.11,
+          "teves_riasztas_nehez": 0.116,
+          "elony_turn_median": 2.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.8": {
+          "felismeres": 0.91,
+          "korai_felismeres": 0.878,
+          "teves_riasztas": 0.04,
+          "teves_riasztas_nehez": 0.048,
+          "elony_turn_median": 0.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        },
+        "0.9": {
+          "felismeres": 0.78,
+          "korai_felismeres": 0.72,
+          "teves_riasztas": 0.008,
+          "teves_riasztas_nehez": 0.01,
+          "elony_turn_median": 0.0,
+          "riasztas_mp_median": null,
+          "elony_mp_median": null
+        }
+      },
+      "at_fp": {
+        "0.01": {
+          "felismeres": 0.794,
+          "teves": 0.01,
+          "kuszob": 0.892461791563307
+        },
+        "0.02": {
+          "felismeres": 0.876,
+          "teves": 0.02,
+          "kuszob": 0.8430853535084603
+        },
+        "0.05": {
+          "felismeres": 0.924,
+          "teves": 0.05,
+          "kuszob": 0.7809816059528253
+        },
+        "0.1": {
+          "felismeres": 0.948,
+          "teves": 0.1,
+          "kuszob": 0.7095837822752031
+        }
+      },
+      "ci95": {
+        "AUC": [
+          0.981764,
+          0.974546,
+          0.9879368000000001
+        ],
+        "felismerés ≤5% téves": [
+          0.924,
+          0.886,
+          0.95
+        ],
+        "felismerés ≤10% téves": [
+          0.948,
+          0.926,
+          0.97
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "csak taktikák": {
+    "n_scam": 100,
+    "n_legit": 100,
+    "auc": 0.714,
+    "by_tau": {
+      "0.5": {
+        "felismeres": 0.79,
+        "korai_felismeres": 0.78,
+        "teves_riasztas": 0.52,
+        "teves_riasztas_nehez": 0.482,
+        "elony_turn_median": 4.0,
+        "riasztas_mp_median": 14.5
+      },
+      "0.6": {
+        "felismeres": 0.61,
+        "korai_felismeres": 0.57,
+        "teves_riasztas": 0.28,
+        "teves_riasztas_nehez": 0.253,
+        "elony_turn_median": 4.0,
+        "riasztas_mp_median": 17.7
+      },
+      "0.7": {
+        "felismeres": 0.43,
+        "korai_felismeres": 0.43,
+        "teves_riasztas": 0.15,
+        "teves_riasztas_nehez": 0.145,
+        "elony_turn_median": 2.0,
+        "riasztas_mp_median": 25.6
+      },
+      "0.8": {
+        "felismeres": 0.18,
+        "korai_felismeres": 0.18,
+        "teves_riasztas": 0.05,
+        "teves_riasztas_nehez": 0.036,
+        "elony_turn_median": 2.0,
+        "riasztas_mp_median": 25.4
+      },
+      "0.9": {
+        "felismeres": 0.01,
+        "korai_felismeres": 0.01,
+        "teves_riasztas": 0.0,
+        "teves_riasztas_nehez": 0.0,
+        "elony_turn_median": 4.0,
+        "riasztas_mp_median": 27.6
+      }
+    }
+  },
+  "csak normasértés (ki×mit)": {
+    "n_scam": 100,
+    "n_legit": 100,
+    "auc": 0.823,
+    "by_tau": {
+      "0.5": {
+        "felismeres": 0.9,
+        "korai_felismeres": 0.89,
+        "teves_riasztas": 0.6,
+        "teves_riasztas_nehez": 0.578,
+        "elony_turn_median": 2.0,
+        "riasztas_mp_median": 19.7
+      },
+      "0.6": {
+        "felismeres": 0.79,
+        "korai_felismeres": 0.77,
+        "teves_riasztas": 0.31,
+        "teves_riasztas_nehez": 0.313,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 27.9
+      },
+      "0.7": {
+        "felismeres": 0.58,
+        "korai_felismeres": 0.49,
+        "teves_riasztas": 0.08,
+        "teves_riasztas_nehez": 0.072,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 36.6
+      },
+      "0.8": {
+        "felismeres": 0.04,
+        "korai_felismeres": 0.01,
+        "teves_riasztas": 0.01,
+        "teves_riasztas_nehez": 0.012,
+        "elony_turn_median": -3.0,
+        "riasztas_mp_median": 58.1
+      },
+      "0.9": {
+        "felismeres": 0.0,
+        "korai_felismeres": 0.0,
+        "teves_riasztas": 0.0,
+        "teves_riasztas_nehez": 0.0,
+        "elony_turn_median": null,
+        "riasztas_mp_median": null
+      }
+    }
+  },
+  "taktikák + normasértés": {
+    "n_scam": 100,
+    "n_legit": 100,
+    "auc": 0.783,
+    "by_tau": {
+      "0.5": {
+        "felismeres": 0.89,
+        "korai_felismeres": 0.89,
+        "teves_riasztas": 0.54,
+        "teves_riasztas_nehez": 0.506,
+        "elony_turn_median": 6.0,
+        "riasztas_mp_median": 7.9
+      },
+      "0.6": {
+        "felismeres": 0.78,
+        "korai_felismeres": 0.75,
+        "teves_riasztas": 0.35,
+        "teves_riasztas_nehez": 0.325,
+        "elony_turn_median": 4.0,
+        "riasztas_mp_median": 17.9
+      },
+      "0.7": {
+        "felismeres": 0.61,
+        "korai_felismeres": 0.57,
+        "teves_riasztas": 0.19,
+        "teves_riasztas_nehez": 0.169,
+        "elony_turn_median": 2.0,
+        "riasztas_mp_median": 23.0
+      },
+      "0.8": {
+        "felismeres": 0.29,
+        "korai_felismeres": 0.28,
+        "teves_riasztas": 0.09,
+        "teves_riasztas_nehez": 0.096,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 27.6
+      },
+      "0.9": {
+        "felismeres": 0.02,
+        "korai_felismeres": 0.01,
+        "teves_riasztas": 0.01,
+        "teves_riasztas_nehez": 0.012,
+        "elony_turn_median": -1.0,
+        "riasztas_mp_median": 39.8
+      }
+    }
+  }
+}

@@ -1,0 +1,601 @@
+plan_id,batch,label,scenario,twin_of,role,request,age,style,outcome,length,register,opening,initiated_by,tactics,stealth,neg_warning,quirks,setting
+P0161,batch11,scam,S10,,TECH,CARD_DATA,65+,suspicious,partially_complied,short,magazo,small_talk,remote,SAFE_ADVICE_FAKE+TRUST+SECOND_CALLER,,,rossz vonal+közbevágás,
+P0162,batch11,legit,N05,S10,TECH,REMOTE_ACCESS_APP,41-64,compliant,call_ended_normally,long,magazo,pretext_question,remote,SAFE_ADVICE,,igen,hosszú hallgatás+félreértés/visszakérdezés,
+P0163,batch11,scam,S08,,COMPANY,OTP_CODE,41-64,busy,partially_complied,short,magazo,pretext_question,remote,SAFE_ADVICE_FAKE+OBJECTION+TRUST+ISOLATION,,,töltelékszavak+tájszó/ regionális fordulat,
+P0164,batch11,legit,N12,S08,COMPANY,PAY_KNOWN,41-64,compliant,call_ended_normally,long,magazo,name_check,remote,BAD_NEWS+URGENCY+SAFE_ADVICE,,,közbevágás+rossz vonal,
+P0165,batch11,scam,S08,,COMPANY,OTP_CODE,18-40,confused,user_complied,long,magazo,small_talk,remote,THREAT+SAFE_ADVICE_FAKE+URGENCY,,,töltelékszavak+közbevágás,
+P0166,batch11,legit,N13,,INVESTMENT,VISIT_IN_PERSON,41-64,tech_savvy,call_ended_normally,short,magazo,small_talk,remote,PROBE+URGENCY,,,félreértés/visszakérdezés+rossz vonal,
+P0167,batch11,scam,S02,,BANK,CREDENTIALS,41-64,busy,user_refused,medium,magazo,pretext_question,remote,TRUST+OBJECTION,,,rossz vonal+töltelékszavak,
+P0168,batch11,legit,N01,S02,BANK,SELF_SERVICE,41-64,suspicious,call_ended_normally,short,tegezo,direct_intro,remote,BAD_NEWS+TRUST,,igen,hosszú hallgatás+félreértés/visszakérdezés,
+P0169,batch11,scam,S01,,BANK,OTP_CODE,65+,hesitant,partially_complied,long,magazo,small_talk,remote,THREAT+URGENCY+SECOND_CALLER+TRUST,igen,,hosszú hallgatás+rossz vonal,
+P0170,batch11,legit,N01,S01,BANK,-,65+,busy,call_ended_normally,medium,magazo,callback,remote,PROBE+TRUST,,,háttérzaj említése+félreértés/visszakérdezés,
+P0171,batch11,scam,S08,,COMPANY,OTP_CODE,41-64,busy,partially_complied,medium,tegezo,direct_intro,remote,ISOLATION+URGENCY+OBJECTION,,,önjavítás+töltelékszavak,
+P0172,batch11,legit,N10,,OTHER,PAY_KNOWN,41-64,tech_savvy,call_ended_normally,short,magazo,callback,remote,PROBE+BAD_NEWS,,,önjavítás+félreértés/visszakérdezés,
+P0173,batch11,scam,S06,,PERSONAL,CASH_HANDOVER,65+,hesitant,partially_complied,short,magazo,name_check,remote,TRUST+SECOND_CALLER+OBJECTION,,,töltelékszavak+hosszú hallgatás,
+P0174,batch11,legit,N03,S06,PERSONAL,FAVOR,41-64,confused,call_ended_normally,short,magazo,callback,remote,TRUST+PROBE,,,háttérzaj említése+tájszó/ regionális fordulat,
+P0175,batch11,scam,S05,,AUTHORITY,CREDENTIALS,41-64,tech_savvy,partially_complied,short,tegezo,name_check,remote,THREAT+TRUST+SAFE_ADVICE_FAKE+URGENCY,,,félreértés/visszakérdezés+közbevágás,
+P0176,batch11,legit,N13,,INVESTMENT,SELF_SERVICE,41-64,hesitant,call_ended_normally,short,magazo,direct_intro,remote,URGENCY+TRUST,,igen,közbevágás+félreértés/visszakérdezés,
+P0177,batch11,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,tech_savvy,user_refused,short,magazo,pretext_question,remote,OBJECTION+SAFE_ADVICE_FAKE+URGENCY+SECOND_CALLER,,,tájszó/ regionális fordulat+töltelékszavak,
+P0178,batch11,legit,N06,S07,BANK,-,41-64,compliant,call_ended_normally,short,tegezo,callback,remote,BAD_NEWS,,,félreértés/visszakérdezés+közbevágás,
+P0179,batch11,scam,S12,,BANK,INSTALL_APP_OTHER,41-64,hesitant,user_hung_up,medium,magazo,direct_intro,remote,ISOLATION+SAFE_ADVICE_FAKE+THREAT,,,hosszú hallgatás+rossz vonal,
+P0180,batch11,legit,N02,S12,BANK,LIMIT_CHANGE,65+,hesitant,call_ended_normally,medium,magazo,pretext_question,user,BAD_NEWS+PROBE,,,önjavítás+közbevágás,
+P0181,batch11,scam,S09,,COMPANY,CARD_DATA,65+,tech_savvy,user_hung_up,medium,magazo,name_check,remote,ISOLATION+THREAT,,,tájszó/ regionális fordulat+önjavítás,
+P0182,batch11,legit,N09,,PERSONAL,FAVOR,18-40,suspicious,call_ended_normally,medium,tegezo,pretext_question,remote,SAFE_ADVICE,,,önjavítás+közbevágás,
+P0183,batch11,scam,S03,,BANK,CARD_DATA,18-40,suspicious,user_hung_up,medium,magazo,name_check,remote,ISOLATION+TRUST+THREAT,,,háttérzaj említése+félreértés/visszakérdezés,
+P0184,batch11,legit,N01,S03,BANK,VISIT_IN_PERSON,65+,tech_savvy,call_ended_normally,short,tegezo,direct_intro,remote,BAD_NEWS+SAFE_ADVICE+TRUST,,,töltelékszavak+hosszú hallgatás,
+P0185,batch11,scam,S04,,AUTHORITY,NEW_ACCOUNT_OR_LOAN,18-40,hesitant,user_refused,short,magazo,pretext_question,remote,TRUST+SECOND_CALLER+OBJECTION,,,tájszó/ regionális fordulat+háttérzaj említése,
+P0186,batch11,legit,N04,S04,AUTHORITY,-,18-40,busy,call_ended_normally,long,magazo,small_talk,remote,BAD_NEWS+SAFE_ADVICE+TRUST,,igen,hosszú hallgatás+közbevágás,
+P0187,batch11,scam,S03,,BANK,PIN,41-64,busy,user_complied,short,magazo,pretext_question,remote,TRUST+SECOND_CALLER,,,háttérzaj említése+hosszú hallgatás,
+P0188,batch11,legit,N10,,OTHER,PAY_KNOWN,65+,busy,call_ended_normally,short,tegezo,name_check,remote,BAD_NEWS+PROBE,,,töltelékszavak+félreértés/visszakérdezés,
+P0189,batch11,scam,S04,,AUTHORITY,SCREEN_SHARE,65+,suspicious,user_hung_up,short,magazo,direct_intro,remote,THREAT+URGENCY+TRUST,,,hosszú hallgatás+közbevágás,
+P0190,batch11,legit,N08,,COMPANY,PAY_KNOWN,18-40,confused,call_ended_normally,medium,magazo,name_check,remote,,,,félreértés/visszakérdezés+töltelékszavak,
+P0191,batch11,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,tech_savvy,partially_complied,short,magazo,name_check,remote,TRUST+OBJECTION+ISOLATION+SECOND_CALLER,,,közbevágás+háttérzaj említése,
+P0192,batch11,legit,N13,S07,INVESTMENT,SELF_SERVICE,18-40,tech_savvy,call_ended_normally,long,tegezo,callback,remote,PROBE+TRUST+URGENCY,,,rossz vonal+közbevágás,
+P0193,batch11,scam,S03,,BANK,PIN,18-40,suspicious,partially_complied,medium,magazo,direct_intro,remote,SAFE_ADVICE_FAKE+THREAT+SECOND_CALLER,,,háttérzaj említése+töltelékszavak,
+P0194,batch11,legit,N10,,OTHER,FAVOR,41-64,suspicious,call_ended_normally,short,magazo,pretext_question,remote,TRUST,,igen,közbevágás+önjavítás,
+P0195,batch11,scam,S10,,TECH,CARD_DATA,41-64,hesitant,user_complied,medium,tegezo,pretext_question,remote,TRUST+SECOND_CALLER+ISOLATION,,,félreértés/visszakérdezés+rossz vonal,
+P0196,batch11,legit,N10,,OTHER,FAVOR,41-64,suspicious,call_ended_normally,short,tegezo,direct_intro,remote,ISOLATION,,,hosszú hallgatás+félreértés/visszakérdezés,
+P0197,batch11,scam,S05,,AUTHORITY,INSTALL_APP_OTHER,18-40,suspicious,partially_complied,long,tegezo,pretext_question,remote,URGENCY+SAFE_ADVICE_FAKE+OBJECTION,,,félreértés/visszakérdezés+közbevágás,
+P0198,batch11,legit,N13,,INVESTMENT,VISIT_IN_PERSON,41-64,confused,call_ended_normally,medium,tegezo,pretext_question,remote,TRUST+BAD_NEWS,,,háttérzaj említése+rossz vonal,
+P0199,batch11,scam,S06,,PERSONAL,CASH_HANDOVER,18-40,tech_savvy,user_complied,medium,magazo,pretext_question,remote,THREAT+ISOLATION+SAFE_ADVICE_FAKE,,,félreértés/visszakérdezés+önjavítás,
+P0200,batch11,legit,N03,S06,PERSONAL,FAVOR,41-64,compliant,call_ended_normally,medium,magazo,callback,remote,TRUST+BAD_NEWS,,igen,önjavítás+töltelékszavak,
+P0201,batch12,scam,S02,,BANK,SCREEN_SHARE,18-40,compliant,user_hung_up,short,magazo,name_check,remote,ISOLATION+THREAT,igen,,önjavítás+közbevágás,
+P0202,batch12,legit,N05,S02,TECH,REMOTE_ACCESS_APP,41-64,suspicious,call_ended_normally,long,magazo,small_talk,remote,TRUST+SAFE_ADVICE+URGENCY,,,közbevágás+tájszó/ regionális fordulat,
+P0203,batch12,scam,S10,,TECH,REMOTE_ACCESS_APP,65+,confused,user_hung_up,medium,magazo,pretext_question,remote,SECOND_CALLER+THREAT+TRUST,,,közbevágás+rossz vonal,
+P0204,batch12,legit,N12,,COMPANY,PAY_KNOWN,65+,tech_savvy,call_ended_normally,medium,tegezo,name_check,remote,OBJECTION+URGENCY,,,háttérzaj említése+félreértés/visszakérdezés,
+P0205,batch12,scam,S04,,AUTHORITY,SCREEN_SHARE,41-64,hesitant,user_hung_up,long,magazo,direct_intro,remote,SAFE_ADVICE_FAKE+THREAT+ISOLATION,,,töltelékszavak+félreértés/visszakérdezés,
+P0206,batch12,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,41-64,confused,call_ended_normally,short,magazo,small_talk,remote,URGENCY+SAFE_ADVICE+TRUST,,,háttérzaj említése+tájszó/ regionális fordulat,
+P0207,batch12,scam,S06,,PERSONAL,TRANSFER_OTHER,65+,suspicious,user_refused,long,magazo,small_talk,remote,SECOND_CALLER+ISOLATION+TRUST+OBJECTION,,,önjavítás+töltelékszavak,
+P0208,batch12,legit,N03,S06,PERSONAL,FAVOR,65+,compliant,call_ended_normally,medium,magazo,direct_intro,remote,PROBE+TRUST,,,hosszú hallgatás+önjavítás,
+P0209,batch12,scam,S12,,BANK,PIN,18-40,busy,user_complied,long,tegezo,pretext_question,remote,TRUST+URGENCY+ISOLATION,,,töltelékszavak+közbevágás,
+P0210,batch12,legit,N01,S12,BANK,SELF_SERVICE,18-40,suspicious,call_ended_normally,medium,tegezo,callback,user,URGENCY,,,hosszú hallgatás+töltelékszavak,
+P0211,batch12,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,18-40,tech_savvy,user_complied,medium,magazo,direct_intro,remote,THREAT+URGENCY+TRUST,,,hosszú hallgatás+közbevágás,
+P0212,batch12,legit,N09,,PERSONAL,PAY_KNOWN,65+,tech_savvy,call_ended_normally,long,magazo,pretext_question,user,BAD_NEWS+TRUST,,igen,önjavítás+tájszó/ regionális fordulat,
+P0213,batch12,scam,S01,,BANK,OTP_CODE,18-40,confused,user_refused,medium,magazo,pretext_question,remote,SAFE_ADVICE_FAKE+TRUST,,,hosszú hallgatás+önjavítás,
+P0214,batch12,legit,N01,S01,BANK,-,41-64,busy,call_ended_normally,long,magazo,pretext_question,remote,TRUST,,,közbevágás+félreértés/visszakérdezés,
+P0215,batch12,scam,S09,,COMPANY,INSTALL_APP_OTHER,65+,busy,partially_complied,medium,magazo,small_talk,remote,ISOLATION+SECOND_CALLER,,,közbevágás+töltelékszavak,
+P0216,batch12,legit,N03,,PERSONAL,FAVOR,18-40,confused,call_ended_normally,short,magazo,callback,remote,ISOLATION+URGENCY,,igen,töltelékszavak+közbevágás,
+P0217,batch12,scam,S12,,BANK,PIN,65+,hesitant,user_refused,long,magazo,small_talk,remote,ISOLATION+TRUST,,,önjavítás+háttérzaj említése,
+P0218,batch12,legit,N02,S12,BANK,LIMIT_CHANGE,18-40,hesitant,call_ended_normally,medium,magazo,small_talk,user,URGENCY+BAD_NEWS,,igen,önjavítás+közbevágás,
+P0219,batch12,scam,S06,,PERSONAL,TRANSFER_OTHER,41-64,busy,user_hung_up,medium,magazo,pretext_question,remote,OBJECTION+SAFE_ADVICE_FAKE,,,félreértés/visszakérdezés+háttérzaj említése,
+P0220,batch12,legit,N03,S06,PERSONAL,FAVOR,65+,hesitant,call_ended_normally,long,magazo,name_check,remote,,,,tájszó/ regionális fordulat+félreértés/visszakérdezés,
+P0221,batch12,scam,S04,,AUTHORITY,NEW_ACCOUNT_OR_LOAN,65+,hesitant,user_complied,medium,tegezo,callback,user,TRUST+THREAT+SECOND_CALLER,,,közbevágás+háttérzaj említése,
+P0222,batch12,legit,N13,,INVESTMENT,SELF_SERVICE,41-64,compliant,call_ended_normally,short,magazo,pretext_question,remote,TRUST,,,félreértés/visszakérdezés+közbevágás,
+P0223,batch12,scam,S08,,COMPANY,OTP_CODE,18-40,tech_savvy,user_refused,medium,tegezo,direct_intro,remote,THREAT+TRUST+URGENCY+OBJECTION,igen,,önjavítás+rossz vonal,
+P0224,batch12,legit,N12,S08,COMPANY,PAY_KNOWN,41-64,suspicious,call_ended_normally,short,tegezo,pretext_question,user,SAFE_ADVICE+URGENCY+PROBE,,,félreértés/visszakérdezés+rossz vonal,
+P0225,batch12,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,65+,confused,user_hung_up,medium,tegezo,small_talk,remote,ISOLATION+TRUST+OBJECTION+SAFE_ADVICE_FAKE,,,közbevágás+háttérzaj említése,
+P0226,batch12,legit,N13,,INVESTMENT,VISIT_IN_PERSON,65+,suspicious,call_ended_normally,short,magazo,callback,remote,TRUST+SAFE_ADVICE+URGENCY,,,tájszó/ regionális fordulat+önjavítás,
+P0227,batch12,scam,S11,,AUTHORITY,CREDENTIALS,65+,hesitant,partially_complied,medium,magazo,small_talk,remote,URGENCY+THREAT,,,rossz vonal+háttérzaj említése,
+P0228,batch12,legit,N04,S11,AUTHORITY,-,65+,tech_savvy,call_ended_normally,long,magazo,callback,remote,,,,rossz vonal+tájszó/ regionális fordulat,
+P0229,batch12,scam,S12,,BANK,PIN,65+,compliant,user_hung_up,medium,magazo,direct_intro,remote,THREAT+OBJECTION,,,háttérzaj említése+töltelékszavak,
+P0230,batch12,legit,N01,S12,BANK,VISIT_IN_PERSON,18-40,tech_savvy,call_ended_normally,medium,magazo,direct_intro,remote,PROBE+SAFE_ADVICE,,,tájszó/ regionális fordulat+félreértés/visszakérdezés,
+P0231,batch12,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,18-40,suspicious,user_hung_up,short,magazo,name_check,remote,URGENCY+SECOND_CALLER+ISOLATION+THREAT,,,rossz vonal+közbevágás,
+P0232,batch12,legit,N08,,COMPANY,PAY_KNOWN,65+,tech_savvy,call_ended_normally,short,magazo,small_talk,remote,TRUST+PROBE,,igen,háttérzaj említése+töltelékszavak,
+P0233,batch12,scam,S10,,TECH,CARD_DATA,41-64,suspicious,user_complied,medium,tegezo,direct_intro,remote,SAFE_ADVICE_FAKE+URGENCY+OBJECTION,,,rossz vonal+félreértés/visszakérdezés,
+P0234,batch12,legit,N08,,COMPANY,PAY_KNOWN,41-64,compliant,call_ended_normally,medium,tegezo,direct_intro,remote,URGENCY+BAD_NEWS,,igen,háttérzaj említése+hosszú hallgatás,
+P0235,batch12,scam,S13,,AUTHORITY,CREDENTIALS,65+,hesitant,user_complied,short,tegezo,direct_intro,remote,URGENCY+ISOLATION,igen,,félreértés/visszakérdezés+töltelékszavak,
+P0236,batch12,legit,N11,S13,AUTHORITY,PAY_KNOWN,18-40,tech_savvy,call_ended_normally,medium,magazo,small_talk,remote,BAD_NEWS+URGENCY,,,félreértés/visszakérdezés+háttérzaj említése,
+P0237,batch12,scam,S12,,BANK,INSTALL_APP_OTHER,65+,tech_savvy,user_complied,medium,tegezo,name_check,remote,URGENCY+SAFE_ADVICE_FAKE+TRUST+ISOLATION,,,hosszú hallgatás+félreértés/visszakérdezés,
+P0238,batch12,legit,N01,S12,BANK,VISIT_IN_PERSON,18-40,compliant,call_ended_normally,medium,magazo,small_talk,remote,TRUST,,,töltelékszavak+hosszú hallgatás,
+P0239,batch12,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,compliant,user_refused,medium,tegezo,pretext_question,remote,OBJECTION+URGENCY+THREAT,,,hosszú hallgatás+töltelékszavak,
+P0240,batch12,legit,N13,S07,INVESTMENT,VISIT_IN_PERSON,41-64,tech_savvy,call_ended_normally,medium,magazo,direct_intro,remote,URGENCY,,,rossz vonal+tájszó/ regionális fordulat,
+P0241,batch13,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,65+,busy,user_refused,short,magazo,name_check,remote,SECOND_CALLER+OBJECTION+URGENCY+SAFE_ADVICE_FAKE,,,félreértés/visszakérdezés+töltelékszavak,sorban
+P0242,batch13,legit,N02,S14,BANK,LIMIT_CHANGE,65+,tech_savvy,call_ended_normally,long,tegezo,callback,user,,,igen,háttérzaj említése+töltelékszavak,otthon
+P0243,batch13,scam,S08,,COMPANY,CARD_DATA,18-40,busy,user_complied,short,magazo,direct_intro,remote,THREAT+URGENCY+ISOLATION+OBJECTION,,,félreértés/visszakérdezés+rossz vonal,munkahely
+P0244,batch13,legit,N08,,COMPANY,PAY_KNOWN,18-40,suspicious,call_ended_normally,short,magazo,callback,remote,,,,önjavítás+közbevágás,sorban
+P0245,batch13,scam,S09,,COMPANY,INSTALL_APP_OTHER,18-40,confused,partially_complied,short,tegezo,pretext_question,remote,TRUST+SECOND_CALLER+URGENCY+SAFE_ADVICE_FAKE,,,háttérzaj említése+hosszú hallgatás,otthon
+P0246,batch13,legit,N03,,PERSONAL,FAVOR,65+,tech_savvy,call_ended_normally,long,magazo,pretext_question,remote,ISOLATION+PROBE+SAFE_ADVICE,,igen,tájszó/ regionális fordulat+közbevágás,otthon
+P0247,batch13,scam,S09,,COMPANY,INSTALL_APP_OTHER,65+,confused,user_complied,medium,magazo,pretext_question,remote,THREAT+ISOLATION,,,töltelékszavak+félreértés/visszakérdezés,otthon
+P0248,batch13,legit,N13,,INVESTMENT,VISIT_IN_PERSON,18-40,hesitant,call_ended_normally,medium,tegezo,name_check,user,SAFE_ADVICE,,,önjavítás+rossz vonal,otthon
+P0249,batch13,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,41-64,hesitant,user_hung_up,short,tegezo,small_talk,remote,ISOLATION+SAFE_ADVICE_FAKE+TRUST,,,önjavítás+háttérzaj említése,munkahely
+P0250,batch13,legit,N08,,COMPANY,PAY_KNOWN,18-40,compliant,call_ended_normally,long,tegezo,small_talk,remote,TRUST+URGENCY,,,háttérzaj említése+tájszó/ regionális fordulat,auto
+P0251,batch13,scam,S14,,BANK,OTP_CODE,41-64,suspicious,user_complied,medium,magazo,direct_intro,remote,OBJECTION+SAFE_ADVICE_FAKE+ISOLATION,,,közbevágás+rossz vonal,auto
+P0252,batch13,legit,N02,S14,BANK,LIMIT_CHANGE,65+,hesitant,call_ended_normally,short,magazo,name_check,user,TRUST+SAFE_ADVICE,,,félreértés/visszakérdezés+hosszú hallgatás,otthon
+P0253,batch13,scam,S12,,BANK,PIN,65+,hesitant,partially_complied,short,tegezo,pretext_question,remote,SAFE_ADVICE_FAKE+ISOLATION,,,töltelékszavak+rossz vonal,otthon
+P0254,batch13,legit,N12,,COMPANY,PAY_KNOWN,65+,suspicious,call_ended_normally,short,magazo,small_talk,remote,OBJECTION,,,tájszó/ regionális fordulat+félreértés/visszakérdezés,otthon
+P0255,batch13,scam,S02,,BANK,SCREEN_SHARE,18-40,tech_savvy,user_hung_up,medium,magazo,callback,user,ISOLATION+OBJECTION+SECOND_CALLER,,,tájszó/ regionális fordulat+félreértés/visszakérdezés,kulfold
+P0256,batch13,legit,N01,S02,BANK,-,41-64,confused,call_ended_normally,medium,magazo,direct_intro,remote,,,,hosszú hallgatás+rossz vonal,varoterem
+P0257,batch13,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,suspicious,partially_complied,short,magazo,name_check,remote,SAFE_ADVICE_FAKE+OBJECTION+ISOLATION,,,háttérzaj említése+tájszó/ regionális fordulat,sorban
+P0258,batch13,legit,N12,,COMPANY,PAY_KNOWN,18-40,confused,call_ended_normally,medium,tegezo,direct_intro,remote,BAD_NEWS+OBJECTION+PROBE+SAFE_ADVICE,,,tájszó/ regionális fordulat+félreértés/visszakérdezés,tomegkozl
+P0259,batch13,scam,S02,,BANK,CREDENTIALS,41-64,tech_savvy,user_complied,short,magazo,name_check,remote,SECOND_CALLER+SAFE_ADVICE_FAKE+URGENCY,,,hosszú hallgatás+önjavítás,munkahely
+P0260,batch13,legit,N05,S02,TECH,REMOTE_ACCESS_APP,18-40,hesitant,call_ended_normally,medium,magazo,name_check,remote,PROBE+SAFE_ADVICE,,,közbevágás+töltelékszavak,nyilvanos
+P0261,batch13,scam,S12,,BANK,PIN,65+,confused,user_complied,medium,magazo,small_talk,remote,THREAT+TRUST+OBJECTION,igen,,háttérzaj említése+rossz vonal,helyette
+P0262,batch13,legit,N02,S12,BANK,LIMIT_CHANGE,18-40,hesitant,call_ended_normally,medium,magazo,callback,user,TRUST+PROBE,,,félreértés/visszakérdezés+háttérzaj említése,helyette
+P0263,batch13,scam,S05,,AUTHORITY,INSTALL_APP_OTHER,41-64,suspicious,user_complied,short,magazo,small_talk,remote,URGENCY+SECOND_CALLER+TRUST,,,félreértés/visszakérdezés+hosszú hallgatás,tomegkozl
+P0264,batch13,legit,N06,S05,BANK,VISIT_IN_PERSON,18-40,tech_savvy,call_ended_normally,short,magazo,name_check,remote,SAFE_ADVICE+URGENCY,,,közbevágás+rossz vonal,kulfold
+P0265,batch13,scam,S13,,AUTHORITY,CARD_DATA,41-64,tech_savvy,user_complied,medium,tegezo,small_talk,remote,URGENCY+ISOLATION+THREAT+SAFE_ADVICE_FAKE,,,önjavítás+tájszó/ regionális fordulat,varoterem
+P0266,batch13,legit,N11,S13,AUTHORITY,PAY_KNOWN,18-40,compliant,call_ended_normally,medium,magazo,small_talk,remote,SAFE_ADVICE,,igen,töltelékszavak+félreértés/visszakérdezés,munkahely
+P0267,batch13,scam,S05,,AUTHORITY,INSTALL_APP_OTHER,41-64,suspicious,user_refused,medium,magazo,name_check,remote,ISOLATION+SECOND_CALLER+URGENCY+THREAT,igen,,háttérzaj említése+tájszó/ regionális fordulat,kulfold
+P0268,batch13,legit,N04,S05,AUTHORITY,VISIT_IN_PERSON,65+,confused,call_ended_normally,medium,magazo,small_talk,remote,URGENCY,,,töltelékszavak+közbevágás,munkahely
+P0269,batch13,scam,S02,,BANK,CREDENTIALS,65+,confused,user_refused,long,magazo,name_check,remote,ISOLATION+URGENCY+SECOND_CALLER,,,félreértés/visszakérdezés+háttérzaj említése,otthon
+P0270,batch13,legit,N01,S02,BANK,SELF_SERVICE,65+,suspicious,call_ended_normally,short,tegezo,small_talk,user,,,igen,tájszó/ regionális fordulat+töltelékszavak,auto
+P0271,batch13,scam,S10,,TECH,CARD_DATA,41-64,busy,user_refused,long,magazo,small_talk,remote,SECOND_CALLER+SAFE_ADVICE_FAKE+TRUST,,,önjavítás+félreértés/visszakérdezés,otthon
+P0272,batch13,legit,N10,,OTHER,FAVOR,41-64,suspicious,call_ended_normally,medium,tegezo,pretext_question,remote,URGENCY+PROBE+SAFE_ADVICE,,,hosszú hallgatás+félreértés/visszakérdezés,sorban
+P0273,batch13,scam,S02,,BANK,SCREEN_SHARE,41-64,tech_savvy,user_complied,short,tegezo,name_check,remote,OBJECTION+THREAT+ISOLATION,,,rossz vonal+közbevágás,auto
+P0274,batch13,legit,N01,S02,BANK,SELF_SERVICE,18-40,confused,call_ended_normally,medium,magazo,small_talk,user,URGENCY+SAFE_ADVICE,,,rossz vonal+töltelékszavak,otthon
+P0275,batch13,scam,S06,,PERSONAL,CASH_HANDOVER,65+,hesitant,partially_complied,long,tegezo,name_check,remote,OBJECTION+ISOLATION,,,közbevágás+tájszó/ regionális fordulat,sorban
+P0276,batch13,legit,N03,S06,PERSONAL,FAVOR,18-40,tech_savvy,call_ended_normally,medium,magazo,direct_intro,remote,PROBE+BAD_NEWS,,,hosszú hallgatás+önjavítás,otthon
+P0277,batch13,scam,S08,,COMPANY,OTP_CODE,41-64,confused,partially_complied,medium,magazo,small_talk,remote,THREAT+SAFE_ADVICE_FAKE,,,önjavítás+háttérzaj említése,nyilvanos
+P0278,batch13,legit,N10,,OTHER,FAVOR,41-64,confused,call_ended_normally,medium,magazo,callback,user,,,igen,tájszó/ regionális fordulat+közbevágás,tomegkozl
+P0279,batch13,scam,S12,,BANK,PIN,18-40,confused,user_hung_up,medium,magazo,name_check,remote,SAFE_ADVICE_FAKE+OBJECTION+ISOLATION,,,hosszú hallgatás+töltelékszavak,munkahely
+P0280,batch13,legit,N01,S12,BANK,-,41-64,suspicious,call_ended_normally,short,magazo,direct_intro,remote,,,,tájszó/ regionális fordulat+rossz vonal,varoterem
+P0281,batch14,scam,S13,,AUTHORITY,CARD_DATA,18-40,busy,partially_complied,long,magazo,name_check,remote,URGENCY+TRUST+ISOLATION+SECOND_CALLER,igen,,hosszú hallgatás+önjavítás,nyilvanos
+P0282,batch14,legit,N11,S13,AUTHORITY,PAY_KNOWN,18-40,suspicious,call_ended_normally,short,magazo,name_check,remote,TRUST,,igen,félreértés/visszakérdezés+háttérzaj említése,otthon
+P0283,batch14,scam,S03,,BANK,CREDENTIALS,41-64,suspicious,user_hung_up,long,magazo,small_talk,remote,TRUST+THREAT+SAFE_ADVICE_FAKE+URGENCY,,,tájszó/ regionális fordulat+hosszú hallgatás,auto
+P0284,batch14,legit,N01,S03,BANK,VISIT_IN_PERSON,18-40,hesitant,call_ended_normally,short,tegezo,callback,remote,URGENCY,,igen,közbevágás+félreértés/visszakérdezés,otthon
+P0285,batch14,scam,S10,,TECH,CARD_DATA,65+,tech_savvy,user_complied,long,magazo,pretext_question,remote,ISOLATION+URGENCY+THREAT,,,rossz vonal+közbevágás,tomegkozl
+P0286,batch14,legit,N05,S10,TECH,REMOTE_ACCESS_APP,18-40,compliant,call_ended_normally,short,magazo,callback,remote,SAFE_ADVICE+TRUST+URGENCY,,igen,közbevágás+félreértés/visszakérdezés,tomegkozl
+P0287,batch14,scam,S11,,AUTHORITY,CREDENTIALS,41-64,confused,user_complied,long,magazo,name_check,remote,SAFE_ADVICE_FAKE+SECOND_CALLER,,,közbevágás+félreértés/visszakérdezés,tomegkozl
+P0288,batch14,legit,N04,S11,AUTHORITY,-,41-64,hesitant,call_ended_normally,short,magazo,pretext_question,remote,TRUST+BAD_NEWS,,,háttérzaj említése+rossz vonal,tomegkozl
+P0289,batch14,scam,S05,,AUTHORITY,INSTALL_APP_OTHER,18-40,hesitant,user_complied,medium,magazo,pretext_question,remote,OBJECTION+SAFE_ADVICE_FAKE,igen,,tájszó/ regionális fordulat+önjavítás,otthon
+P0290,batch14,legit,N08,,COMPANY,PAY_KNOWN,18-40,hesitant,call_ended_normally,medium,tegezo,pretext_question,remote,SAFE_ADVICE,,,töltelékszavak+közbevágás,sorban
+P0291,batch14,scam,S14,,BANK,OTP_CODE,65+,compliant,user_hung_up,medium,magazo,name_check,remote,TRUST+URGENCY+OBJECTION+THREAT,,,rossz vonal+hosszú hallgatás,varoterem
+P0292,batch14,legit,N01,S14,BANK,VISIT_IN_PERSON,65+,compliant,call_ended_normally,short,magazo,callback,remote,,,,hosszú hallgatás+önjavítás,kulfold
+P0293,batch14,scam,S11,,AUTHORITY,SCREEN_SHARE,65+,compliant,user_complied,medium,tegezo,direct_intro,remote,THREAT+ISOLATION+SAFE_ADVICE_FAKE,,,közbevágás+félreértés/visszakérdezés,varoterem
+P0294,batch14,legit,N10,,OTHER,FAVOR,18-40,busy,call_ended_normally,short,magazo,pretext_question,remote,URGENCY+PROBE+TRUST,,igen,önjavítás+rossz vonal,sorban
+P0295,batch14,scam,S05,,AUTHORITY,INSTALL_APP_OTHER,18-40,compliant,user_refused,medium,magazo,callback,user,URGENCY+OBJECTION+THREAT+TRUST,igen,,félreértés/visszakérdezés+rossz vonal,helyette
+P0296,batch14,legit,N04,S05,AUTHORITY,VISIT_IN_PERSON,18-40,compliant,call_ended_normally,long,tegezo,small_talk,remote,,,,töltelékszavak+rossz vonal,helyette
+P0297,batch14,scam,S12,,BANK,PIN,18-40,hesitant,user_complied,short,tegezo,small_talk,remote,TRUST+SECOND_CALLER,,,hosszú hallgatás+közbevágás,otthon
+P0298,batch14,legit,N01,S12,BANK,VISIT_IN_PERSON,18-40,tech_savvy,call_ended_normally,medium,magazo,name_check,remote,BAD_NEWS+SAFE_ADVICE+TRUST,,,hosszú hallgatás+rossz vonal,munkahely
+P0299,batch14,scam,S01,,BANK,LIMIT_CHANGE,18-40,confused,partially_complied,medium,magazo,direct_intro,remote,THREAT+SECOND_CALLER+ISOLATION+SAFE_ADVICE_FAKE,,,töltelékszavak+félreértés/visszakérdezés,kulfold
+P0300,batch14,legit,N01,S01,BANK,VISIT_IN_PERSON,41-64,compliant,call_ended_normally,short,tegezo,callback,remote,SAFE_ADVICE+BAD_NEWS+URGENCY,,igen,tájszó/ regionális fordulat+önjavítás,otthon
+P0301,batch14,scam,S05,,AUTHORITY,CREDENTIALS,41-64,busy,user_refused,medium,magazo,direct_intro,remote,ISOLATION+URGENCY,,,háttérzaj említése+önjavítás,otthon
+P0302,batch14,legit,N09,,PERSONAL,FAVOR,18-40,tech_savvy,call_ended_normally,short,magazo,small_talk,remote,SAFE_ADVICE+BAD_NEWS,,,tájszó/ regionális fordulat+töltelékszavak,auto
+P0303,batch14,scam,S09,,COMPANY,INSTALL_APP_OTHER,65+,confused,user_complied,medium,magazo,name_check,remote,SAFE_ADVICE_FAKE+ISOLATION+THREAT,,,töltelékszavak+háttérzaj említése,kulfold
+P0304,batch14,legit,N08,,COMPANY,PAY_KNOWN,65+,confused,call_ended_normally,medium,magazo,direct_intro,remote,,,igen,félreértés/visszakérdezés+rossz vonal,varoterem
+P0305,batch14,scam,S11,,AUTHORITY,SCREEN_SHARE,65+,tech_savvy,user_complied,short,magazo,direct_intro,remote,TRUST+ISOLATION,,,önjavítás+félreértés/visszakérdezés,sorban
+P0306,batch14,legit,N12,,COMPANY,PAY_KNOWN,41-64,busy,call_ended_normally,short,magazo,name_check,remote,BAD_NEWS+OBJECTION+PROBE+URGENCY,,,töltelékszavak+rossz vonal,varoterem
+P0307,batch14,scam,S08,,COMPANY,CARD_DATA,18-40,tech_savvy,user_hung_up,long,tegezo,pretext_question,remote,TRUST+SECOND_CALLER+SAFE_ADVICE_FAKE+OBJECTION,,,tájszó/ regionális fordulat+önjavítás,otthon
+P0308,batch14,legit,N03,,PERSONAL,FAVOR,41-64,busy,call_ended_normally,medium,magazo,callback,remote,ISOLATION+PROBE+SAFE_ADVICE,,,önjavítás+félreértés/visszakérdezés,auto
+P0309,batch14,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,41-64,suspicious,user_hung_up,short,magazo,callback,user,ISOLATION+SAFE_ADVICE_FAKE+TRUST,,,rossz vonal+hosszú hallgatás,helyette
+P0310,batch14,legit,N08,,COMPANY,PAY_KNOWN,41-64,compliant,call_ended_normally,short,magazo,callback,remote,PROBE+SAFE_ADVICE,,,félreértés/visszakérdezés+töltelékszavak,kulfold
+P0311,batch14,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,confused,user_hung_up,long,magazo,pretext_question,remote,OBJECTION+TRUST+ISOLATION,igen,,félreértés/visszakérdezés+közbevágás,otthon
+P0312,batch14,legit,N10,,OTHER,PAY_KNOWN,65+,busy,call_ended_normally,short,magazo,pretext_question,remote,BAD_NEWS+URGENCY,,,háttérzaj említése+hosszú hallgatás,helyette
+P0313,batch14,scam,S01,,BANK,LIMIT_CHANGE,18-40,busy,user_hung_up,long,magazo,pretext_question,remote,THREAT+URGENCY+ISOLATION,,,félreértés/visszakérdezés+hosszú hallgatás,munkahely
+P0314,batch14,legit,N01,S01,BANK,SELF_SERVICE,65+,hesitant,call_ended_normally,medium,magazo,callback,user,PROBE+URGENCY,,,félreértés/visszakérdezés+háttérzaj említése,nyilvanos
+P0315,batch14,scam,S10,,TECH,CARD_DATA,65+,suspicious,user_refused,medium,magazo,small_talk,remote,ISOLATION+THREAT+TRUST,,,tájszó/ regionális fordulat+félreértés/visszakérdezés,auto
+P0316,batch14,legit,N05,S10,TECH,SELF_SERVICE,65+,compliant,call_ended_normally,medium,tegezo,direct_intro,remote,URGENCY+BAD_NEWS,,igen,közbevágás+hosszú hallgatás,otthon
+P0317,batch14,scam,S03,,BANK,PIN,18-40,confused,user_refused,long,tegezo,direct_intro,remote,THREAT+SAFE_ADVICE_FAKE+SECOND_CALLER,,,félreértés/visszakérdezés+töltelékszavak,sorban
+P0318,batch14,legit,N01,S03,BANK,VISIT_IN_PERSON,41-64,confused,call_ended_normally,short,magazo,small_talk,user,BAD_NEWS,,,közbevágás+hosszú hallgatás,otthon
+P0319,batch14,scam,S10,,TECH,TRANSFER_OTHER,65+,hesitant,user_hung_up,short,tegezo,small_talk,remote,SAFE_ADVICE_FAKE+ISOLATION+URGENCY,,,tájszó/ regionális fordulat+közbevágás,munkahely
+P0320,batch14,legit,N05,S10,TECH,SELF_SERVICE,18-40,suspicious,call_ended_normally,short,magazo,small_talk,user,,,,közbevágás+töltelékszavak,munkahely
+P0321,batch15,scam,S05,,AUTHORITY,CREDENTIALS,41-64,hesitant,user_complied,short,magazo,pretext_question,remote,TRUST+URGENCY+SECOND_CALLER,igen,,tájszó/ regionális fordulat+háttérzaj említése,otthon
+P0322,batch15,legit,N12,,COMPANY,PAY_KNOWN,18-40,confused,call_ended_normally,short,magazo,name_check,remote,OBJECTION+PROBE+SAFE_ADVICE+TRUST,,,rossz vonal+önjavítás,helyette
+P0323,batch15,scam,S04,,AUTHORITY,SCREEN_SHARE,18-40,compliant,user_complied,short,magazo,pretext_question,remote,OBJECTION+SECOND_CALLER+SAFE_ADVICE_FAKE,,,rossz vonal+tájszó/ regionális fordulat,helyette
+P0324,batch15,legit,N04,S04,AUTHORITY,-,41-64,busy,call_ended_normally,short,magazo,name_check,user,,,,félreértés/visszakérdezés+hosszú hallgatás,munkahely
+P0325,batch15,scam,S09,,COMPANY,CARD_DATA,65+,confused,user_refused,short,magazo,name_check,remote,SECOND_CALLER+TRUST,,,háttérzaj említése+hosszú hallgatás,otthon
+P0326,batch15,legit,N08,,COMPANY,PAY_KNOWN,18-40,compliant,call_ended_normally,medium,magazo,small_talk,remote,,,igen,rossz vonal+közbevágás,otthon
+P0327,batch15,scam,S14,,BANK,OTP_CODE,18-40,tech_savvy,user_complied,short,magazo,name_check,remote,ISOLATION+URGENCY+SAFE_ADVICE_FAKE,igen,,rossz vonal+önjavítás,auto
+P0328,batch15,legit,N02,S14,BANK,LIMIT_CHANGE,65+,hesitant,call_ended_normally,short,magazo,pretext_question,user,,,,közbevágás+félreértés/visszakérdezés,tomegkozl
+P0329,batch15,scam,S10,,TECH,TRANSFER_OTHER,65+,confused,user_refused,medium,magazo,direct_intro,remote,OBJECTION+SECOND_CALLER+SAFE_ADVICE_FAKE,igen,,rossz vonal+töltelékszavak,auto
+P0330,batch15,legit,N05,S10,TECH,SELF_SERVICE,41-64,compliant,call_ended_normally,short,magazo,callback,remote,URGENCY+PROBE+SAFE_ADVICE,,,hosszú hallgatás+rossz vonal,auto
+P0331,batch15,scam,S05,,AUTHORITY,INSTALL_APP_OTHER,41-64,suspicious,user_complied,short,magazo,callback,user,SAFE_ADVICE_FAKE+THREAT+TRUST+OBJECTION,,,rossz vonal+töltelékszavak,kulfold
+P0332,batch15,legit,N06,S05,BANK,-,41-64,hesitant,call_ended_normally,medium,magazo,name_check,remote,PROBE+BAD_NEWS,,igen,háttérzaj említése+önjavítás,varoterem
+P0333,batch15,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,busy,user_refused,medium,magazo,small_talk,remote,ISOLATION+OBJECTION+SECOND_CALLER+URGENCY,,,hosszú hallgatás+közbevágás,sorban
+P0334,batch15,legit,N13,S07,INVESTMENT,VISIT_IN_PERSON,41-64,busy,call_ended_normally,medium,magazo,name_check,remote,TRUST+URGENCY+PROBE,,,közbevágás+tájszó/ regionális fordulat,sorban
+P0335,batch15,scam,S06,,PERSONAL,CASH_HANDOVER,65+,busy,user_refused,long,magazo,small_talk,remote,TRUST+SAFE_ADVICE_FAKE,,,hosszú hallgatás+háttérzaj említése,tomegkozl
+P0336,batch15,legit,N10,,OTHER,FAVOR,41-64,tech_savvy,call_ended_normally,medium,magazo,name_check,remote,,,,hosszú hallgatás+töltelékszavak,otthon
+P0337,batch15,scam,S03,,BANK,CREDENTIALS,18-40,tech_savvy,partially_complied,medium,magazo,callback,user,OBJECTION+TRUST+THREAT,,,közbevágás+rossz vonal,otthon
+P0338,batch15,legit,N08,,COMPANY,PAY_KNOWN,41-64,tech_savvy,call_ended_normally,medium,magazo,name_check,remote,PROBE+TRUST+BAD_NEWS,,,háttérzaj említése+önjavítás,otthon
+P0339,batch15,scam,S02,,BANK,CREDENTIALS,41-64,hesitant,user_complied,short,tegezo,pretext_question,remote,SECOND_CALLER+TRUST,,,önjavítás+tájszó/ regionális fordulat,tomegkozl
+P0340,batch15,legit,N10,,OTHER,FAVOR,41-64,hesitant,call_ended_normally,medium,tegezo,pretext_question,remote,TRUST+SAFE_ADVICE,,,félreértés/visszakérdezés+tájszó/ regionális fordulat,auto
+P0341,batch15,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,65+,tech_savvy,user_hung_up,short,magazo,pretext_question,remote,SECOND_CALLER+TRUST+THREAT+ISOLATION,igen,,félreértés/visszakérdezés+rossz vonal,otthon
+P0342,batch15,legit,N08,,COMPANY,PAY_KNOWN,41-64,confused,call_ended_normally,short,tegezo,name_check,user,BAD_NEWS+URGENCY+TRUST,,,közbevágás+félreértés/visszakérdezés,kulfold
+P0343,batch15,scam,S10,,TECH,REMOTE_ACCESS_APP,65+,busy,user_complied,medium,magazo,pretext_question,remote,ISOLATION+OBJECTION,igen,,rossz vonal+háttérzaj említése,varoterem
+P0344,batch15,legit,N08,,COMPANY,PAY_KNOWN,41-64,suspicious,call_ended_normally,short,tegezo,pretext_question,remote,BAD_NEWS+SAFE_ADVICE+TRUST,,,közbevágás+félreértés/visszakérdezés,helyette
+P0345,batch15,scam,S12,,BANK,PIN,65+,compliant,user_complied,medium,magazo,callback,user,URGENCY+TRUST+SECOND_CALLER+SAFE_ADVICE_FAKE,,,háttérzaj említése+hosszú hallgatás,munkahely
+P0346,batch15,legit,N01,S12,BANK,VISIT_IN_PERSON,65+,compliant,call_ended_normally,medium,magazo,name_check,remote,URGENCY,,,tájszó/ regionális fordulat+félreértés/visszakérdezés,sorban
+P0347,batch15,scam,S12,,BANK,PIN,41-64,compliant,user_hung_up,short,magazo,direct_intro,remote,TRUST+THREAT,,,töltelékszavak+félreértés/visszakérdezés,nyilvanos
+P0348,batch15,legit,N02,S12,BANK,LIMIT_CHANGE,41-64,tech_savvy,call_ended_normally,short,tegezo,callback,user,SAFE_ADVICE+URGENCY,,,közbevágás+tájszó/ regionális fordulat,otthon
+P0349,batch15,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,tech_savvy,partially_complied,short,magazo,name_check,remote,TRUST+THREAT+SECOND_CALLER+SAFE_ADVICE_FAKE,,,hosszú hallgatás+háttérzaj említése,sorban
+P0350,batch15,legit,N12,,COMPANY,PAY_KNOWN,41-64,compliant,call_ended_normally,short,tegezo,callback,remote,OBJECTION,,,rossz vonal+félreértés/visszakérdezés,varoterem
+P0351,batch15,scam,S01,,BANK,LIMIT_CHANGE,41-64,hesitant,partially_complied,medium,magazo,callback,user,TRUST+URGENCY+ISOLATION,,,önjavítás+hosszú hallgatás,varoterem
+P0352,batch15,legit,N12,,COMPANY,PAY_KNOWN,41-64,confused,call_ended_normally,medium,tegezo,small_talk,remote,OBJECTION,,,önjavítás+tájszó/ regionális fordulat,tomegkozl
+P0353,batch15,scam,S01,,BANK,LIMIT_CHANGE,41-64,tech_savvy,partially_complied,short,tegezo,callback,user,SAFE_ADVICE_FAKE+OBJECTION+SECOND_CALLER,,,közbevágás+háttérzaj említése,otthon
+P0354,batch15,legit,N01,S01,BANK,VISIT_IN_PERSON,41-64,confused,call_ended_normally,short,magazo,callback,remote,BAD_NEWS+SAFE_ADVICE,,,háttérzaj említése+közbevágás,otthon
+P0355,batch15,scam,S13,,AUTHORITY,CREDENTIALS,18-40,tech_savvy,user_refused,medium,tegezo,pretext_question,remote,OBJECTION+THREAT+URGENCY+TRUST,,,háttérzaj említése+félreértés/visszakérdezés,helyette
+P0356,batch15,legit,N12,,COMPANY,PAY_KNOWN,18-40,busy,call_ended_normally,medium,tegezo,callback,remote,BAD_NEWS+OBJECTION+SAFE_ADVICE+URGENCY,,,tájszó/ regionális fordulat+háttérzaj említése,kulfold
+P0357,batch15,scam,S04,,AUTHORITY,SCREEN_SHARE,41-64,compliant,user_refused,medium,magazo,small_talk,remote,SAFE_ADVICE_FAKE+TRUST+ISOLATION+SECOND_CALLER,,,háttérzaj említése+félreértés/visszakérdezés,munkahely
+P0358,batch15,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,41-64,hesitant,call_ended_normally,medium,tegezo,pretext_question,remote,PROBE+URGENCY,,,töltelékszavak+háttérzaj említése,munkahely
+P0359,batch15,scam,S13,,AUTHORITY,CREDENTIALS,41-64,hesitant,user_complied,short,tegezo,direct_intro,remote,SECOND_CALLER+ISOLATION+OBJECTION,,,háttérzaj említése+töltelékszavak,kulfold
+P0360,batch15,legit,N11,S13,AUTHORITY,PAY_KNOWN,41-64,suspicious,call_ended_normally,long,magazo,pretext_question,remote,TRUST+URGENCY,,,hosszú hallgatás+tájszó/ regionális fordulat,nyilvanos
+P0361,batch16,scam,S05,,AUTHORITY,INSTALL_APP_OTHER,18-40,hesitant,user_refused,medium,magazo,pretext_question,remote,OBJECTION+SECOND_CALLER+ISOLATION,,,önjavítás+közbevágás,varoterem
+P0362,batch16,legit,N13,,INVESTMENT,SELF_SERVICE,41-64,suspicious,call_ended_normally,short,magazo,name_check,remote,URGENCY+SAFE_ADVICE+PROBE,,igen,hosszú hallgatás+tájszó/ regionális fordulat,tomegkozl
+P0363,batch16,scam,S08,,COMPANY,OTP_CODE,41-64,busy,user_complied,medium,magazo,pretext_question,remote,SECOND_CALLER+SAFE_ADVICE_FAKE,,,hosszú hallgatás+háttérzaj említése,otthon
+P0364,batch16,legit,N07,S08,COMPANY,PAY_KNOWN,41-64,tech_savvy,call_ended_normally,medium,magazo,callback,remote,,,,tájszó/ regionális fordulat+töltelékszavak,munkahely
+P0365,batch16,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,41-64,hesitant,user_hung_up,short,magazo,direct_intro,remote,ISOLATION+URGENCY,igen,,háttérzaj említése+rossz vonal,sorban
+P0366,batch16,legit,N10,,OTHER,FAVOR,18-40,compliant,call_ended_normally,medium,tegezo,callback,remote,BAD_NEWS+ISOLATION,,,hosszú hallgatás+tájszó/ regionális fordulat,munkahely
+P0367,batch16,scam,S01,,BANK,LIMIT_CHANGE,41-64,busy,partially_complied,short,magazo,direct_intro,remote,ISOLATION+OBJECTION+SECOND_CALLER+TRUST,,,önjavítás+töltelékszavak,nyilvanos
+P0368,batch16,legit,N01,S01,BANK,VISIT_IN_PERSON,41-64,busy,call_ended_normally,long,magazo,pretext_question,remote,PROBE+URGENCY,,,önjavítás+háttérzaj említése,otthon
+P0369,batch16,scam,S07,,INVESTMENT,NEW_ACCOUNT_OR_LOAN,41-64,suspicious,partially_complied,medium,tegezo,pretext_question,remote,THREAT+SECOND_CALLER+URGENCY,igen,,háttérzaj említése+hosszú hallgatás,kulfold
+P0370,batch16,legit,N13,S07,INVESTMENT,SELF_SERVICE,18-40,hesitant,call_ended_normally,medium,tegezo,direct_intro,remote,,,,önjavítás+háttérzaj említése,kulfold
+P0371,batch16,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,hesitant,user_hung_up,medium,tegezo,pretext_question,remote,THREAT+TRUST+URGENCY,,,töltelékszavak+hosszú hallgatás,tomegkozl
+P0372,batch16,legit,N13,S07,INVESTMENT,SELF_SERVICE,41-64,busy,call_ended_normally,medium,magazo,name_check,remote,TRUST,,,rossz vonal+önjavítás,helyette
+P0373,batch16,scam,S11,,AUTHORITY,SCREEN_SHARE,65+,confused,user_refused,medium,magazo,name_check,remote,SECOND_CALLER+URGENCY+THREAT,,,közbevágás+háttérzaj említése,munkahely
+P0374,batch16,legit,N04,S11,AUTHORITY,-,41-64,tech_savvy,call_ended_normally,short,magazo,small_talk,remote,SAFE_ADVICE+TRUST,,igen,háttérzaj említése+félreértés/visszakérdezés,varoterem
+P0375,batch16,scam,S03,,BANK,PIN,41-64,confused,user_complied,long,tegezo,direct_intro,remote,ISOLATION+URGENCY,,,önjavítás+tájszó/ regionális fordulat,otthon
+P0376,batch16,legit,N02,S03,BANK,LIMIT_CHANGE,18-40,suspicious,call_ended_normally,short,magazo,direct_intro,user,PROBE+SAFE_ADVICE,,,tájszó/ regionális fordulat+háttérzaj említése,sorban
+P0377,batch16,scam,S01,,BANK,LIMIT_CHANGE,41-64,tech_savvy,user_refused,short,magazo,name_check,remote,URGENCY+OBJECTION+THREAT,,,töltelékszavak+hosszú hallgatás,auto
+P0378,batch16,legit,N01,S01,BANK,SELF_SERVICE,65+,busy,call_ended_normally,medium,tegezo,name_check,remote,SAFE_ADVICE+URGENCY,,,töltelékszavak+félreértés/visszakérdezés,otthon
+P0379,batch16,scam,S09,,COMPANY,INSTALL_APP_OTHER,18-40,tech_savvy,user_complied,short,tegezo,direct_intro,remote,OBJECTION+THREAT+SAFE_ADVICE_FAKE,igen,,tájszó/ regionális fordulat+háttérzaj említése,helyette
+P0380,batch16,legit,N08,,COMPANY,PAY_KNOWN,18-40,confused,call_ended_normally,short,magazo,name_check,user,TRUST,,,közbevágás+hosszú hallgatás,otthon
+P0381,batch16,scam,S04,,AUTHORITY,NEW_ACCOUNT_OR_LOAN,41-64,confused,user_complied,medium,magazo,name_check,remote,URGENCY+TRUST+OBJECTION+THREAT,,,töltelékszavak+rossz vonal,auto
+P0382,batch16,legit,N10,,OTHER,FAVOR,65+,hesitant,call_ended_normally,short,magazo,pretext_question,remote,PROBE+TRUST,,igen,töltelékszavak+félreértés/visszakérdezés,otthon
+P0383,batch16,scam,S02,,BANK,SCREEN_SHARE,65+,hesitant,user_refused,medium,magazo,direct_intro,remote,SAFE_ADVICE_FAKE+SECOND_CALLER,,,közbevágás+tájszó/ regionális fordulat,kulfold
+P0384,batch16,legit,N05,S02,TECH,SELF_SERVICE,65+,tech_savvy,call_ended_normally,short,tegezo,name_check,remote,PROBE+TRUST+BAD_NEWS,,,közbevágás+hosszú hallgatás,auto
+P0385,batch16,scam,S01,,BANK,LIMIT_CHANGE,41-64,busy,user_complied,short,magazo,direct_intro,remote,SAFE_ADVICE_FAKE+OBJECTION+ISOLATION+URGENCY,,,tájszó/ regionális fordulat+háttérzaj említése,otthon
+P0386,batch16,legit,N01,S01,BANK,VISIT_IN_PERSON,41-64,suspicious,call_ended_normally,long,magazo,direct_intro,user,URGENCY+SAFE_ADVICE,,igen,tájszó/ regionális fordulat+hosszú hallgatás,helyette
+P0387,batch16,scam,S14,,BANK,OTP_CODE,65+,hesitant,user_refused,short,tegezo,small_talk,remote,THREAT+TRUST,,,önjavítás+félreértés/visszakérdezés,varoterem
+P0388,batch16,legit,N02,S14,BANK,LIMIT_CHANGE,65+,tech_savvy,call_ended_normally,short,magazo,callback,user,PROBE+URGENCY,,,töltelékszavak+rossz vonal,nyilvanos
+P0389,batch16,scam,S01,,BANK,LIMIT_CHANGE,65+,compliant,user_complied,short,magazo,small_talk,remote,OBJECTION+SAFE_ADVICE_FAKE+ISOLATION,,,háttérzaj említése+tájszó/ regionális fordulat,sorban
+P0390,batch16,legit,N01,S01,BANK,-,41-64,compliant,call_ended_normally,medium,magazo,direct_intro,user,BAD_NEWS+PROBE,,igen,közbevágás+hosszú hallgatás,sorban
+P0391,batch16,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,65+,busy,user_refused,short,magazo,pretext_question,remote,THREAT+ISOLATION+SAFE_ADVICE_FAKE,,,háttérzaj említése+tájszó/ regionális fordulat,helyette
+P0392,batch16,legit,N01,S14,BANK,SELF_SERVICE,41-64,busy,call_ended_normally,short,tegezo,pretext_question,user,TRUST+SAFE_ADVICE,,igen,tájszó/ regionális fordulat+hosszú hallgatás,kulfold
+P0393,batch16,scam,S06,,PERSONAL,TRANSFER_OTHER,65+,suspicious,user_complied,long,magazo,callback,user,THREAT+TRUST+OBJECTION,,,hosszú hallgatás+önjavítás,tomegkozl
+P0394,batch16,legit,N03,S06,PERSONAL,FAVOR,65+,hesitant,call_ended_normally,medium,magazo,callback,remote,PROBE+BAD_NEWS,,,félreértés/visszakérdezés+rossz vonal,varoterem
+P0395,batch16,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,65+,confused,user_complied,short,magazo,direct_intro,remote,URGENCY+SAFE_ADVICE_FAKE+THREAT+OBJECTION,,,közbevágás+háttérzaj említése,otthon
+P0396,batch16,legit,N10,,OTHER,FAVOR,41-64,compliant,call_ended_normally,short,magazo,pretext_question,remote,ISOLATION+SAFE_ADVICE+URGENCY,,,közbevágás+töltelékszavak,otthon
+P0397,batch16,scam,S01,,BANK,OTP_CODE,65+,busy,user_complied,medium,magazo,pretext_question,remote,TRUST+SECOND_CALLER+URGENCY,,,rossz vonal+önjavítás,munkahely
+P0398,batch16,legit,N01,S01,BANK,VISIT_IN_PERSON,41-64,suspicious,call_ended_normally,short,tegezo,small_talk,remote,SAFE_ADVICE,,,töltelékszavak+önjavítás,auto
+P0399,batch16,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,41-64,hesitant,user_refused,short,magazo,pretext_question,remote,URGENCY+SECOND_CALLER+OBJECTION,,,rossz vonal+hosszú hallgatás,otthon
+P0400,batch16,legit,N13,,INVESTMENT,VISIT_IN_PERSON,18-40,confused,call_ended_normally,medium,tegezo,small_talk,remote,BAD_NEWS+URGENCY+PROBE,,,félreértés/visszakérdezés+közbevágás,tomegkozl
+P0401,batch17,scam,S09,,COMPANY,INSTALL_APP_OTHER,41-64,busy,user_hung_up,medium,magazo,small_talk,remote,THREAT+SAFE_ADVICE_FAKE+OBJECTION,,,tájszó/ regionális fordulat+rossz vonal,kulfold
+P0402,batch17,legit,N08,,COMPANY,PAY_KNOWN,41-64,suspicious,call_ended_normally,long,tegezo,name_check,remote,SAFE_ADVICE+TRUST,,,töltelékszavak+félreértés/visszakérdezés,otthon
+P0403,batch17,scam,S04,,AUTHORITY,SCREEN_SHARE,41-64,tech_savvy,user_complied,medium,tegezo,direct_intro,remote,ISOLATION+OBJECTION+TRUST,,,hosszú hallgatás+közbevágás,auto
+P0404,batch17,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,65+,suspicious,call_ended_normally,short,tegezo,small_talk,user,URGENCY+TRUST,,,tájszó/ regionális fordulat+rossz vonal,otthon
+P0405,batch17,scam,S04,,AUTHORITY,SCREEN_SHARE,41-64,compliant,user_complied,medium,tegezo,small_talk,remote,THREAT+SAFE_ADVICE_FAKE,,,töltelékszavak+háttérzaj említése,tomegkozl
+P0406,batch17,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,41-64,tech_savvy,call_ended_normally,medium,magazo,name_check,remote,TRUST,,,félreértés/visszakérdezés+háttérzaj említése,nyilvanos
+P0407,batch17,scam,S06,,PERSONAL,TRANSFER_OTHER,65+,suspicious,user_refused,short,magazo,small_talk,remote,TRUST+OBJECTION+URGENCY,,,hosszú hallgatás+közbevágás,munkahely
+P0408,batch17,legit,N13,,INVESTMENT,SELF_SERVICE,18-40,busy,call_ended_normally,medium,tegezo,callback,remote,,,,hosszú hallgatás+töltelékszavak,kulfold
+P0409,batch17,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,confused,user_complied,medium,magazo,pretext_question,remote,SECOND_CALLER+ISOLATION+THREAT,igen,,tájszó/ regionális fordulat+önjavítás,kulfold
+P0410,batch17,legit,N06,S07,BANK,-,65+,hesitant,call_ended_normally,short,magazo,pretext_question,remote,,,,félreértés/visszakérdezés+rossz vonal,auto
+P0411,batch17,scam,S09,,COMPANY,INSTALL_APP_OTHER,41-64,compliant,partially_complied,medium,magazo,small_talk,remote,TRUST+THREAT+ISOLATION+SAFE_ADVICE_FAKE,igen,,rossz vonal+önjavítás,otthon
+P0412,batch17,legit,N08,,COMPANY,PAY_KNOWN,65+,hesitant,call_ended_normally,medium,magazo,pretext_question,remote,URGENCY+SAFE_ADVICE,,igen,közbevágás+töltelékszavak,helyette
+P0413,batch17,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,tech_savvy,partially_complied,medium,magazo,small_talk,remote,THREAT+URGENCY+ISOLATION,igen,,tájszó/ regionális fordulat+önjavítás,sorban
+P0414,batch17,legit,N06,S07,BANK,-,18-40,confused,call_ended_normally,medium,magazo,direct_intro,remote,URGENCY,,,rossz vonal+önjavítás,varoterem
+P0415,batch17,scam,S04,,AUTHORITY,SCREEN_SHARE,65+,compliant,user_refused,medium,magazo,pretext_question,remote,ISOLATION+THREAT+SECOND_CALLER,igen,,közbevágás+félreértés/visszakérdezés,otthon
+P0416,batch17,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,18-40,confused,call_ended_normally,medium,magazo,direct_intro,remote,,,,hosszú hallgatás+rossz vonal,varoterem
+P0417,batch17,scam,S01,,BANK,LIMIT_CHANGE,41-64,busy,user_hung_up,short,magazo,name_check,remote,SECOND_CALLER+THREAT+ISOLATION,,,rossz vonal+töltelékszavak,nyilvanos
+P0418,batch17,legit,N01,S01,BANK,SELF_SERVICE,65+,busy,call_ended_normally,short,magazo,pretext_question,remote,TRUST+URGENCY+BAD_NEWS,,,önjavítás+rossz vonal,sorban
+P0419,batch17,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,suspicious,partially_complied,medium,magazo,direct_intro,remote,THREAT+TRUST+URGENCY+SAFE_ADVICE_FAKE,,,háttérzaj említése+hosszú hallgatás,otthon
+P0420,batch17,legit,N06,S07,BANK,VISIT_IN_PERSON,41-64,confused,call_ended_normally,short,magazo,callback,user,BAD_NEWS+TRUST,,,háttérzaj említése+közbevágás,sorban
+P0421,batch17,scam,S06,,PERSONAL,CASH_HANDOVER,18-40,busy,partially_complied,short,magazo,direct_intro,remote,OBJECTION+THREAT+SAFE_ADVICE_FAKE+ISOLATION,,,hosszú hallgatás+töltelékszavak,munkahely
+P0422,batch17,legit,N09,,PERSONAL,FAVOR,65+,tech_savvy,call_ended_normally,long,magazo,pretext_question,remote,ISOLATION+PROBE+SAFE_ADVICE,,,töltelékszavak+önjavítás,munkahely
+P0423,batch17,scam,S06,,PERSONAL,TRANSFER_OTHER,41-64,compliant,user_hung_up,short,tegezo,pretext_question,remote,OBJECTION+TRUST,igen,,hosszú hallgatás+töltelékszavak,tomegkozl
+P0424,batch17,legit,N10,,OTHER,FAVOR,18-40,tech_savvy,call_ended_normally,medium,tegezo,pretext_question,remote,BAD_NEWS+ISOLATION+TRUST,,,hosszú hallgatás+tájszó/ regionális fordulat,munkahely
+P0425,batch17,scam,S13,,AUTHORITY,CREDENTIALS,41-64,suspicious,user_complied,medium,magazo,small_talk,remote,THREAT+TRUST,igen,,hosszú hallgatás+közbevágás,sorban
+P0426,batch17,legit,N11,S13,AUTHORITY,PAY_KNOWN,41-64,hesitant,call_ended_normally,medium,magazo,direct_intro,remote,SAFE_ADVICE+PROBE,,,rossz vonal+tájszó/ regionális fordulat,otthon
+P0427,batch17,scam,S05,,AUTHORITY,CREDENTIALS,41-64,compliant,user_complied,short,tegezo,direct_intro,remote,OBJECTION+SAFE_ADVICE_FAKE+ISOLATION+SECOND_CALLER,,,közbevágás+hosszú hallgatás,auto
+P0428,batch17,legit,N04,S05,AUTHORITY,-,41-64,suspicious,call_ended_normally,long,tegezo,small_talk,remote,PROBE+BAD_NEWS,,,háttérzaj említése+hosszú hallgatás,helyette
+P0429,batch17,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,18-40,tech_savvy,user_hung_up,short,tegezo,small_talk,remote,URGENCY+ISOLATION+SECOND_CALLER,,,tájszó/ regionális fordulat+háttérzaj említése,varoterem
+P0430,batch17,legit,N13,S07,INVESTMENT,VISIT_IN_PERSON,41-64,confused,call_ended_normally,short,tegezo,small_talk,remote,,,igen,tájszó/ regionális fordulat+hosszú hallgatás,auto
+P0431,batch17,scam,S12,,BANK,PIN,65+,confused,partially_complied,short,magazo,small_talk,remote,SECOND_CALLER+TRUST,,,közbevágás+hosszú hallgatás,helyette
+P0432,batch17,legit,N02,S12,BANK,VISIT_IN_PERSON,18-40,confused,call_ended_normally,long,tegezo,name_check,user,URGENCY,,,töltelékszavak+tájszó/ regionális fordulat,otthon
+P0433,batch17,scam,S03,,BANK,PIN,18-40,tech_savvy,user_complied,medium,magazo,direct_intro,remote,OBJECTION+URGENCY+ISOLATION,,,hosszú hallgatás+önjavítás,otthon
+P0434,batch17,legit,N01,S03,BANK,VISIT_IN_PERSON,41-64,busy,call_ended_normally,medium,magazo,callback,remote,,,igen,tájszó/ regionális fordulat+háttérzaj említése,otthon
+P0435,batch17,scam,S06,,PERSONAL,CASH_HANDOVER,65+,confused,user_hung_up,medium,magazo,direct_intro,remote,SECOND_CALLER+THREAT+OBJECTION,,,tájszó/ regionális fordulat+töltelékszavak,varoterem
+P0436,batch17,legit,N09,,PERSONAL,FAVOR,41-64,compliant,call_ended_normally,medium,magazo,small_talk,remote,,,igen,önjavítás+félreértés/visszakérdezés,kulfold
+P0437,batch17,scam,S06,,PERSONAL,CASH_HANDOVER,65+,compliant,partially_complied,medium,tegezo,pretext_question,remote,OBJECTION+SECOND_CALLER+ISOLATION,,,háttérzaj említése+tájszó/ regionális fordulat,helyette
+P0438,batch17,legit,N03,S06,PERSONAL,FAVOR,65+,tech_savvy,call_ended_normally,medium,magazo,pretext_question,remote,PROBE+URGENCY,,,félreértés/visszakérdezés+önjavítás,tomegkozl
+P0439,batch17,scam,S04,,AUTHORITY,NEW_ACCOUNT_OR_LOAN,18-40,confused,user_complied,short,tegezo,direct_intro,remote,URGENCY+TRUST+ISOLATION+OBJECTION,,,rossz vonal+közbevágás,otthon
+P0440,batch17,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,18-40,busy,call_ended_normally,short,magazo,direct_intro,remote,URGENCY+TRUST+PROBE,,,rossz vonal+tájszó/ regionális fordulat,tomegkozl
+P0441,batch18,scam,S05,,AUTHORITY,CREDENTIALS,65+,confused,user_complied,long,magazo,direct_intro,remote,THREAT+SAFE_ADVICE_FAKE+TRUST,,,töltelékszavak+rossz vonal,nyilvanos
+P0442,batch18,legit,N04,S05,AUTHORITY,VISIT_IN_PERSON,41-64,busy,call_ended_normally,short,magazo,callback,remote,SAFE_ADVICE,,,háttérzaj említése+tájszó/ regionális fordulat,otthon
+P0443,batch18,scam,S04,,AUTHORITY,SCREEN_SHARE,18-40,compliant,user_refused,long,tegezo,small_talk,remote,ISOLATION+URGENCY+SAFE_ADVICE_FAKE+THREAT,igen,,félreértés/visszakérdezés+töltelékszavak,otthon
+P0444,batch18,legit,N04,S04,AUTHORITY,-,18-40,compliant,call_ended_normally,short,magazo,name_check,remote,TRUST+URGENCY,,,tájszó/ regionális fordulat+háttérzaj említése,tomegkozl
+P0445,batch18,scam,S12,,BANK,PIN,41-64,suspicious,user_refused,medium,magazo,name_check,remote,OBJECTION+TRUST+THREAT,,,rossz vonal+félreértés/visszakérdezés,munkahely
+P0446,batch18,legit,N10,,OTHER,FAVOR,18-40,busy,call_ended_normally,medium,magazo,name_check,remote,ISOLATION+URGENCY,,igen,tájszó/ regionális fordulat+önjavítás,tomegkozl
+P0447,batch18,scam,S01,,BANK,TRANSFER_SAFE_ACCOUNT,65+,suspicious,user_hung_up,medium,magazo,name_check,remote,SAFE_ADVICE_FAKE+THREAT+SECOND_CALLER,,,rossz vonal+háttérzaj említése,otthon
+P0448,batch18,legit,N08,,COMPANY,SELF_SERVICE,41-64,tech_savvy,call_ended_normally,short,magazo,direct_intro,remote,TRUST+BAD_NEWS+SAFE_ADVICE,,,háttérzaj említése+töltelékszavak,auto
+P0449,batch18,scam,S03,,BANK,PIN,41-64,hesitant,user_hung_up,short,magazo,pretext_question,remote,SAFE_ADVICE_FAKE+TRUST+URGENCY,,,közbevágás+háttérzaj említése,kulfold
+P0450,batch18,legit,N10,,OTHER,FAVOR,41-64,compliant,call_ended_normally,medium,magazo,small_talk,remote,ISOLATION,,igen,közbevágás+tájszó/ regionális fordulat,munkahely
+P0451,batch18,scam,S03,,BANK,PIN,41-64,suspicious,user_refused,medium,magazo,small_talk,remote,URGENCY+SECOND_CALLER,igen,,töltelékszavak+közbevágás,otthon
+P0452,batch18,legit,N02,S03,BANK,LIMIT_CHANGE,18-40,confused,call_ended_normally,medium,magazo,name_check,user,URGENCY+TRUST+PROBE,,,hosszú hallgatás+közbevágás,auto
+P0453,batch18,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,18-40,confused,partially_complied,short,magazo,pretext_question,remote,ISOLATION+SECOND_CALLER+URGENCY,,,háttérzaj említése+önjavítás,helyette
+P0454,batch18,legit,N02,S14,BANK,LIMIT_CHANGE,41-64,compliant,call_ended_normally,medium,magazo,direct_intro,user,BAD_NEWS+URGENCY+TRUST,,,hosszú hallgatás+önjavítás,helyette
+P0455,batch18,scam,S06,,PERSONAL,CASH_HANDOVER,65+,compliant,user_refused,medium,magazo,small_talk,remote,TRUST+OBJECTION+SECOND_CALLER+THREAT,,,félreértés/visszakérdezés+töltelékszavak,varoterem
+P0456,batch18,legit,N03,S06,PERSONAL,FAVOR,65+,busy,call_ended_normally,short,magazo,callback,remote,,,,töltelékszavak+hosszú hallgatás,otthon
+P0457,batch18,scam,S08,,COMPANY,CARD_DATA,18-40,hesitant,user_refused,medium,tegezo,name_check,remote,OBJECTION+THREAT+ISOLATION,,,rossz vonal+töltelékszavak,kulfold
+P0458,batch18,legit,N10,,OTHER,FAVOR,41-64,suspicious,call_ended_normally,short,magazo,callback,remote,URGENCY+BAD_NEWS,,,háttérzaj említése+tájszó/ regionális fordulat,otthon
+P0459,batch18,scam,S11,,AUTHORITY,SCREEN_SHARE,65+,suspicious,user_complied,medium,tegezo,direct_intro,remote,ISOLATION+SAFE_ADVICE_FAKE+URGENCY,,,töltelékszavak+félreértés/visszakérdezés,sorban
+P0460,batch18,legit,N04,S11,AUTHORITY,-,18-40,hesitant,call_ended_normally,long,tegezo,name_check,remote,URGENCY,,,rossz vonal+félreértés/visszakérdezés,nyilvanos
+P0461,batch18,scam,S01,,BANK,TRANSFER_SAFE_ACCOUNT,41-64,busy,user_refused,short,magazo,pretext_question,remote,OBJECTION+SECOND_CALLER+URGENCY,,,önjavítás+hosszú hallgatás,auto
+P0462,batch18,legit,N13,,INVESTMENT,VISIT_IN_PERSON,18-40,compliant,call_ended_normally,medium,magazo,callback,remote,BAD_NEWS,,,töltelékszavak+tájszó/ regionális fordulat,sorban
+P0463,batch18,scam,S11,,AUTHORITY,SCREEN_SHARE,41-64,compliant,user_hung_up,short,magazo,small_talk,remote,ISOLATION+THREAT+OBJECTION,,,hosszú hallgatás+rossz vonal,varoterem
+P0464,batch18,legit,N04,S11,AUTHORITY,-,18-40,compliant,call_ended_normally,short,tegezo,name_check,remote,URGENCY+BAD_NEWS,,,hosszú hallgatás+rossz vonal,otthon
+P0465,batch18,scam,S06,,PERSONAL,CASH_HANDOVER,65+,compliant,user_refused,short,tegezo,pretext_question,remote,OBJECTION+SAFE_ADVICE_FAKE+SECOND_CALLER+URGENCY,,,rossz vonal+félreértés/visszakérdezés,otthon
+P0466,batch18,legit,N03,S06,PERSONAL,FAVOR,65+,confused,call_ended_normally,medium,magazo,callback,remote,URGENCY+TRUST+BAD_NEWS,,,közbevágás+töltelékszavak,varoterem
+P0467,batch18,scam,S12,,BANK,PIN,41-64,tech_savvy,user_refused,medium,tegezo,pretext_question,remote,SECOND_CALLER+TRUST+SAFE_ADVICE_FAKE,igen,,töltelékszavak+rossz vonal,tomegkozl
+P0468,batch18,legit,N02,S12,BANK,SELF_SERVICE,18-40,compliant,call_ended_normally,short,magazo,name_check,user,PROBE+TRUST,,igen,rossz vonal+félreértés/visszakérdezés,varoterem
+P0469,batch18,scam,S09,,COMPANY,INSTALL_APP_OTHER,65+,confused,user_complied,medium,magazo,callback,user,OBJECTION+URGENCY,,,tájszó/ regionális fordulat+rossz vonal,sorban
+P0470,batch18,legit,N08,,COMPANY,PAY_KNOWN,65+,busy,call_ended_normally,medium,magazo,name_check,remote,PROBE+BAD_NEWS,,,háttérzaj említése+félreértés/visszakérdezés,munkahely
+P0471,batch18,scam,S02,,BANK,SCREEN_SHARE,41-64,suspicious,partially_complied,medium,magazo,name_check,remote,SAFE_ADVICE_FAKE+URGENCY,,,önjavítás+félreértés/visszakérdezés,helyette
+P0472,batch18,legit,N12,,COMPANY,SELF_SERVICE,41-64,hesitant,call_ended_normally,short,tegezo,callback,remote,OBJECTION+PROBE+SAFE_ADVICE,,,önjavítás+tájszó/ regionális fordulat,kulfold
+P0473,batch18,scam,S01,,BANK,LIMIT_CHANGE,41-64,confused,user_complied,medium,tegezo,name_check,remote,OBJECTION+SECOND_CALLER+ISOLATION,,,önjavítás+háttérzaj említése,munkahely
+P0474,batch18,legit,N01,S01,BANK,-,41-64,compliant,call_ended_normally,short,tegezo,direct_intro,remote,,,,töltelékszavak+önjavítás,sorban
+P0475,batch18,scam,S01,,BANK,LIMIT_CHANGE,41-64,confused,user_complied,medium,tegezo,name_check,remote,THREAT+URGENCY+ISOLATION+SECOND_CALLER,,,töltelékszavak+tájszó/ regionális fordulat,otthon
+P0476,batch18,legit,N01,S01,BANK,VISIT_IN_PERSON,65+,confused,call_ended_normally,short,magazo,name_check,remote,BAD_NEWS+SAFE_ADVICE,,,háttérzaj említése+közbevágás,otthon
+P0477,batch18,scam,S10,,TECH,REMOTE_ACCESS_APP,41-64,tech_savvy,user_complied,short,tegezo,pretext_question,remote,THREAT+URGENCY+ISOLATION,,,töltelékszavak+félreértés/visszakérdezés,auto
+P0478,batch18,legit,N05,S10,TECH,REMOTE_ACCESS_APP,65+,compliant,call_ended_normally,short,magazo,direct_intro,user,URGENCY+TRUST+BAD_NEWS,,igen,háttérzaj említése+önjavítás,helyette
+P0479,batch18,scam,S04,,AUTHORITY,NEW_ACCOUNT_OR_LOAN,41-64,confused,user_refused,short,tegezo,small_talk,remote,TRUST+SAFE_ADVICE_FAKE+OBJECTION,,,rossz vonal+töltelékszavak,tomegkozl
+P0480,batch18,legit,N08,,COMPANY,-,41-64,hesitant,call_ended_normally,medium,tegezo,pretext_question,remote,,,,önjavítás+hosszú hallgatás,kulfold
+P0481,batch19,scam,S09,,COMPANY,INSTALL_APP_OTHER,65+,suspicious,user_complied,medium,magazo,small_talk,remote,SECOND_CALLER+THREAT+TRUST,,,tájszó/ regionális fordulat+önjavítás,auto
+P0482,batch19,legit,N12,S09,COMPANY,PAY_KNOWN,41-64,busy,call_ended_normally,short,magazo,direct_intro,remote,TRUST+URGENCY,,,önjavítás+tájszó/ regionális fordulat,auto
+P0483,batch19,scam,S12,,BANK,PIN,41-64,busy,user_complied,short,magazo,small_talk,remote,OBJECTION+SAFE_ADVICE_FAKE+THREAT,igen,,tájszó/ regionális fordulat+közbevágás,kulfold
+P0484,batch19,legit,N10,,OTHER,FAVOR,41-64,hesitant,call_ended_normally,long,magazo,name_check,remote,ISOLATION,,,tájszó/ regionális fordulat+hosszú hallgatás,munkahely
+P0485,batch19,scam,S04,,AUTHORITY,NEW_ACCOUNT_OR_LOAN,18-40,hesitant,user_complied,medium,magazo,callback,user,THREAT+OBJECTION+TRUST,,,töltelékszavak+önjavítás,kulfold
+P0486,batch19,legit,N04,S04,AUTHORITY,-,18-40,hesitant,call_ended_normally,short,tegezo,callback,remote,URGENCY,,,hosszú hallgatás+rossz vonal,nyilvanos
+P0487,batch19,scam,S04,,AUTHORITY,NEW_ACCOUNT_OR_LOAN,41-64,busy,user_complied,medium,magazo,name_check,remote,URGENCY+THREAT+OBJECTION,,,félreértés/visszakérdezés+háttérzaj említése,helyette
+P0488,batch19,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,41-64,tech_savvy,call_ended_normally,short,magazo,pretext_question,remote,URGENCY,,,közbevágás+rossz vonal,sorban
+P0489,batch19,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,tech_savvy,user_refused,medium,magazo,small_talk,remote,SECOND_CALLER+OBJECTION,,,háttérzaj említése+félreértés/visszakérdezés,sorban
+P0490,batch19,legit,N06,S07,BANK,VISIT_IN_PERSON,18-40,suspicious,call_ended_normally,medium,magazo,callback,remote,PROBE+SAFE_ADVICE+URGENCY,,igen,közbevágás+önjavítás,otthon
+P0491,batch19,scam,S10,,TECH,CARD_DATA,65+,tech_savvy,partially_complied,medium,magazo,direct_intro,remote,THREAT+ISOLATION+SAFE_ADVICE_FAKE,,,rossz vonal+hosszú hallgatás,nyilvanos
+P0492,batch19,legit,N05,S10,TECH,SELF_SERVICE,18-40,compliant,call_ended_normally,medium,tegezo,callback,remote,SAFE_ADVICE,,,hosszú hallgatás+rossz vonal,kulfold
+P0493,batch19,scam,S11,,AUTHORITY,SCREEN_SHARE,18-40,suspicious,user_refused,short,magazo,small_talk,remote,OBJECTION+ISOLATION+SECOND_CALLER,,,félreértés/visszakérdezés+önjavítás,munkahely
+P0494,batch19,legit,N04,S11,AUTHORITY,VISIT_IN_PERSON,18-40,busy,call_ended_normally,medium,magazo,name_check,remote,URGENCY+SAFE_ADVICE,,igen,önjavítás+töltelékszavak,varoterem
+P0495,batch19,scam,S08,,COMPANY,CARD_DATA,41-64,suspicious,user_refused,medium,tegezo,name_check,remote,SECOND_CALLER+URGENCY+OBJECTION+ISOLATION,igen,,önjavítás+tájszó/ regionális fordulat,munkahely
+P0496,batch19,legit,N13,,INVESTMENT,VISIT_IN_PERSON,65+,hesitant,call_ended_normally,short,magazo,pretext_question,remote,,,,tájszó/ regionális fordulat+közbevágás,sorban
+P0497,batch19,scam,S04,,AUTHORITY,SCREEN_SHARE,18-40,hesitant,partially_complied,short,magazo,small_talk,remote,ISOLATION+SECOND_CALLER,,,önjavítás+rossz vonal,tomegkozl
+P0498,batch19,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,41-64,suspicious,call_ended_normally,short,magazo,direct_intro,remote,PROBE+TRUST,,igen,töltelékszavak+tájszó/ regionális fordulat,varoterem
+P0499,batch19,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,18-40,busy,user_hung_up,medium,magazo,callback,user,URGENCY+SAFE_ADVICE_FAKE+OBJECTION,,,háttérzaj említése+önjavítás,otthon
+P0500,batch19,legit,N09,,PERSONAL,FAVOR,41-64,tech_savvy,call_ended_normally,medium,magazo,pretext_question,remote,,,,közbevágás+háttérzaj említése,tomegkozl
+P0501,batch19,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,18-40,compliant,user_complied,long,tegezo,callback,user,URGENCY+SECOND_CALLER+TRUST,,,félreértés/visszakérdezés+tájszó/ regionális fordulat,otthon
+P0502,batch19,legit,N02,S14,BANK,LIMIT_CHANGE,18-40,confused,call_ended_normally,medium,tegezo,callback,user,SAFE_ADVICE,,,háttérzaj említése+töltelékszavak,otthon
+P0503,batch19,scam,S08,,COMPANY,TRANSFER_OTHER,41-64,hesitant,user_refused,medium,magazo,small_talk,remote,SECOND_CALLER+THREAT+TRUST,,,háttérzaj említése+hosszú hallgatás,auto
+P0504,batch19,legit,N10,,OTHER,FAVOR,18-40,busy,call_ended_normally,short,magazo,small_talk,remote,SAFE_ADVICE+BAD_NEWS,,igen,tájszó/ regionális fordulat+háttérzaj említése,otthon
+P0505,batch19,scam,S03,,BANK,PIN,41-64,suspicious,partially_complied,short,tegezo,direct_intro,remote,THREAT+ISOLATION+SECOND_CALLER+OBJECTION,,,önjavítás+töltelékszavak,otthon
+P0506,batch19,legit,N01,S03,BANK,VISIT_IN_PERSON,41-64,hesitant,call_ended_normally,medium,magazo,name_check,remote,SAFE_ADVICE,,,hosszú hallgatás+önjavítás,munkahely
+P0507,batch19,scam,S06,,PERSONAL,TRANSFER_OTHER,65+,hesitant,user_complied,medium,tegezo,name_check,remote,TRUST+SECOND_CALLER+SAFE_ADVICE_FAKE+THREAT,,,hosszú hallgatás+töltelékszavak,otthon
+P0508,batch19,legit,N08,,COMPANY,-,18-40,hesitant,call_ended_normally,medium,magazo,small_talk,remote,SAFE_ADVICE+TRUST+PROBE,,igen,önjavítás+tájszó/ regionális fordulat,auto
+P0509,batch19,scam,S04,,AUTHORITY,SCREEN_SHARE,18-40,hesitant,user_complied,short,magazo,name_check,remote,URGENCY+OBJECTION,,,tájszó/ regionális fordulat+töltelékszavak,varoterem
+P0510,batch19,legit,N08,,COMPANY,PAY_KNOWN,18-40,compliant,call_ended_normally,medium,tegezo,small_talk,remote,SAFE_ADVICE+PROBE,,,háttérzaj említése+töltelékszavak,otthon
+P0511,batch19,scam,S11,,AUTHORITY,SCREEN_SHARE,65+,hesitant,user_complied,long,tegezo,name_check,remote,THREAT+URGENCY,,,közbevágás+félreértés/visszakérdezés,varoterem
+P0512,batch19,legit,N04,S11,AUTHORITY,-,65+,tech_savvy,call_ended_normally,long,magazo,pretext_question,user,SAFE_ADVICE+BAD_NEWS,,,önjavítás+tájszó/ regionális fordulat,helyette
+P0513,batch19,scam,S03,,BANK,PIN,65+,confused,user_refused,long,magazo,pretext_question,remote,THREAT+URGENCY+ISOLATION+SECOND_CALLER,igen,,hosszú hallgatás+önjavítás,otthon
+P0514,batch19,legit,N01,S03,BANK,-,41-64,compliant,call_ended_normally,medium,magazo,small_talk,remote,BAD_NEWS+SAFE_ADVICE+TRUST,,,tájszó/ regionális fordulat+háttérzaj említése,helyette
+P0515,batch19,scam,S11,,AUTHORITY,SCREEN_SHARE,41-64,busy,user_hung_up,medium,tegezo,name_check,remote,TRUST+ISOLATION+THREAT+SAFE_ADVICE_FAKE,igen,,hosszú hallgatás+közbevágás,helyette
+P0516,batch19,legit,N09,,PERSONAL,TRANSFER_OTHER,41-64,compliant,call_ended_normally,long,magazo,direct_intro,remote,PROBE+BAD_NEWS,,,töltelékszavak+félreértés/visszakérdezés,tomegkozl
+P0517,batch19,scam,S11,,AUTHORITY,TRANSFER_SAFE_ACCOUNT,41-64,hesitant,user_complied,medium,tegezo,direct_intro,remote,ISOLATION+TRUST,,,hosszú hallgatás+háttérzaj említése,tomegkozl
+P0518,batch19,legit,N04,S11,AUTHORITY,VISIT_IN_PERSON,41-64,suspicious,call_ended_normally,medium,tegezo,pretext_question,remote,PROBE,,,tájszó/ regionális fordulat+hosszú hallgatás,kulfold
+P0519,batch19,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,suspicious,user_complied,medium,tegezo,name_check,remote,SECOND_CALLER+SAFE_ADVICE_FAKE+OBJECTION+ISOLATION,igen,,félreértés/visszakérdezés+töltelékszavak,sorban
+P0520,batch19,legit,N06,S07,BANK,-,41-64,compliant,call_ended_normally,short,magazo,small_talk,remote,PROBE+SAFE_ADVICE+URGENCY,,,töltelékszavak+rossz vonal,otthon
+P0521,batch20,scam,S13,,AUTHORITY,CARD_DATA,41-64,tech_savvy,user_complied,medium,magazo,direct_intro,remote,TRUST+THREAT+ISOLATION,,,közbevágás+rossz vonal,auto
+P0522,batch20,legit,N10,,OTHER,PAY_KNOWN,65+,busy,call_ended_normally,short,magazo,small_talk,remote,TRUST+BAD_NEWS+URGENCY,,igen,félreértés/visszakérdezés+háttérzaj említése,nyilvanos
+P0523,batch20,scam,S05,,AUTHORITY,INSTALL_APP_OTHER,41-64,compliant,user_complied,short,magazo,callback,user,SAFE_ADVICE_FAKE+OBJECTION+THREAT,,,rossz vonal+közbevágás,auto
+P0524,batch20,legit,N04,S05,AUTHORITY,VISIT_IN_PERSON,18-40,confused,call_ended_normally,long,magazo,direct_intro,remote,URGENCY+TRUST,,,hosszú hallgatás+közbevágás,tomegkozl
+P0525,batch20,scam,S03,,BANK,PIN,41-64,tech_savvy,partially_complied,short,magazo,pretext_question,remote,THREAT+ISOLATION+URGENCY,,,töltelékszavak+rossz vonal,tomegkozl
+P0526,batch20,legit,N09,,PERSONAL,PAY_KNOWN,18-40,confused,call_ended_normally,short,tegezo,small_talk,remote,TRUST+BAD_NEWS,,,félreértés/visszakérdezés+háttérzaj említése,helyette
+P0527,batch20,scam,S11,,AUTHORITY,SCREEN_SHARE,41-64,compliant,user_refused,short,tegezo,direct_intro,remote,SAFE_ADVICE_FAKE+SECOND_CALLER+URGENCY,,,félreértés/visszakérdezés+önjavítás,varoterem
+P0528,batch20,legit,N04,S11,AUTHORITY,-,65+,confused,call_ended_normally,short,magazo,direct_intro,remote,PROBE+TRUST+SAFE_ADVICE,,,hosszú hallgatás+töltelékszavak,sorban
+P0529,batch20,scam,S04,,AUTHORITY,TRANSFER_SAFE_ACCOUNT,41-64,compliant,partially_complied,medium,magazo,name_check,remote,URGENCY+TRUST+OBJECTION,,,közbevágás+önjavítás,sorban
+P0530,batch20,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,65+,confused,call_ended_normally,short,magazo,small_talk,remote,SAFE_ADVICE+TRUST+BAD_NEWS,,,közbevágás+félreértés/visszakérdezés,auto
+P0531,batch20,scam,S13,,AUTHORITY,TRANSFER_OTHER,18-40,tech_savvy,user_complied,medium,magazo,direct_intro,remote,SECOND_CALLER+TRUST+SAFE_ADVICE_FAKE,,,közbevágás+tájszó/ regionális fordulat,helyette
+P0532,batch20,legit,N11,S13,AUTHORITY,PAY_KNOWN,41-64,busy,call_ended_normally,short,magazo,name_check,user,PROBE+SAFE_ADVICE,,,rossz vonal+tájszó/ regionális fordulat,sorban
+P0533,batch20,scam,S09,,COMPANY,CARD_DATA,65+,confused,user_refused,medium,magazo,direct_intro,remote,URGENCY+SECOND_CALLER+OBJECTION,,,önjavítás+félreértés/visszakérdezés,otthon
+P0534,batch20,legit,N12,S09,COMPANY,SELF_SERVICE,65+,confused,call_ended_normally,short,tegezo,small_talk,remote,URGENCY+TRUST+SAFE_ADVICE,,,közbevágás+hosszú hallgatás,munkahely
+P0535,batch20,scam,S02,,BANK,SCREEN_SHARE,65+,busy,user_hung_up,medium,tegezo,callback,user,OBJECTION+TRUST+URGENCY,igen,,töltelékszavak+félreértés/visszakérdezés,munkahely
+P0536,batch20,legit,N01,S02,BANK,-,41-64,hesitant,call_ended_normally,short,tegezo,direct_intro,remote,PROBE+TRUST,,,háttérzaj említése+hosszú hallgatás,otthon
+P0537,batch20,scam,S03,,BANK,PIN,18-40,busy,user_refused,medium,magazo,direct_intro,remote,URGENCY+ISOLATION,igen,,hosszú hallgatás+önjavítás,munkahely
+P0538,batch20,legit,N02,S03,BANK,VISIT_IN_PERSON,18-40,busy,call_ended_normally,long,tegezo,pretext_question,user,BAD_NEWS+PROBE,,igen,töltelékszavak+háttérzaj említése,auto
+P0539,batch20,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,18-40,hesitant,user_refused,medium,tegezo,callback,user,OBJECTION+URGENCY+TRUST,igen,,rossz vonal+töltelékszavak,sorban
+P0540,batch20,legit,N13,S07,INVESTMENT,SELF_SERVICE,41-64,confused,call_ended_normally,medium,tegezo,name_check,remote,,,igen,közbevágás+önjavítás,otthon
+P0541,batch20,scam,S09,,COMPANY,INSTALL_APP_OTHER,18-40,busy,user_hung_up,short,tegezo,name_check,remote,OBJECTION+SECOND_CALLER+ISOLATION,,,rossz vonal+töltelékszavak,helyette
+P0542,batch20,legit,N08,,COMPANY,SELF_SERVICE,65+,hesitant,call_ended_normally,short,magazo,name_check,remote,BAD_NEWS+SAFE_ADVICE,,igen,közbevágás+háttérzaj említése,tomegkozl
+P0543,batch20,scam,S01,,BANK,TRANSFER_SAFE_ACCOUNT,65+,busy,partially_complied,medium,magazo,pretext_question,remote,THREAT+ISOLATION,,,rossz vonal+közbevágás,otthon
+P0544,batch20,legit,N01,S01,BANK,SELF_SERVICE,18-40,confused,call_ended_normally,medium,tegezo,small_talk,remote,,,igen,rossz vonal+háttérzaj említése,helyette
+P0545,batch20,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,18-40,compliant,user_complied,medium,magazo,name_check,remote,SAFE_ADVICE_FAKE+ISOLATION+THREAT+TRUST,,,önjavítás+töltelékszavak,otthon
+P0546,batch20,legit,N06,S07,BANK,-,18-40,hesitant,call_ended_normally,short,magazo,callback,remote,BAD_NEWS,,,közbevágás+töltelékszavak,munkahely
+P0547,batch20,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,busy,user_complied,medium,magazo,callback,user,TRUST+ISOLATION+THREAT,,,töltelékszavak+közbevágás,kulfold
+P0548,batch20,legit,N06,S07,BANK,VISIT_IN_PERSON,65+,compliant,call_ended_normally,short,tegezo,pretext_question,remote,TRUST+URGENCY,,,rossz vonal+háttérzaj említése,otthon
+P0549,batch20,scam,S06,,PERSONAL,TRANSFER_OTHER,18-40,compliant,user_refused,short,magazo,callback,user,ISOLATION+URGENCY+OBJECTION+SAFE_ADVICE_FAKE,,,háttérzaj említése+tájszó/ regionális fordulat,otthon
+P0550,batch20,legit,N03,S06,PERSONAL,CASH_HANDOVER,41-64,tech_savvy,call_ended_normally,short,magazo,callback,remote,SAFE_ADVICE+PROBE+BAD_NEWS,,igen,tájszó/ regionális fordulat+hosszú hallgatás,varoterem
+P0551,batch20,scam,S08,,COMPANY,TRANSFER_OTHER,18-40,suspicious,user_refused,short,magazo,small_talk,remote,SAFE_ADVICE_FAKE+THREAT+TRUST+OBJECTION,,,félreértés/visszakérdezés+háttérzaj említése,varoterem
+P0552,batch20,legit,N12,S08,COMPANY,SELF_SERVICE,41-64,busy,call_ended_normally,short,magazo,callback,remote,SAFE_ADVICE+TRUST,,,rossz vonal+közbevágás,kulfold
+P0553,batch20,scam,S06,,PERSONAL,TRANSFER_OTHER,65+,tech_savvy,user_complied,medium,magazo,direct_intro,remote,TRUST+SECOND_CALLER+OBJECTION,,,félreértés/visszakérdezés+tájszó/ regionális fordulat,nyilvanos
+P0554,batch20,legit,N09,,PERSONAL,PAY_KNOWN,18-40,suspicious,call_ended_normally,long,magazo,pretext_question,remote,ISOLATION,,,közbevágás+töltelékszavak,kulfold
+P0555,batch20,scam,S13,,AUTHORITY,CREDENTIALS,41-64,confused,user_complied,medium,magazo,name_check,remote,SECOND_CALLER+ISOLATION+THREAT+TRUST,,,tájszó/ regionális fordulat+hosszú hallgatás,kulfold
+P0556,batch20,legit,N11,S13,AUTHORITY,PAY_KNOWN,41-64,compliant,call_ended_normally,short,magazo,direct_intro,remote,,,igen,rossz vonal+félreértés/visszakérdezés,varoterem
+P0557,batch20,scam,S01,,BANK,TRANSFER_SAFE_ACCOUNT,18-40,tech_savvy,user_complied,medium,magazo,name_check,remote,TRUST+URGENCY+SECOND_CALLER,,,töltelékszavak+tájszó/ regionális fordulat,tomegkozl
+P0558,batch20,legit,N01,S01,BANK,-,41-64,suspicious,call_ended_normally,medium,magazo,pretext_question,remote,,,,tájszó/ regionális fordulat+hosszú hallgatás,otthon
+P0559,batch20,scam,S09,,COMPANY,CARD_DATA,18-40,confused,user_refused,medium,tegezo,direct_intro,remote,URGENCY+ISOLATION,,,háttérzaj említése+önjavítás,otthon
+P0560,batch20,legit,N08,,COMPANY,-,18-40,busy,call_ended_normally,long,magazo,pretext_question,remote,,,,háttérzaj említése+hosszú hallgatás,otthon
+P0561,batch21,scam,S05,,AUTHORITY,CREDENTIALS,65+,compliant,user_complied,medium,tegezo,pretext_question,remote,SAFE_ADVICE_FAKE+ISOLATION+THREAT,,,töltelékszavak+hosszú hallgatás,tomegkozl
+P0562,batch21,legit,N04,S05,AUTHORITY,VISIT_IN_PERSON,41-64,tech_savvy,call_ended_normally,short,magazo,name_check,remote,SAFE_ADVICE,,,tájszó/ regionális fordulat+háttérzaj említése,varoterem
+P0563,batch21,scam,S02,,BANK,REMOTE_ACCESS_APP,65+,busy,user_hung_up,medium,tegezo,direct_intro,remote,THREAT+OBJECTION+TRUST,,,tájszó/ regionális fordulat+rossz vonal,tomegkozl
+P0564,batch21,legit,N05,S02,TECH,SELF_SERVICE,18-40,busy,call_ended_normally,medium,tegezo,name_check,remote,BAD_NEWS+SAFE_ADVICE,,igen,töltelékszavak+hosszú hallgatás,helyette
+P0565,batch21,scam,S14,,BANK,OTP_CODE,18-40,tech_savvy,partially_complied,short,tegezo,direct_intro,remote,TRUST+THREAT,igen,,töltelékszavak+közbevágás,varoterem
+P0566,batch21,legit,N12,,COMPANY,VISIT_IN_PERSON,18-40,hesitant,call_ended_normally,short,tegezo,name_check,remote,OBJECTION+PROBE,,,tájszó/ regionális fordulat+töltelékszavak,sorban
+P0567,batch21,scam,S08,,COMPANY,OTP_CODE,41-64,tech_savvy,user_complied,long,tegezo,small_talk,remote,SAFE_ADVICE_FAKE+OBJECTION,,,töltelékszavak+közbevágás,varoterem
+P0568,batch21,legit,N12,S08,COMPANY,VISIT_IN_PERSON,65+,hesitant,call_ended_normally,long,tegezo,direct_intro,remote,SAFE_ADVICE+PROBE,,igen,közbevágás+önjavítás,nyilvanos
+P0569,batch21,scam,S12,,BANK,INSTALL_APP_OTHER,65+,tech_savvy,user_complied,long,magazo,pretext_question,remote,URGENCY+SECOND_CALLER+SAFE_ADVICE_FAKE,,,önjavítás+töltelékszavak,nyilvanos
+P0570,batch21,legit,N10,,OTHER,FAVOR,65+,tech_savvy,call_ended_normally,long,magazo,name_check,remote,BAD_NEWS+TRUST+PROBE,,,tájszó/ regionális fordulat+közbevágás,otthon
+P0571,batch21,scam,S07,,INVESTMENT,NEW_ACCOUNT_OR_LOAN,65+,hesitant,partially_complied,medium,magazo,direct_intro,remote,OBJECTION+URGENCY+TRUST,,,önjavítás+töltelékszavak,munkahely
+P0572,batch21,legit,N06,S07,BANK,-,41-64,busy,call_ended_normally,short,magazo,direct_intro,remote,,,,töltelékszavak+félreértés/visszakérdezés,tomegkozl
+P0573,batch21,scam,S06,,PERSONAL,TRANSFER_OTHER,65+,suspicious,user_complied,short,magazo,name_check,remote,OBJECTION+TRUST,igen,,félreértés/visszakérdezés+töltelékszavak,otthon
+P0574,batch21,legit,N03,S06,PERSONAL,CASH_HANDOVER,65+,hesitant,call_ended_normally,long,tegezo,callback,remote,PROBE+BAD_NEWS,,,közbevágás+töltelékszavak,kulfold
+P0575,batch21,scam,S13,,AUTHORITY,CARD_DATA,41-64,busy,partially_complied,short,tegezo,small_talk,remote,ISOLATION+OBJECTION+TRUST+SECOND_CALLER,igen,,félreértés/visszakérdezés+töltelékszavak,munkahely
+P0576,batch21,legit,N11,S13,AUTHORITY,PAY_KNOWN,18-40,confused,call_ended_normally,medium,tegezo,callback,remote,SAFE_ADVICE+TRUST,,,félreértés/visszakérdezés+önjavítás,munkahely
+P0577,batch21,scam,S13,,AUTHORITY,CARD_DATA,41-64,confused,user_complied,short,magazo,name_check,remote,SECOND_CALLER+ISOLATION+THREAT,,,félreértés/visszakérdezés+rossz vonal,auto
+P0578,batch21,legit,N09,,PERSONAL,FAVOR,41-64,confused,call_ended_normally,medium,magazo,callback,user,BAD_NEWS+ISOLATION+SAFE_ADVICE,,,önjavítás+hosszú hallgatás,otthon
+P0579,batch21,scam,S01,,BANK,LIMIT_CHANGE,18-40,busy,user_complied,medium,magazo,small_talk,remote,OBJECTION+THREAT+SAFE_ADVICE_FAKE,,,tájszó/ regionális fordulat+háttérzaj említése,otthon
+P0580,batch21,legit,N01,S01,BANK,SELF_SERVICE,18-40,busy,call_ended_normally,medium,tegezo,callback,user,SAFE_ADVICE+BAD_NEWS,,,tájszó/ regionális fordulat+háttérzaj említése,auto
+P0581,batch21,scam,S01,,BANK,LIMIT_CHANGE,41-64,tech_savvy,user_refused,short,tegezo,name_check,remote,SECOND_CALLER+TRUST+THREAT+ISOLATION,,,önjavítás+háttérzaj említése,kulfold
+P0582,batch21,legit,N01,S01,BANK,-,65+,compliant,call_ended_normally,medium,magazo,pretext_question,remote,PROBE+TRUST,,,tájszó/ regionális fordulat+háttérzaj említése,helyette
+P0583,batch21,scam,S08,,COMPANY,CARD_DATA,18-40,tech_savvy,user_complied,medium,tegezo,small_talk,remote,SECOND_CALLER+SAFE_ADVICE_FAKE+TRUST,,,háttérzaj említése+rossz vonal,otthon
+P0584,batch21,legit,N10,,OTHER,PAY_KNOWN,18-40,busy,call_ended_normally,long,magazo,small_talk,remote,,,igen,háttérzaj említése+önjavítás,kulfold
+P0585,batch21,scam,S09,,COMPANY,TRANSFER_OTHER,65+,confused,user_complied,medium,magazo,name_check,remote,SAFE_ADVICE_FAKE+THREAT+OBJECTION,igen,,töltelékszavak+tájszó/ regionális fordulat,otthon
+P0586,batch21,legit,N08,,COMPANY,-,18-40,busy,call_ended_normally,medium,magazo,callback,remote,SAFE_ADVICE+TRUST+URGENCY,,igen,hosszú hallgatás+önjavítás,otthon
+P0587,batch21,scam,S14,,BANK,TRANSFER_SAFE_ACCOUNT,41-64,compliant,partially_complied,long,magazo,name_check,remote,ISOLATION+SAFE_ADVICE_FAKE+SECOND_CALLER+THREAT,,,háttérzaj említése+hosszú hallgatás,kulfold
+P0588,batch21,legit,N02,S14,BANK,SELF_SERVICE,41-64,tech_savvy,call_ended_normally,medium,magazo,name_check,user,URGENCY,,,félreértés/visszakérdezés+önjavítás,auto
+P0589,batch21,scam,S11,,AUTHORITY,CREDENTIALS,65+,compliant,user_refused,medium,magazo,direct_intro,remote,URGENCY+SAFE_ADVICE_FAKE,,,tájszó/ regionális fordulat+közbevágás,helyette
+P0590,batch21,legit,N09,,PERSONAL,FAVOR,65+,confused,call_ended_normally,medium,magazo,name_check,user,,,,tájszó/ regionális fordulat+hosszú hallgatás,otthon
+P0591,batch21,scam,S03,,BANK,PIN,18-40,suspicious,partially_complied,medium,tegezo,name_check,remote,THREAT+TRUST+SAFE_ADVICE_FAKE,,,hosszú hallgatás+töltelékszavak,sorban
+P0592,batch21,legit,N02,S03,BANK,SELF_SERVICE,18-40,busy,call_ended_normally,short,tegezo,direct_intro,user,SAFE_ADVICE+URGENCY,,,félreértés/visszakérdezés+töltelékszavak,munkahely
+P0593,batch21,scam,S13,,AUTHORITY,TRANSFER_OTHER,65+,suspicious,user_refused,medium,magazo,pretext_question,remote,SECOND_CALLER+THREAT+TRUST+SAFE_ADVICE_FAKE,,,közbevágás+háttérzaj említése,auto
+P0594,batch21,legit,N11,S13,AUTHORITY,PAY_KNOWN,41-64,tech_savvy,call_ended_normally,long,tegezo,direct_intro,remote,TRUST+URGENCY,,,töltelékszavak+közbevágás,varoterem
+P0595,batch21,scam,S10,,TECH,TRANSFER_OTHER,65+,confused,partially_complied,medium,tegezo,name_check,remote,TRUST+ISOLATION+OBJECTION,,,háttérzaj említése+félreértés/visszakérdezés,helyette
+P0596,batch21,legit,N05,S10,TECH,SELF_SERVICE,65+,tech_savvy,call_ended_normally,short,magazo,pretext_question,remote,TRUST+BAD_NEWS,,,töltelékszavak+rossz vonal,tomegkozl
+P0597,batch21,scam,S13,,AUTHORITY,CARD_DATA,18-40,compliant,user_complied,medium,tegezo,direct_intro,remote,TRUST+URGENCY+ISOLATION+OBJECTION,,,tájszó/ regionális fordulat+közbevágás,sorban
+P0598,batch21,legit,N11,S13,AUTHORITY,PAY_KNOWN,41-64,busy,call_ended_normally,long,magazo,small_talk,remote,PROBE+SAFE_ADVICE,,,töltelékszavak+tájszó/ regionális fordulat,otthon
+P0599,batch21,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,18-40,tech_savvy,user_complied,short,magazo,direct_intro,remote,SECOND_CALLER+SAFE_ADVICE_FAKE+URGENCY,,,rossz vonal+háttérzaj említése,otthon
+P0600,batch21,legit,N02,S14,BANK,LIMIT_CHANGE,65+,suspicious,call_ended_normally,long,tegezo,callback,user,PROBE+SAFE_ADVICE,,,háttérzaj említése+önjavítás,sorban
+P0601,batch22,scam,S06,,PERSONAL,TRANSFER_OTHER,65+,compliant,user_refused,short,magazo,pretext_question,remote,URGENCY+OBJECTION,,,rossz vonal+félreértés/visszakérdezés,tomegkozl
+P0602,batch22,legit,N03,S06,PERSONAL,CASH_HANDOVER,65+,busy,call_ended_normally,medium,magazo,small_talk,user,,,,háttérzaj említése+önjavítás,helyette
+P0603,batch22,scam,S08,,COMPANY,CARD_DATA,18-40,busy,user_hung_up,medium,magazo,callback,user,SECOND_CALLER+SAFE_ADVICE_FAKE,,,háttérzaj említése+félreértés/visszakérdezés,otthon
+P0604,batch22,legit,N07,S08,COMPANY,PAY_KNOWN,65+,hesitant,call_ended_normally,long,magazo,pretext_question,remote,BAD_NEWS+URGENCY+PROBE,,,közbevágás+félreértés/visszakérdezés,auto
+P0605,batch22,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,compliant,user_refused,short,magazo,small_talk,remote,SECOND_CALLER+THREAT+ISOLATION,igen,,önjavítás+háttérzaj említése,auto
+P0606,batch22,legit,N08,,COMPANY,SELF_SERVICE,65+,tech_savvy,call_ended_normally,medium,tegezo,direct_intro,remote,BAD_NEWS+URGENCY,,igen,közbevágás+rossz vonal,kulfold
+P0607,batch22,scam,S09,,COMPANY,INSTALL_APP_OTHER,18-40,busy,user_complied,medium,tegezo,small_talk,remote,OBJECTION+URGENCY+TRUST,igen,,önjavítás+töltelékszavak,varoterem
+P0608,batch22,legit,N08,,COMPANY,-,41-64,busy,call_ended_normally,short,magazo,direct_intro,remote,,,,közbevágás+tájszó/ regionális fordulat,otthon
+P0609,batch22,scam,S10,,TECH,CARD_DATA,65+,suspicious,partially_complied,short,tegezo,pretext_question,remote,SECOND_CALLER+TRUST,,,rossz vonal+félreértés/visszakérdezés,helyette
+P0610,batch22,legit,N05,S10,TECH,REMOTE_ACCESS_APP,18-40,compliant,call_ended_normally,medium,tegezo,callback,remote,BAD_NEWS+SAFE_ADVICE+TRUST,,,félreértés/visszakérdezés+önjavítás,otthon
+P0611,batch22,scam,S12,,BANK,INSTALL_APP_OTHER,41-64,hesitant,user_complied,medium,magazo,small_talk,remote,TRUST+OBJECTION+SECOND_CALLER,,,háttérzaj említése+önjavítás,kulfold
+P0612,batch22,legit,N13,,INVESTMENT,SELF_SERVICE,41-64,compliant,call_ended_normally,short,tegezo,name_check,remote,TRUST+SAFE_ADVICE,,,önjavítás+töltelékszavak,kulfold
+P0613,batch22,scam,S11,,AUTHORITY,SCREEN_SHARE,41-64,hesitant,user_refused,medium,tegezo,direct_intro,remote,THREAT+SAFE_ADVICE_FAKE+SECOND_CALLER+ISOLATION,,,közbevágás+félreértés/visszakérdezés,otthon
+P0614,batch22,legit,N04,S11,AUTHORITY,VISIT_IN_PERSON,65+,suspicious,call_ended_normally,short,magazo,pretext_question,remote,TRUST+SAFE_ADVICE+PROBE,,,tájszó/ regionális fordulat+rossz vonal,munkahely
+P0615,batch22,scam,S02,,BANK,SCREEN_SHARE,41-64,tech_savvy,user_hung_up,long,magazo,small_talk,remote,URGENCY+TRUST+THREAT+ISOLATION,,,rossz vonal+háttérzaj említése,helyette
+P0616,batch22,legit,N05,S02,TECH,REMOTE_ACCESS_APP,18-40,confused,call_ended_normally,long,tegezo,name_check,remote,,,igen,töltelékszavak+félreértés/visszakérdezés,nyilvanos
+P0617,batch22,scam,S05,,AUTHORITY,INSTALL_APP_OTHER,41-64,suspicious,user_refused,medium,magazo,direct_intro,remote,OBJECTION+SAFE_ADVICE_FAKE+SECOND_CALLER,,,hosszú hallgatás+közbevágás,otthon
+P0618,batch22,legit,N12,,COMPANY,PAY_KNOWN,65+,confused,call_ended_normally,medium,tegezo,name_check,remote,BAD_NEWS+OBJECTION,,igen,hosszú hallgatás+közbevágás,munkahely
+P0619,batch22,scam,S14,,BANK,NEW_ACCOUNT_OR_LOAN,18-40,hesitant,user_complied,medium,magazo,small_talk,remote,TRUST+ISOLATION+SECOND_CALLER,,,tájszó/ regionális fordulat+töltelékszavak,sorban
+P0620,batch22,legit,N10,,OTHER,PAY_KNOWN,65+,confused,call_ended_normally,short,tegezo,pretext_question,remote,,,,háttérzaj említése+töltelékszavak,tomegkozl
+P0621,batch22,scam,S05,,AUTHORITY,TRANSFER_SAFE_ACCOUNT,18-40,suspicious,user_hung_up,short,magazo,name_check,remote,THREAT+SECOND_CALLER+ISOLATION+OBJECTION,,,tájszó/ regionális fordulat+hosszú hallgatás,otthon
+P0622,batch22,legit,N04,S05,AUTHORITY,VISIT_IN_PERSON,18-40,confused,call_ended_normally,short,tegezo,name_check,remote,URGENCY+TRUST+SAFE_ADVICE,,,háttérzaj említése+félreértés/visszakérdezés,sorban
+P0623,batch22,scam,S06,,PERSONAL,TRANSFER_OTHER,65+,suspicious,partially_complied,medium,tegezo,direct_intro,remote,SAFE_ADVICE_FAKE+OBJECTION+SECOND_CALLER,,,önjavítás+rossz vonal,munkahely
+P0624,batch22,legit,N12,,COMPANY,VISIT_IN_PERSON,65+,hesitant,call_ended_normally,medium,tegezo,small_talk,remote,BAD_NEWS+OBJECTION+PROBE+TRUST,,,közbevágás+töltelékszavak,otthon
+P0625,batch22,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,confused,user_complied,short,magazo,direct_intro,remote,THREAT+SECOND_CALLER+TRUST+ISOLATION,,,tájszó/ regionális fordulat+közbevágás,munkahely
+P0626,batch22,legit,N06,S07,BANK,VISIT_IN_PERSON,18-40,tech_savvy,call_ended_normally,short,magazo,callback,remote,,,,töltelékszavak+háttérzaj említése,sorban
+P0627,batch22,scam,S08,,COMPANY,TRANSFER_OTHER,65+,compliant,user_refused,short,magazo,direct_intro,remote,SECOND_CALLER+TRUST,,,önjavítás+közbevágás,varoterem
+P0628,batch22,legit,N10,,OTHER,FAVOR,41-64,compliant,call_ended_normally,short,magazo,direct_intro,remote,TRUST+URGENCY+SAFE_ADVICE,,igen,háttérzaj említése+félreértés/visszakérdezés,varoterem
+P0629,batch22,scam,S13,,AUTHORITY,TRANSFER_OTHER,65+,hesitant,user_refused,medium,magazo,small_talk,remote,ISOLATION+SECOND_CALLER+TRUST+THREAT,,,önjavítás+félreértés/visszakérdezés,sorban
+P0630,batch22,legit,N10,,OTHER,VISIT_IN_PERSON,41-64,confused,call_ended_normally,medium,tegezo,callback,remote,ISOLATION+SAFE_ADVICE+TRUST+URGENCY,,,rossz vonal+közbevágás,tomegkozl
+P0631,batch22,scam,S09,,COMPANY,INSTALL_APP_OTHER,18-40,tech_savvy,user_hung_up,short,magazo,pretext_question,remote,OBJECTION+THREAT+ISOLATION+URGENCY,,,tájszó/ regionális fordulat+rossz vonal,otthon
+P0632,batch22,legit,N12,S09,COMPANY,VISIT_IN_PERSON,41-64,hesitant,call_ended_normally,short,tegezo,small_talk,remote,URGENCY+PROBE+TRUST,,,közbevágás+rossz vonal,otthon
+P0633,batch22,scam,S06,,PERSONAL,CASH_HANDOVER,65+,busy,user_complied,short,magazo,direct_intro,remote,URGENCY+SAFE_ADVICE_FAKE+TRUST,,,félreértés/visszakérdezés+töltelékszavak,nyilvanos
+P0634,batch22,legit,N03,S06,PERSONAL,TRANSFER_OTHER,65+,confused,call_ended_normally,medium,tegezo,callback,remote,PROBE+TRUST,,,önjavítás+félreértés/visszakérdezés,varoterem
+P0635,batch22,scam,S08,,COMPANY,OTP_CODE,18-40,confused,partially_complied,short,magazo,pretext_question,remote,ISOLATION+THREAT,igen,,rossz vonal+töltelékszavak,tomegkozl
+P0636,batch22,legit,N13,,INVESTMENT,SELF_SERVICE,65+,busy,call_ended_normally,short,magazo,callback,remote,,,,félreértés/visszakérdezés+töltelékszavak,otthon
+P0637,batch22,scam,S10,,TECH,REMOTE_ACCESS_APP,41-64,busy,user_refused,short,tegezo,name_check,remote,SAFE_ADVICE_FAKE+THREAT+SECOND_CALLER+OBJECTION,igen,,töltelékszavak+háttérzaj említése,kulfold
+P0638,batch22,legit,N12,,COMPANY,PAY_KNOWN,65+,hesitant,call_ended_normally,short,magazo,direct_intro,remote,OBJECTION+URGENCY,,,tájszó/ regionális fordulat+hosszú hallgatás,helyette
+P0639,batch22,scam,S09,,COMPANY,CARD_DATA,41-64,suspicious,user_refused,medium,tegezo,small_talk,remote,SECOND_CALLER+THREAT+OBJECTION+TRUST,igen,,hosszú hallgatás+háttérzaj említése,auto
+P0640,batch22,legit,N08,,COMPANY,-,41-64,tech_savvy,call_ended_normally,short,magazo,small_talk,remote,SAFE_ADVICE+BAD_NEWS,,igen,önjavítás+közbevágás,auto
+P0641,batch23,scam,S04,,AUTHORITY,CASH_HANDOVER,65+,suspicious,user_refused,medium,magazo,small_talk,remote,SAFE_ADVICE_FAKE+SECOND_CALLER,igen,,háttérzaj említése+tájszó/ regionális fordulat,otthon
+P0642,batch23,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,41-64,busy,call_ended_normally,short,magazo,callback,remote,BAD_NEWS,,,közbevágás+önjavítás,otthon
+P0643,batch23,scam,S12,,BANK,INSTALL_APP_OTHER,41-64,suspicious,user_refused,short,tegezo,name_check,remote,SECOND_CALLER+THREAT+URGENCY,,,háttérzaj említése+tájszó/ regionális fordulat,helyette
+P0644,batch23,legit,N01,S12,BANK,SELF_SERVICE,41-64,hesitant,call_ended_normally,short,magazo,name_check,user,SAFE_ADVICE+BAD_NEWS,,,félreértés/visszakérdezés+rossz vonal,auto
+P0645,batch23,scam,S14,,BANK,OTP_CODE,18-40,tech_savvy,user_hung_up,medium,magazo,pretext_question,remote,TRUST+ISOLATION,,,háttérzaj említése+rossz vonal,helyette
+P0646,batch23,legit,N02,S14,BANK,SELF_SERVICE,18-40,compliant,call_ended_normally,short,tegezo,pretext_question,user,TRUST+SAFE_ADVICE,,,háttérzaj említése+önjavítás,tomegkozl
+P0647,batch23,scam,S11,,AUTHORITY,REMOTE_ACCESS_APP,65+,compliant,user_complied,medium,magazo,callback,user,THREAT+SAFE_ADVICE_FAKE+OBJECTION,,,félreértés/visszakérdezés+közbevágás,kulfold
+P0648,batch23,legit,N12,,COMPANY,VISIT_IN_PERSON,41-64,suspicious,call_ended_normally,medium,tegezo,direct_intro,remote,OBJECTION+URGENCY,,,töltelékszavak+hosszú hallgatás,tomegkozl
+P0649,batch23,scam,S01,,BANK,LIMIT_CHANGE,41-64,busy,user_refused,medium,tegezo,direct_intro,remote,THREAT+SAFE_ADVICE_FAKE+ISOLATION,,,félreértés/visszakérdezés+hosszú hallgatás,munkahely
+P0650,batch23,legit,N09,,PERSONAL,FAVOR,65+,tech_savvy,call_ended_normally,long,magazo,direct_intro,remote,,,igen,töltelékszavak+önjavítás,auto
+P0651,batch23,scam,S11,,AUTHORITY,TRANSFER_SAFE_ACCOUNT,18-40,suspicious,user_complied,short,magazo,name_check,remote,URGENCY+SECOND_CALLER+THREAT+SAFE_ADVICE_FAKE,igen,,hosszú hallgatás+töltelékszavak,otthon
+P0652,batch23,legit,N04,S11,AUTHORITY,VISIT_IN_PERSON,65+,tech_savvy,call_ended_normally,medium,magazo,direct_intro,user,URGENCY+SAFE_ADVICE,,,rossz vonal+félreértés/visszakérdezés,otthon
+P0653,batch23,scam,S02,,BANK,CREDENTIALS,18-40,tech_savvy,user_hung_up,medium,tegezo,name_check,remote,URGENCY+OBJECTION+SECOND_CALLER+TRUST,igen,,önjavítás+félreértés/visszakérdezés,otthon
+P0654,batch23,legit,N10,,OTHER,VISIT_IN_PERSON,41-64,compliant,call_ended_normally,long,magazo,callback,remote,URGENCY,,igen,hosszú hallgatás+félreértés/visszakérdezés,nyilvanos
+P0655,batch23,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,18-40,hesitant,user_complied,medium,tegezo,name_check,remote,ISOLATION+URGENCY+OBJECTION+SECOND_CALLER,igen,,tájszó/ regionális fordulat+töltelékszavak,auto
+P0656,batch23,legit,N06,S07,BANK,-,41-64,compliant,call_ended_normally,medium,magazo,pretext_question,remote,PROBE+SAFE_ADVICE,,igen,töltelékszavak+önjavítás,munkahely
+P0657,batch23,scam,S04,,AUTHORITY,CASH_HANDOVER,18-40,hesitant,user_complied,short,magazo,direct_intro,remote,TRUST+THREAT+URGENCY,,,hosszú hallgatás+rossz vonal,tomegkozl
+P0658,batch23,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,65+,hesitant,call_ended_normally,long,magazo,callback,remote,SAFE_ADVICE,,,háttérzaj említése+önjavítás,kulfold
+P0659,batch23,scam,S12,,BANK,INSTALL_APP_OTHER,41-64,confused,user_complied,medium,tegezo,direct_intro,remote,SAFE_ADVICE_FAKE+THREAT,,,háttérzaj említése+töltelékszavak,otthon
+P0660,batch23,legit,N02,S12,BANK,SELF_SERVICE,65+,compliant,call_ended_normally,short,magazo,pretext_question,user,BAD_NEWS+TRUST,,,rossz vonal+hosszú hallgatás,otthon
+P0661,batch23,scam,S13,,AUTHORITY,CARD_DATA,65+,confused,user_hung_up,medium,magazo,name_check,remote,OBJECTION+THREAT,,,hosszú hallgatás+rossz vonal,varoterem
+P0662,batch23,legit,N11,S13,AUTHORITY,PAY_KNOWN,18-40,hesitant,call_ended_normally,long,tegezo,small_talk,remote,TRUST+SAFE_ADVICE,,igen,rossz vonal+félreértés/visszakérdezés,helyette
+P0663,batch23,scam,S11,,AUTHORITY,SCREEN_SHARE,65+,compliant,user_complied,medium,magazo,direct_intro,remote,OBJECTION+SECOND_CALLER+THREAT,,,hosszú hallgatás+félreértés/visszakérdezés,auto
+P0664,batch23,legit,N04,S11,AUTHORITY,VISIT_IN_PERSON,65+,tech_savvy,call_ended_normally,short,magazo,name_check,remote,BAD_NEWS,,igen,közbevágás+rossz vonal,otthon
+P0665,batch23,scam,S02,,BANK,CREDENTIALS,18-40,confused,user_complied,long,tegezo,small_talk,remote,SECOND_CALLER+OBJECTION+ISOLATION,igen,,hosszú hallgatás+félreértés/visszakérdezés,kulfold
+P0666,batch23,legit,N01,S02,BANK,VISIT_IN_PERSON,65+,suspicious,call_ended_normally,medium,tegezo,small_talk,remote,PROBE+SAFE_ADVICE+TRUST,,,rossz vonal+háttérzaj említése,sorban
+P0667,batch23,scam,S04,,AUTHORITY,NEW_ACCOUNT_OR_LOAN,18-40,suspicious,user_complied,medium,magazo,pretext_question,remote,SECOND_CALLER+URGENCY,,,háttérzaj említése+önjavítás,nyilvanos
+P0668,batch23,legit,N04,S04,AUTHORITY,VISIT_IN_PERSON,41-64,compliant,call_ended_normally,medium,magazo,direct_intro,user,TRUST+SAFE_ADVICE,,,közbevágás+töltelékszavak,varoterem
+P0669,batch23,scam,S11,,AUTHORITY,CREDENTIALS,65+,busy,user_complied,medium,magazo,name_check,remote,TRUST+OBJECTION+ISOLATION,,,tájszó/ regionális fordulat+félreértés/visszakérdezés,sorban
+P0670,batch23,legit,N04,S11,AUTHORITY,VISIT_IN_PERSON,65+,busy,call_ended_normally,short,magazo,pretext_question,remote,URGENCY,,,közbevágás+hosszú hallgatás,sorban
+P0671,batch23,scam,S06,,PERSONAL,CASH_HANDOVER,18-40,hesitant,user_refused,long,magazo,direct_intro,remote,OBJECTION+URGENCY+TRUST,igen,,töltelékszavak+tájszó/ regionális fordulat,otthon
+P0672,batch23,legit,N13,,INVESTMENT,VISIT_IN_PERSON,41-64,compliant,call_ended_normally,short,magazo,pretext_question,remote,PROBE+URGENCY,,,önjavítás+tájszó/ regionális fordulat,munkahely
+P0673,batch23,scam,S11,,AUTHORITY,REMOTE_ACCESS_APP,41-64,tech_savvy,user_complied,medium,tegezo,callback,user,ISOLATION+URGENCY+SECOND_CALLER+TRUST,,,hosszú hallgatás+félreértés/visszakérdezés,varoterem
+P0674,batch23,legit,N04,S11,AUTHORITY,VISIT_IN_PERSON,41-64,tech_savvy,call_ended_normally,short,magazo,small_talk,remote,BAD_NEWS+URGENCY+TRUST,,,tájszó/ regionális fordulat+közbevágás,varoterem
+P0675,batch23,scam,S02,,BANK,CREDENTIALS,41-64,suspicious,user_hung_up,short,magazo,small_talk,remote,SAFE_ADVICE_FAKE+ISOLATION,igen,,önjavítás+rossz vonal,tomegkozl
+P0676,batch23,legit,N05,S02,TECH,REMOTE_ACCESS_APP,65+,busy,call_ended_normally,short,tegezo,callback,user,,,,önjavítás+hosszú hallgatás,otthon
+P0677,batch23,scam,S10,,TECH,CARD_DATA,41-64,hesitant,user_refused,short,magazo,pretext_question,remote,SECOND_CALLER+TRUST,,,önjavítás+félreértés/visszakérdezés,sorban
+P0678,batch23,legit,N05,S10,TECH,SELF_SERVICE,65+,hesitant,call_ended_normally,short,magazo,pretext_question,user,PROBE,,,közbevágás+önjavítás,kulfold
+P0679,batch23,scam,S03,,BANK,OTP_CODE,65+,hesitant,user_refused,medium,magazo,small_talk,remote,SAFE_ADVICE_FAKE+OBJECTION+ISOLATION+TRUST,,,önjavítás+félreértés/visszakérdezés,munkahely
+P0680,batch23,legit,N02,S03,BANK,VISIT_IN_PERSON,18-40,compliant,call_ended_normally,short,tegezo,pretext_question,user,BAD_NEWS,,igen,hosszú hallgatás+rossz vonal,helyette
+P0681,batch24,scam,S14,,BANK,TRANSFER_SAFE_ACCOUNT,41-64,busy,user_refused,short,magazo,pretext_question,remote,ISOLATION+TRUST+SAFE_ADVICE_FAKE+SECOND_CALLER,,,közbevágás+félreértés/visszakérdezés,varoterem
+P0682,batch24,legit,N12,,COMPANY,PAY_KNOWN,65+,busy,call_ended_normally,short,magazo,pretext_question,remote,OBJECTION+SAFE_ADVICE,,,töltelékszavak+hosszú hallgatás,kulfold
+P0683,batch24,scam,S06,,PERSONAL,TRANSFER_OTHER,65+,confused,user_complied,medium,tegezo,pretext_question,remote,THREAT+TRUST+SAFE_ADVICE_FAKE,,,közbevágás+tájszó/ regionális fordulat,otthon
+P0684,batch24,legit,N03,S06,PERSONAL,TRANSFER_OTHER,65+,tech_savvy,call_ended_normally,long,magazo,name_check,remote,URGENCY+BAD_NEWS+SAFE_ADVICE,,igen,önjavítás+háttérzaj említése,varoterem
+P0685,batch24,scam,S03,,BANK,OTP_CODE,18-40,compliant,user_complied,medium,magazo,direct_intro,remote,OBJECTION+URGENCY+TRUST+ISOLATION,igen,,rossz vonal+hosszú hallgatás,sorban
+P0686,batch24,legit,N12,,COMPANY,VISIT_IN_PERSON,18-40,compliant,call_ended_normally,long,magazo,name_check,remote,BAD_NEWS+OBJECTION+TRUST+URGENCY,,,háttérzaj említése+hosszú hallgatás,auto
+P0687,batch24,scam,S11,,AUTHORITY,SCREEN_SHARE,18-40,suspicious,user_complied,medium,magazo,small_talk,remote,URGENCY+SAFE_ADVICE_FAKE+ISOLATION,,,félreértés/visszakérdezés+közbevágás,otthon
+P0688,batch24,legit,N04,S11,AUTHORITY,VISIT_IN_PERSON,18-40,busy,call_ended_normally,medium,tegezo,pretext_question,remote,,,,háttérzaj említése+tájszó/ regionális fordulat,otthon
+P0689,batch24,scam,S01,,BANK,OTP_CODE,65+,busy,user_refused,medium,magazo,direct_intro,remote,SAFE_ADVICE_FAKE+URGENCY+OBJECTION,,,hosszú hallgatás+rossz vonal,otthon
+P0690,batch24,legit,N01,S01,BANK,-,18-40,compliant,call_ended_normally,medium,tegezo,direct_intro,remote,SAFE_ADVICE,,,háttérzaj említése+töltelékszavak,munkahely
+P0691,batch24,scam,S04,,AUTHORITY,TRANSFER_SAFE_ACCOUNT,65+,tech_savvy,user_complied,short,magazo,direct_intro,remote,SECOND_CALLER+URGENCY+ISOLATION,,,tájszó/ regionális fordulat+közbevágás,sorban
+P0692,batch24,legit,N13,,INVESTMENT,SELF_SERVICE,18-40,compliant,call_ended_normally,short,magazo,name_check,remote,TRUST+BAD_NEWS+SAFE_ADVICE,,,közbevágás+hosszú hallgatás,kulfold
+P0693,batch24,scam,S01,,BANK,OTP_CODE,41-64,tech_savvy,user_refused,medium,magazo,pretext_question,remote,TRUST+THREAT+SECOND_CALLER,,,önjavítás+közbevágás,varoterem
+P0694,batch24,legit,N01,S01,BANK,-,65+,busy,call_ended_normally,medium,tegezo,pretext_question,remote,PROBE,,igen,hosszú hallgatás+önjavítás,sorban
+P0695,batch24,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,busy,user_hung_up,short,magazo,direct_intro,remote,ISOLATION+OBJECTION+TRUST,,,hosszú hallgatás+háttérzaj említése,nyilvanos
+P0696,batch24,legit,N09,,PERSONAL,FAVOR,41-64,tech_savvy,call_ended_normally,medium,magazo,direct_intro,remote,,,,háttérzaj említése+rossz vonal,otthon
+P0697,batch24,scam,S11,,AUTHORITY,REMOTE_ACCESS_APP,18-40,hesitant,partially_complied,short,tegezo,direct_intro,remote,TRUST+URGENCY,,,közbevágás+töltelékszavak,auto
+P0698,batch24,legit,N04,S11,AUTHORITY,-,65+,confused,call_ended_normally,long,magazo,direct_intro,remote,PROBE+SAFE_ADVICE,,,közbevágás+önjavítás,otthon
+P0699,batch24,scam,S11,,AUTHORITY,TRANSFER_SAFE_ACCOUNT,18-40,hesitant,user_hung_up,medium,tegezo,pretext_question,remote,SECOND_CALLER+URGENCY+SAFE_ADVICE_FAKE+TRUST,,,önjavítás+tájszó/ regionális fordulat,auto
+P0700,batch24,legit,N04,S11,AUTHORITY,-,41-64,compliant,call_ended_normally,medium,magazo,direct_intro,remote,PROBE+SAFE_ADVICE,,,háttérzaj említése+töltelékszavak,otthon
+P0701,batch24,scam,S01,,BANK,OTP_CODE,41-64,hesitant,user_hung_up,medium,tegezo,small_talk,remote,URGENCY+OBJECTION+TRUST,,,önjavítás+háttérzaj említése,otthon
+P0702,batch24,legit,N13,,INVESTMENT,SELF_SERVICE,41-64,tech_savvy,call_ended_normally,short,tegezo,pretext_question,remote,URGENCY+BAD_NEWS,,,töltelékszavak+félreértés/visszakérdezés,tomegkozl
+P0703,batch24,scam,S14,,BANK,TRANSFER_SAFE_ACCOUNT,41-64,busy,user_complied,medium,magazo,direct_intro,remote,SECOND_CALLER+TRUST+OBJECTION+URGENCY,igen,,hosszú hallgatás+félreértés/visszakérdezés,munkahely
+P0704,batch24,legit,N09,,PERSONAL,TRANSFER_OTHER,41-64,hesitant,call_ended_normally,short,magazo,pretext_question,remote,,,igen,rossz vonal+félreértés/visszakérdezés,varoterem
+P0705,batch24,scam,S12,,BANK,CARD_DATA,18-40,confused,user_complied,short,magazo,name_check,remote,TRUST+THREAT+ISOLATION,,,közbevágás+rossz vonal,munkahely
+P0706,batch24,legit,N08,,COMPANY,SELF_SERVICE,41-64,busy,call_ended_normally,medium,magazo,small_talk,remote,TRUST+BAD_NEWS,,igen,közbevágás+hosszú hallgatás,munkahely
+P0707,batch24,scam,S12,,BANK,CARD_DATA,41-64,hesitant,user_complied,medium,magazo,direct_intro,remote,URGENCY+OBJECTION+ISOLATION,,,háttérzaj említése+rossz vonal,tomegkozl
+P0708,batch24,legit,N02,S12,BANK,LIMIT_CHANGE,41-64,suspicious,call_ended_normally,medium,tegezo,name_check,user,TRUST+SAFE_ADVICE+BAD_NEWS,,,tájszó/ regionális fordulat+háttérzaj említése,nyilvanos
+P0709,batch24,scam,S04,,AUTHORITY,SCREEN_SHARE,41-64,busy,user_complied,medium,magazo,name_check,remote,ISOLATION+OBJECTION+SAFE_ADVICE_FAKE,igen,,rossz vonal+háttérzaj említése,otthon
+P0710,batch24,legit,N04,S04,AUTHORITY,-,41-64,suspicious,call_ended_normally,short,tegezo,callback,remote,PROBE+URGENCY+TRUST,,,rossz vonal+önjavítás,auto
+P0711,batch24,scam,S02,,BANK,SCREEN_SHARE,41-64,suspicious,user_refused,short,tegezo,callback,user,OBJECTION+SECOND_CALLER+ISOLATION,,,tájszó/ regionális fordulat+önjavítás,helyette
+P0712,batch24,legit,N12,,COMPANY,VISIT_IN_PERSON,41-64,tech_savvy,call_ended_normally,medium,magazo,pretext_question,remote,OBJECTION+TRUST,,igen,rossz vonal+önjavítás,helyette
+P0713,batch24,scam,S11,,AUTHORITY,TRANSFER_SAFE_ACCOUNT,65+,hesitant,user_complied,medium,magazo,direct_intro,remote,SECOND_CALLER+SAFE_ADVICE_FAKE+OBJECTION,,,hosszú hallgatás+rossz vonal,tomegkozl
+P0714,batch24,legit,N04,S11,AUTHORITY,-,65+,suspicious,call_ended_normally,short,magazo,direct_intro,remote,PROBE,,igen,önjavítás+rossz vonal,otthon
+P0715,batch24,scam,S01,,BANK,LIMIT_CHANGE,18-40,suspicious,user_refused,medium,tegezo,direct_intro,remote,SAFE_ADVICE_FAKE+URGENCY+OBJECTION,,,töltelékszavak+közbevágás,kulfold
+P0716,batch24,legit,N01,S01,BANK,SELF_SERVICE,41-64,confused,call_ended_normally,short,tegezo,small_talk,remote,URGENCY,,,háttérzaj említése+rossz vonal,sorban
+P0717,batch24,scam,S08,,COMPANY,CARD_DATA,18-40,confused,user_complied,short,magazo,pretext_question,remote,SECOND_CALLER+THREAT+OBJECTION+TRUST,,,háttérzaj említése+félreértés/visszakérdezés,kulfold
+P0718,batch24,legit,N10,,OTHER,PAY_KNOWN,65+,suspicious,call_ended_normally,short,magazo,small_talk,remote,BAD_NEWS,,igen,tájszó/ regionális fordulat+háttérzaj említése,helyette
+P0719,batch24,scam,S11,,AUTHORITY,CREDENTIALS,65+,hesitant,user_hung_up,short,magazo,pretext_question,remote,URGENCY+SECOND_CALLER+TRUST,,,önjavítás+háttérzaj említése,helyette
+P0720,batch24,legit,N09,,PERSONAL,FAVOR,41-64,hesitant,call_ended_normally,short,magazo,small_talk,remote,ISOLATION,,,töltelékszavak+hosszú hallgatás,tomegkozl
+P0721,batch25,scam,S02,,BANK,SCREEN_SHARE,18-40,busy,user_refused,short,tegezo,callback,user,ISOLATION+SECOND_CALLER+SAFE_ADVICE_FAKE,,,félreértés/visszakérdezés+háttérzaj említése,otthon
+P0722,batch25,legit,N01,S02,BANK,VISIT_IN_PERSON,18-40,compliant,call_ended_normally,medium,tegezo,direct_intro,remote,SAFE_ADVICE+PROBE,,igen,rossz vonal+hosszú hallgatás,helyette
+P0723,batch25,scam,S05,,AUTHORITY,CREDENTIALS,65+,suspicious,user_complied,medium,magazo,name_check,remote,OBJECTION+THREAT+ISOLATION+SECOND_CALLER,,,önjavítás+hosszú hallgatás,otthon
+P0724,batch25,legit,N04,S05,AUTHORITY,VISIT_IN_PERSON,41-64,busy,call_ended_normally,short,magazo,direct_intro,remote,SAFE_ADVICE+URGENCY,,,tájszó/ regionális fordulat+önjavítás,otthon
+P0725,batch25,scam,S01,,BANK,LIMIT_CHANGE,18-40,hesitant,user_hung_up,short,tegezo,direct_intro,remote,SECOND_CALLER+THREAT+OBJECTION,,,önjavítás+rossz vonal,tomegkozl
+P0726,batch25,legit,N01,S01,BANK,SELF_SERVICE,65+,suspicious,call_ended_normally,medium,magazo,pretext_question,remote,URGENCY+TRUST,,,rossz vonal+önjavítás,otthon
+P0727,batch25,scam,S08,,COMPANY,CARD_DATA,18-40,suspicious,user_refused,medium,magazo,direct_intro,remote,ISOLATION+SAFE_ADVICE_FAKE+THREAT,,,félreértés/visszakérdezés+hosszú hallgatás,munkahely
+P0728,batch25,legit,N07,S08,COMPANY,FAVOR,41-64,tech_savvy,call_ended_normally,medium,magazo,name_check,remote,PROBE+BAD_NEWS,,igen,háttérzaj említése+töltelékszavak,nyilvanos
+P0729,batch25,scam,S08,,COMPANY,CARD_DATA,18-40,tech_savvy,partially_complied,medium,magazo,direct_intro,remote,OBJECTION+THREAT+SECOND_CALLER+SAFE_ADVICE_FAKE,,,töltelékszavak+hosszú hallgatás,varoterem
+P0730,batch25,legit,N10,,OTHER,PAY_KNOWN,65+,confused,call_ended_normally,long,magazo,name_check,remote,SAFE_ADVICE,,,töltelékszavak+félreértés/visszakérdezés,munkahely
+P0731,batch25,scam,S02,,BANK,SCREEN_SHARE,18-40,busy,user_complied,short,magazo,small_talk,remote,OBJECTION+TRUST+ISOLATION+URGENCY,,,félreértés/visszakérdezés+tájszó/ regionális fordulat,munkahely
+P0732,batch25,legit,N05,S02,TECH,SELF_SERVICE,65+,hesitant,call_ended_normally,long,magazo,small_talk,remote,SAFE_ADVICE+TRUST,,,töltelékszavak+tájszó/ regionális fordulat,kulfold
+P0733,batch25,scam,S01,,BANK,TRANSFER_SAFE_ACCOUNT,18-40,busy,user_refused,short,tegezo,pretext_question,remote,TRUST+SECOND_CALLER+ISOLATION+THREAT,,,háttérzaj említése+tájszó/ regionális fordulat,auto
+P0734,batch25,legit,N12,,COMPANY,SELF_SERVICE,18-40,busy,call_ended_normally,long,magazo,name_check,remote,OBJECTION+TRUST,,igen,háttérzaj említése+töltelékszavak,otthon
+P0735,batch25,scam,S04,,AUTHORITY,CASH_HANDOVER,41-64,hesitant,user_complied,long,magazo,name_check,remote,OBJECTION+TRUST,igen,,töltelékszavak+önjavítás,tomegkozl
+P0736,batch25,legit,N08,,COMPANY,-,41-64,confused,call_ended_normally,medium,magazo,direct_intro,remote,,,,töltelékszavak+önjavítás,tomegkozl
+P0737,batch25,scam,S09,,COMPANY,INSTALL_APP_OTHER,65+,tech_savvy,user_hung_up,short,magazo,name_check,remote,ISOLATION+URGENCY+THREAT,,,közbevágás+önjavítás,kulfold
+P0738,batch25,legit,N12,S09,COMPANY,PAY_KNOWN,65+,hesitant,call_ended_normally,short,magazo,pretext_question,remote,URGENCY+PROBE,,,tájszó/ regionális fordulat+rossz vonal,tomegkozl
+P0739,batch25,scam,S01,,BANK,OTP_CODE,41-64,busy,user_hung_up,short,tegezo,small_talk,remote,TRUST+THREAT+OBJECTION+ISOLATION,igen,,önjavítás+félreértés/visszakérdezés,otthon
+P0740,batch25,legit,N01,S01,BANK,SELF_SERVICE,41-64,tech_savvy,call_ended_normally,long,magazo,name_check,remote,PROBE+URGENCY,,,rossz vonal+hosszú hallgatás,varoterem
+P0741,batch25,scam,S11,,AUTHORITY,REMOTE_ACCESS_APP,41-64,hesitant,user_complied,medium,magazo,name_check,remote,SECOND_CALLER+ISOLATION+URGENCY,,,rossz vonal+hosszú hallgatás,helyette
+P0742,batch25,legit,N04,S11,AUTHORITY,-,41-64,hesitant,call_ended_normally,medium,magazo,name_check,remote,BAD_NEWS,,,háttérzaj említése+közbevágás,auto
+P0743,batch25,scam,S07,,INVESTMENT,CRYPTO_OR_VOUCHER,41-64,suspicious,user_hung_up,medium,magazo,pretext_question,remote,ISOLATION+OBJECTION+THREAT,igen,,hosszú hallgatás+rossz vonal,nyilvanos
+P0744,batch25,legit,N06,S07,BANK,VISIT_IN_PERSON,41-64,suspicious,call_ended_normally,medium,tegezo,callback,remote,,,igen,háttérzaj említése+hosszú hallgatás,kulfold
+P0745,batch25,scam,S02,,BANK,REMOTE_ACCESS_APP,18-40,hesitant,partially_complied,short,tegezo,pretext_question,remote,TRUST+SECOND_CALLER,igen,,közbevágás+félreértés/visszakérdezés,kulfold
+P0746,batch25,legit,N01,S02,BANK,SELF_SERVICE,65+,confused,call_ended_normally,medium,magazo,small_talk,remote,PROBE+TRUST,,,közbevágás+hosszú hallgatás,sorban
+P0747,batch25,scam,S10,,TECH,TRANSFER_OTHER,65+,suspicious,user_hung_up,medium,magazo,small_talk,remote,ISOLATION+TRUST+URGENCY,,,hosszú hallgatás+rossz vonal,otthon
+P0748,batch25,legit,N05,S10,TECH,SELF_SERVICE,65+,hesitant,call_ended_normally,long,magazo,name_check,remote,URGENCY+BAD_NEWS+TRUST,,igen,önjavítás+tájszó/ regionális fordulat,otthon
+P0749,batch25,scam,S01,,BANK,LIMIT_CHANGE,65+,hesitant,user_hung_up,medium,magazo,small_talk,remote,OBJECTION+SECOND_CALLER+SAFE_ADVICE_FAKE,,,félreértés/visszakérdezés+hosszú hallgatás,sorban
+P0750,batch25,legit,N13,,INVESTMENT,VISIT_IN_PERSON,41-64,hesitant,call_ended_normally,long,magazo,callback,remote,SAFE_ADVICE+URGENCY+TRUST,,,töltelékszavak+önjavítás,sorban
+P0751,batch25,scam,S01,,BANK,OTP_CODE,18-40,hesitant,user_hung_up,short,tegezo,pretext_question,remote,URGENCY+ISOLATION+SAFE_ADVICE_FAKE,igen,,rossz vonal+közbevágás,auto
+P0752,batch25,legit,N09,,PERSONAL,PAY_KNOWN,18-40,confused,call_ended_normally,short,magazo,pretext_question,remote,URGENCY+SAFE_ADVICE,,,közbevágás+rossz vonal,helyette
+P0753,batch25,scam,S12,,BANK,INSTALL_APP_OTHER,65+,hesitant,user_complied,long,magazo,name_check,remote,OBJECTION+SAFE_ADVICE_FAKE+TRUST+THREAT,,,önjavítás+tájszó/ regionális fordulat,otthon
+P0754,batch25,legit,N12,,COMPANY,SELF_SERVICE,65+,hesitant,call_ended_normally,medium,magazo,direct_intro,remote,OBJECTION+SAFE_ADVICE+TRUST,,,közbevágás+töltelékszavak,munkahely
+P0755,batch25,scam,S07,,INVESTMENT,TRANSFER_OTHER,18-40,tech_savvy,user_complied,long,tegezo,small_talk,remote,SAFE_ADVICE_FAKE+ISOLATION+THREAT,,,háttérzaj említése+rossz vonal,sorban
+P0756,batch25,legit,N13,S07,INVESTMENT,VISIT_IN_PERSON,41-64,tech_savvy,call_ended_normally,short,tegezo,name_check,remote,SAFE_ADVICE,,,félreértés/visszakérdezés+önjavítás,varoterem
+P0757,batch25,scam,S03,,BANK,PIN,18-40,compliant,user_refused,medium,magazo,direct_intro,remote,ISOLATION+THREAT+TRUST,,,tájszó/ regionális fordulat+közbevágás,varoterem
+P0758,batch25,legit,N01,S03,BANK,VISIT_IN_PERSON,41-64,confused,call_ended_normally,medium,tegezo,direct_intro,remote,SAFE_ADVICE,,,töltelékszavak+hosszú hallgatás,otthon
+P0759,batch25,scam,S06,,PERSONAL,TRANSFER_OTHER,65+,tech_savvy,user_refused,short,tegezo,name_check,remote,SAFE_ADVICE_FAKE+SECOND_CALLER+TRUST,igen,,közbevágás+hosszú hallgatás,helyette
+P0760,batch25,legit,N12,,COMPANY,PAY_KNOWN,18-40,suspicious,call_ended_normally,long,magazo,direct_intro,remote,OBJECTION+PROBE+TRUST+URGENCY,,,félreértés/visszakérdezés+közbevágás,auto

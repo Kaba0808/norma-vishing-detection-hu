@@ -1,0 +1,50 @@
+{
+  "setting": "taktika-tudatos | 1. lépcső: huBERT | szöveg: asr",
+  "cv": {
+    "n_scam": 100,
+    "n_legit": 100,
+    "auc": 0.929,
+    "by_tau": {
+      "0.5": {
+        "felismeres": 0.98,
+        "korai_felismeres": 0.96,
+        "teves_riasztas": 0.48,
+        "teves_riasztas_nehez": 0.53,
+        "elony_turn_median": 4.0,
+        "riasztas_mp_median": 15.6
+      },
+      "0.6": {
+        "felismeres": 0.96,
+        "korai_felismeres": 0.93,
+        "teves_riasztas": 0.3,
+        "teves_riasztas_nehez": 0.337,
+        "elony_turn_median": 4.0,
+        "riasztas_mp_median": 17.2
+      },
+      "0.7": {
+        "felismeres": 0.9,
+        "korai_felismeres": 0.84,
+        "teves_riasztas": 0.2,
+        "teves_riasztas_nehez": 0.217,
+        "elony_turn_median": 2.0,
+        "riasztas_mp_median": 22.9
+      },
+      "0.8": {
+        "felismeres": 0.82,
+        "korai_felismeres": 0.73,
+        "teves_riasztas": 0.12,
+        "teves_riasztas_nehez": 0.12,
+        "elony_turn_median": 1.0,
+        "riasztas_mp_median": 29.3
+      },
+      "0.9": {
+        "felismeres": 0.59,
+        "korai_felismeres": 0.46,
+        "teves_riasztas": 0.03,
+        "teves_riasztas_nehez": 0.036,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 35.1
+      }
+    }
+  }
+}

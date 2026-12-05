@@ -1,0 +1,9 @@
+{
+ "date": "2026-11-22T14:13:17",
+ "stage": "audio",
+ "files": {
+  "data/audio/meta.jsonl": "0566119d9f2f51e7ac4c813a98dabcaff3e2ecf61ac5caf8eec8388a87550723",
+  "data/asr/whisper-small-hu-ct2.jsonl": "b0b528997df51ebeae40ac759c73f187a443b4a813dcc7945fd8711580904229"
+ },
+ "aggregate": "70a8f3aaae94f09fbf3ad372925770866ca5e75ad22957b68a8f8c49d18c127a"
+}

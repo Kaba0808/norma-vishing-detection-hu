@@ -1,0 +1,4 @@
+# Minden fájl bájtra pontosan, sorvég-átalakítás nélkül kerül a repóba.
+# Ok: a FREEZE.json és a holdout-pecsétek (SEAL.sha256) SHA-256 ujjlenyomatai
+# a fájlok pontos bájtjaira vonatkoznak; egy CRLF/LF átalakítás elrontaná az ellenőrzést.
+* -text

@@ -1,0 +1,89 @@
+{
+  "cv": {
+    "n_scam": 500,
+    "n_legit": 500,
+    "auc": 0.952,
+    "by_tau": {
+      "0.5": {
+        "felismeres": 0.998,
+        "korai_felismeres": 0.996,
+        "teves_riasztas": 0.83,
+        "teves_riasztas_nehez": 0.82,
+        "elony_turn_median": 6.0,
+        "riasztas_mp_median": 6.5,
+        "elony_mp_median": 38.0
+      },
+      "0.6": {
+        "felismeres": 0.976,
+        "korai_felismeres": 0.968,
+        "teves_riasztas": 0.414,
+        "teves_riasztas_nehez": 0.443,
+        "elony_turn_median": 4.0,
+        "riasztas_mp_median": 21.4,
+        "elony_mp_median": 20.0
+      },
+      "0.7": {
+        "felismeres": 0.94,
+        "korai_felismeres": 0.918,
+        "teves_riasztas": 0.234,
+        "teves_riasztas_nehez": 0.268,
+        "elony_turn_median": 2.0,
+        "riasztas_mp_median": 30.1,
+        "elony_mp_median": 10.4
+      },
+      "0.8": {
+        "felismeres": 0.87,
+        "korai_felismeres": 0.816,
+        "teves_riasztas": 0.076,
+        "teves_riasztas_nehez": 0.084,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 42.9,
+        "elony_mp_median": 0.0
+      },
+      "0.9": {
+        "felismeres": 0.692,
+        "korai_felismeres": 0.608,
+        "teves_riasztas": 0.026,
+        "teves_riasztas_nehez": 0.03,
+        "elony_turn_median": 0.0,
+        "riasztas_mp_median": 47.8,
+        "elony_mp_median": 0.0
+      }
+    },
+    "at_fp": {
+      "0.05": {
+        "felismeres": 0.82,
+        "teves": 0.05,
+        "kuszob": 0.8351541942346927
+      },
+      "0.1": {
+        "felismeres": 0.88,
+        "teves": 0.1,
+        "kuszob": 0.7853718422768525
+      }
+    },
+    "ci95": {
+      "AUC": [
+        0.951784,
+        0.9390597,
+        0.9637842000000001
+      ],
+      "felismerés ≤5% téves": [
+        0.82,
+        0.752,
+        0.874
+      ],
+      "felismerés ≤10% téves": [
+        0.88,
+        0.846,
+        0.916
+      ]
+    },
+    "f_latency_5": {
+      "F_latency": 0.8770053475935828,
+      "F1": 0.8770053475935828,
+      "sebesseg": 1.0
+    }
+  },
+  "role_acc": 0.876
+}
