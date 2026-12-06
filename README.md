@@ -119,7 +119,7 @@ Ez a nyilatkozat tartalmilag megegyezik a beadott dolgozatban és összegzésben
 
 ### A dokumentáció keletkezéséről
 
-Ez a repó a végleges állapot pillanatképe. A fejlesztés munkanaplóját és a H-REAL protokoll szövegét munka közben MI-asszisztenssel (Claude) fogalmaztam meg, a saját döntéseim és méréseim rövid összefoglalásaként; a munkanapló nem része ennek a repónak. A protokoll változatainak eredeti időbélyegei (az előzetes regisztrációtól a pecsételésig) a fejlesztés során használt, nem nyilvános repóban megvannak, és kérésre bemutatom őket.
+Ez a repó a végleges állapot pillanatképe. A fejlesztés munkanaplóját és a H-REAL protokoll szövegét munka közben MI-asszisztenssel (Claude) fogalmaztam meg, a saját döntéseim és méréseim rövid összefoglalásaként; a munkanapló nem része ennek a repónak. A protokoll változatainak eredeti időbélyegei (az előzetes regisztrációtól a pecsételésig) a fejlesztés során használt, nem nyilvános repóban megvannak.
 
 A protokollban szereplő „fejlesztő MI” kifejezés túlzó: a fejlesztést én végeztem, az asszisztenst a fenti feladatokra használtam. A lepecsételt protokoll szövegén a pecsét után nem változtattam, ezért ez a megfogalmazás ott változatlanul maradt.
 
