@@ -111,7 +111,7 @@ Nagy nyelvi modelleket (köztük a Claude MI-asszisztenst) eszközként használ
 - a szintetikus párbeszédek (tanítóadat, H-X, H-ADV) szövegének generálására; a H-X-et egy másik LLM-család írta,
 - a címkék vak ellenőrzésére és a H-REAL szerepjelölésének szöveges előkészítésére,
 - a kiértékelések és utóelemzések futtatásának egyszerűsítésére és gyorsítására (MI-ügynökkel),
-- a szöveg nyelvi finomítására.
+- a dolgozat és az összegzés helyesírásának ellenőrzésére.
 
 A felhasznált nyilvános modellek: huBERT, Whisper, WavLM, Piper. Minden kimenetet ellenőriztem és jóváhagytam.
 
